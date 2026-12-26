@@ -33,7 +33,14 @@ npm start
 2. Framework preset: Next.js.
 3. Attach the custom domain `veredero.com`.
 
-No environment variables are required for the current launch.
+Set these environment variables in Vercel (and in a local `.env.local` file) to enable PostHog analytics:
+
+```bash
+NEXT_PUBLIC_POSTHOG_KEY=
+NEXT_PUBLIC_POSTHOG_HOST=https://us.i.posthog.com
+```
+
+If `NEXT_PUBLIC_POSTHOG_KEY` is missing, the site still builds and runs; analytics calls no-op.
 
 ## Catalog
 
@@ -43,7 +50,7 @@ The verified seed catalog lives at `src/data/makers.json`. The directory renders
 
 - Text-only maker cards and profiles; no product photography.
 - Newsletter signup validates email and shows a confirmation state. Wire it to Resend in a later step.
-- Outbound maker website links include `data-maker-id` for later PostHog click tracking.
+- Outbound maker website and source-reference links emit a PostHog `maker_outbound_click` event.
 - Maker update, claim, and removal requests use `mailto:hello@veredero.com`.
 
 ## Scripts

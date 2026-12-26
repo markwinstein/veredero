@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { TrackedExternalLink } from "@/components/TrackedExternalLink";
 import {
   categorySlug,
   getMaker,
@@ -143,15 +144,20 @@ export default async function MakerDetailPage({
                 DIRECT WEBSITE
               </dt>
               <dd className="mt-1">
-                <a
+                <TrackedExternalLink
                   href={maker.website}
                   target="_blank"
                   rel="noopener noreferrer"
                   data-maker-id={maker.id}
+                  makerId={maker.id}
+                  makerName={maker.name}
+                  makerCategory={maker.category}
+                  makerRidingStyles={maker.riding_styles}
+                  linkType="maker_website"
                   className="mono text-[0.92rem] text-accent no-underline hover:underline"
                 >
                   {domain} ↗
-                </a>
+                </TrackedExternalLink>
               </dd>
             </div>
           </dl>
@@ -181,17 +187,22 @@ export default async function MakerDetailPage({
         <ul className="mt-4 space-y-2">
           {maker.source_videos.map((video) => (
             <li key={video.url} className="hairline bg-paper-raised px-4 py-3">
-              <a
+              <TrackedExternalLink
                 href={video.url}
                 target="_blank"
                 rel="noopener noreferrer"
+                makerId={maker.id}
+                makerName={maker.name}
+                makerCategory={maker.category}
+                makerRidingStyles={maker.riding_styles}
+                linkType="source_reference"
                 className="flex flex-col gap-1 no-underline sm:flex-row sm:items-center sm:justify-between"
               >
                 <span className="mono text-[0.88rem] text-ink">{video.title}</span>
                 <span className="mono text-[0.72rem] text-accent">
                   Watch on YouTube ↗
                 </span>
-              </a>
+              </TrackedExternalLink>
             </li>
           ))}
         </ul>
