@@ -1,0 +1,2262 @@
+[
+  {
+    "id": "avalanche-cycles",
+    "name": "Avalanche Cycles",
+    "website": "https://www.avalanche-cycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "Paris, France",
+    "summary": "Avalanche Cycles is a Paris workshop that builds custom steel, stainless, and titanium road, gravel, and randonneur bicycles.",
+    "featured_items": [
+      "Titanium off-road bicycle",
+      "Titanium gravel adventure fork"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "black-sheep-bikes",
+    "name": "Black Sheep Bikes",
+    "website": "https://www.blacksheepbikes.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Urban Errands"
+    ],
+    "location": "Colorado, USA",
+    "summary": "Black Sheep Bikes builds custom-fit handmade bicycles, including titanium frames.",
+    "featured_items": [
+      "Short travel soft tail",
+      "Mixte commuter bike",
+      "Custom fork"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      },
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      }
+    ]
+  },
+  {
+    "id": "sour-bicycles",
+    "name": "Sour Bicycles",
+    "website": "https://sour.bike/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "Dresden, Germany",
+    "summary": "Sour Bicycles hand-welds custom steel gravel, all-road, bikepacking, and mountain bikes in Germany.",
+    "featured_items": [
+      "Purple Pie 32-inch prototype"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "mason-cycles",
+    "name": "Mason Cycles",
+    "website": "https://masoncycles.cc/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "UK",
+    "summary": "Mason Cycles designs handmade steel, aluminium, and titanium road, gravel, and adventure bicycles.",
+    "featured_items": [
+      "Mason Macro"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "curve-cycling",
+    "name": "Curve Cycling",
+    "website": "https://www.curvecycling.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Melbourne, Australia",
+    "summary": "Curve Cycling designs custom steel, titanium, and carbon gravel, road, and bikepacking adventure bikes.",
+    "featured_items": [
+      "GMX Plus V2 steel edition"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "velo-orange",
+    "name": "Velo Orange",
+    "website": "https://velo-orange.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "Velo Orange makes frames, components, and accessories for touring, commuting, and randonneuring.",
+    "featured_items": [
+      "Moonbug",
+      "Neutrino",
+      "Trino"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      },
+      {
+        "title": "These Bikes Are Unbelievable! (Bespoked 2025)",
+        "url": "https://www.youtube.com/watch?v=pXLViDCvloI"
+      }
+    ]
+  },
+  {
+    "id": "bike-friday",
+    "name": "Bike Friday",
+    "website": "https://bikefriday.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "Oregon, USA",
+    "summary": "Bike Friday hand-builds folding travel bicycles in Oregon for touring and everyday riding.",
+    "featured_items": [
+      "Pocket Rocket Further"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      }
+    ]
+  },
+  {
+    "id": "scarab-cycles",
+    "name": "Scarab Cycles",
+    "website": "https://www.scarabcycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "El Retiro, Colombia",
+    "summary": "Scarab Cycles builds rider-specific steel bicycles one at a time in El Retiro, Colombia.",
+    "featured_items": [
+      "Paramo",
+      "Andis"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      },
+      {
+        "title": "The INSANE Bikes of MADE 2024",
+        "url": "https://www.youtube.com/watch?v=urVZfOGiqLo"
+      }
+    ]
+  },
+  {
+    "id": "woodpecker-cycle-co",
+    "name": "Woodpecker Cycle Co",
+    "website": "https://www.woodpeckercycleco.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Urban Errands"
+    ],
+    "location": "Washington State, USA",
+    "summary": "Woodpecker Cycle Co builds custom steel bicycle frames in Washington State and Iowa.",
+    "featured_items": [
+      "Minivelo"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      }
+    ]
+  },
+  {
+    "id": "liminal-machine-works",
+    "name": "Liminal Machine Works",
+    "website": "https://www.liminalmachineworks.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Touring",
+      "Gravel"
+    ],
+    "location": "Springfield, OR",
+    "summary": "Liminal Machine Works is a Springfield, Oregon shop specializing in custom bicycle frames and components in titanium, stainless steel, or chromoly.",
+    "featured_items": [
+      "Trash Panda"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      }
+    ]
+  },
+  {
+    "id": "fiddlehead-cycles",
+    "name": "Fiddlehead Cycles",
+    "website": "https://www.fiddleheadcycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Urban Errands"
+    ],
+    "location": "Portland, Oregon",
+    "summary": "Fiddlehead Cycles builds custom bicycles, including cargo bikes, in Portland, Oregon.",
+    "featured_items": [
+      "Cargo bike"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      }
+    ]
+  },
+  {
+    "id": "wilde-bicycle-co",
+    "name": "Wilde Bicycle Co.",
+    "website": "https://www.wildebikes.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Minneapolis, USA",
+    "summary": "Wilde Bicycle Co. builds steel and titanium gravel, road, cyclocross, bikepacking, and custom bicycles.",
+    "featured_items": [
+      "Titanium rando bike",
+      "Spell Jammer",
+      "Pleaser"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      },
+      {
+        "title": "The INSANE Bikes of MADE 2025!",
+        "url": "https://www.youtube.com/watch?v=R1uobeAJ0hA"
+      }
+    ]
+  },
+  {
+    "id": "lafraise-cycles",
+    "name": "LaFraise Cycles",
+    "website": "https://www.lafraisecycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Touring"
+    ],
+    "location": "Roubaix, France",
+    "summary": "LaFraise Cycles designs and builds handcrafted custom bicycles in Roubaix, France.",
+    "featured_items": [
+      "Lugged bicycle"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "cycles-manivelle",
+    "name": "Cycles Manivelle",
+    "website": "https://cyclesmanivelle.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Urban Errands"
+    ],
+    "location": "Strasbourg, France",
+    "summary": "Cycles Manivelle handcrafts custom bikes, bike bags, baskets, and racks in Strasbourg.",
+    "featured_items": [
+      "Commuter bike"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "schon-studio",
+    "name": "Schön Studio",
+    "website": "https://www.schonstudio.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Squamish, British Columbia",
+    "summary": "Schön Studio is a welding shop in Squamish, British Columbia, specializing in custom bicycles.",
+    "featured_items": [
+      "Lynx"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      }
+    ]
+  },
+  {
+    "id": "thompson-custom-bicycles",
+    "name": "Thompson Custom Bicycles",
+    "website": "https://thompsoncustombicycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "Olympia, WA",
+    "summary": "Thompson Custom Bicycles handcrafts custom bicycles in Olympia, Washington.",
+    "featured_items": [
+      "Custom bicycle"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes of MADE 2024",
+        "url": "https://www.youtube.com/watch?v=urVZfOGiqLo"
+      }
+    ]
+  },
+  {
+    "id": "good-grief",
+    "name": "Good Grief",
+    "website": "https://www.goodgrief.bike/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "Colorado Springs, Colorado",
+    "summary": "Good Grief builds handbuilt custom bicycles and components in Colorado Springs, Colorado.",
+    "featured_items": [
+      "Custom bicycle"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes of MADE 2024",
+        "url": "https://www.youtube.com/watch?v=urVZfOGiqLo"
+      }
+    ]
+  },
+  {
+    "id": "the-lost-workshop",
+    "name": "The Lost Workshop",
+    "website": "https://www.thelostworkshop.com.au/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "Melbourne, Australia",
+    "summary": "The Lost Workshop builds custom steel bicycles in Melbourne, Australia.",
+    "featured_items": [
+      "Custom bicycle"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes of MADE 2024",
+        "url": "https://www.youtube.com/watch?v=urVZfOGiqLo"
+      }
+    ]
+  },
+  {
+    "id": "significant-other-bikes",
+    "name": "Significant Other Bikes",
+    "website": "https://www.significantother.bike/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "",
+    "summary": "Significant Other Bikes builds US-made titanium and steel bicycles.",
+    "featured_items": [
+      "Collaborative custom bike",
+      "Pinion bike"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      },
+      {
+        "title": "The INSANE Bikes of MADE 2024",
+        "url": "https://www.youtube.com/watch?v=urVZfOGiqLo"
+      }
+    ]
+  },
+  {
+    "id": "frances-cycles",
+    "name": "Frances Cycles",
+    "website": "https://www.francescycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Urban Errands",
+      "Touring"
+    ],
+    "location": "Santa Cruz, California",
+    "summary": "Frances Cycles designs and builds fully integrated bicycles and the Farfarer trailer in Santa Cruz, California.",
+    "featured_items": [
+      "Mixtehaul"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes of MADE 2024",
+        "url": "https://www.youtube.com/watch?v=urVZfOGiqLo"
+      }
+    ]
+  },
+  {
+    "id": "rare-earth-cycle",
+    "name": "Rare Earth Cycle",
+    "website": "https://www.rareearthcycle.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "River Falls, WI",
+    "summary": "Rare Earth Cycle builds custom bicycles and does in-house powder coating and finishing in River Falls, Wisconsin.",
+    "featured_items": [
+      "Tour Divide ATB",
+      "Cerakote finish"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes of MADE 2025!",
+        "url": "https://www.youtube.com/watch?v=R1uobeAJ0hA"
+      },
+      {
+        "title": "The INSANE Bikes of MADE 2024",
+        "url": "https://www.youtube.com/watch?v=urVZfOGiqLo"
+      },
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      }
+    ]
+  },
+  {
+    "id": "sentient-works",
+    "name": "Sentient Works",
+    "website": "https://sentient.works/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "Sentient Works builds adventure cargo bikes, including the Griffyn full-suspension cargo bike.",
+    "featured_items": [
+      "Griffin"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "btchn-bikes",
+    "name": "BTCHN' Bikes",
+    "website": "https://www.btchnbikes.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "Northern California",
+    "summary": "BTCHN' Bikes handcrafts titanium and chromoly handlebars, seat posts, and batch-built bike frames in Northern California.",
+    "featured_items": [
+      "32-inch bicycle",
+      "Titanium drop bars"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes of MADE 2025!",
+        "url": "https://www.youtube.com/watch?v=R1uobeAJ0hA"
+      },
+      {
+        "title": "The INSANE Bikes of MADE 2024",
+        "url": "https://www.youtube.com/watch?v=urVZfOGiqLo"
+      },
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      }
+    ]
+  },
+  {
+    "id": "fine-bikes",
+    "name": "Fine Bikes",
+    "website": "https://finebikes.co/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Raleigh, NC",
+    "summary": "Fine Bikes hand-builds custom steel bicycle frames in Raleigh, North Carolina.",
+    "featured_items": [
+      "Fillet-brazed gravel bike"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      }
+    ]
+  },
+  {
+    "id": "asteroid-bicycles",
+    "name": "Asteroid Bicycles",
+    "website": "https://asteroid-bicycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Urban Errands"
+    ],
+    "location": "Sussex, UK",
+    "summary": "Asteroid Bicycles builds cargo and utility bicycles in Sussex, UK.",
+    "featured_items": [
+      "Hub-steer front-loader cargo bike"
+    ],
+    "source_videos": [
+      {
+        "title": "INSANE Bikes and Accessories of BESPOKED 2025!",
+        "url": "https://www.youtube.com/watch?v=CfjEXK-Ajq0"
+      }
+    ]
+  },
+  {
+    "id": "stayer-cycles",
+    "name": "Stayer Cycles",
+    "website": "https://www.stayercycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Urban Errands",
+      "Touring"
+    ],
+    "location": "East London",
+    "summary": "Stayer Cycles is a small-batch workshop in East London making steel frames, wheels, and components.",
+    "featured_items": [
+      "Pink bicycle",
+      "STEA ATB"
+    ],
+    "source_videos": [
+      {
+        "title": "INSANE Bikes and Accessories of BESPOKED 2025!",
+        "url": "https://www.youtube.com/watch?v=CfjEXK-Ajq0"
+      }
+    ]
+  },
+  {
+    "id": "safi-works",
+    "name": "Safi Works",
+    "website": "https://safiworks.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "Copenhagen",
+    "summary": "Safi Works is a Copenhagen bicycle brand founded by a frame builder.",
+    "featured_items": [
+      "G50 gravel bike"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "clorofilla-bike-lab",
+    "name": "Clorofilla Bike Lab",
+    "website": "https://www.clorofilla-bikelab.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Urban Errands",
+      "Gravel"
+    ],
+    "location": "Cesena, Italy",
+    "summary": "Clorofilla Bike Lab designs and CNC-machines bicycle components and builds bicycles in Cesena, Italy.",
+    "featured_items": [
+      "Trail Diva"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "arko-bici",
+    "name": "Arko Bici",
+    "website": "https://www.arkobicistore.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Touring"
+    ],
+    "location": "Slovakia",
+    "summary": "Arko Bici is a Slovak framebuilder making handmade bicycle frames, including lugged randonneur frames.",
+    "featured_items": [
+      "Lugged randonneur 650B"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "ten07-cycles",
+    "name": "Ten:07 Cycles",
+    "website": "https://ten07.cc/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Urban Errands",
+      "Gravel"
+    ],
+    "location": "",
+    "summary": "Ten:07 Cycles makes Unicorn cargo bikes and the Unicorn Pony mini cargo bike.",
+    "featured_items": [
+      "Titanium Unicorn Pony"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "yaadcycles",
+    "name": "yaadcycles",
+    "website": "https://www.yaadcycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Urban Errands"
+    ],
+    "location": "Stuttgart, Germany",
+    "summary": "yaadcycles designs and builds handmade titanium and steel bicycles in Stuttgart, Germany.",
+    "featured_items": [
+      "Mini bike with integrated Mahle X20"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "wizard-works",
+    "name": "Wizard Works",
+    "website": "https://www.wizard.works/",
+    "category": "Bags & Racks",
+    "riding_styles": [
+      "Gravel",
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "London",
+    "summary": "Wizard Works makes handmade bicycle bags in London, including frame bags, rack bags, and bar bags.",
+    "featured_items": [
+      "Rack bag",
+      "Limited edition bag collection"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      },
+      {
+        "title": "INSANE Bikes and Accessories of BESPOKED 2025!",
+        "url": "https://www.youtube.com/watch?v=CfjEXK-Ajq0"
+      }
+    ]
+  },
+  {
+    "id": "collins-cycle-works",
+    "name": "Collins Cycle Works",
+    "website": "https://collinscycleworks.uk/",
+    "category": "Bags & Racks",
+    "riding_styles": [
+      "Touring",
+      "Gravel"
+    ],
+    "location": "UK",
+    "summary": "Collins Cycle Works makes bespoke handmade waterproof bicycle bags in the UK for touring and bikepacking.",
+    "featured_items": [
+      "Bikepacking bags",
+      "Rack bag"
+    ],
+    "source_videos": [
+      {
+        "title": "INSANE Bikes and Accessories of BESPOKED 2025!",
+        "url": "https://www.youtube.com/watch?v=CfjEXK-Ajq0"
+      },
+      {
+        "title": "These Bikes Are Unbelievable! (Bespoked 2025)",
+        "url": "https://www.youtube.com/watch?v=pXLViDCvloI"
+      }
+    ]
+  },
+  {
+    "id": "south-city-stitchworks",
+    "name": "South City Stitchworks",
+    "website": "https://www.southcitystitchworks.com/",
+    "category": "Bags & Racks",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "St. Louis",
+    "summary": "South City Stitchworks makes functional bike bags, including custom bikepacking bags, in St. Louis.",
+    "featured_items": [
+      "Bike bags"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes of MADE 2025!",
+        "url": "https://www.youtube.com/watch?v=R1uobeAJ0hA"
+      }
+    ]
+  },
+  {
+    "id": "bullmoose-softgoods",
+    "name": "Bullmoose Softgoods",
+    "website": "https://bullmoosesoftgoods.com/",
+    "category": "Bags & Racks",
+    "riding_styles": [
+      "Urban Errands"
+    ],
+    "location": "Cambridge, MA",
+    "summary": "Bullmoose Softgoods makes handmade bike bags, slings, and backpacks from waterproof material in Cambridge, Massachusetts.",
+    "featured_items": [
+      "Basket Boss"
+    ],
+    "source_videos": [
+      {
+        "title": "HOTTEST Accessories at MADE 2025!",
+        "url": "https://www.youtube.com/watch?v=bp19IGyL_HM"
+      }
+    ]
+  },
+  {
+    "id": "old-man-mountain",
+    "name": "Old Man Mountain",
+    "website": "https://oldmanmountain.com/",
+    "category": "Bags & Racks",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "",
+    "summary": "Old Man Mountain makes bicycle cargo racks, fork cages, and handlebar cradles that fit many bikes, including full-suspension and thru-axle bikes.",
+    "featured_items": [
+      "FLiP",
+      "Easy cages"
+    ],
+    "source_videos": [
+      {
+        "title": "These Bikes Are Unbelievable! (Bespoked 2025)",
+        "url": "https://www.youtube.com/watch?v=pXLViDCvloI"
+      },
+      {
+        "title": "The CRAZIEST Bike Accessories at MADE 2024",
+        "url": "https://www.youtube.com/watch?v=aqfexkwO_r4"
+      }
+    ]
+  },
+  {
+    "id": "portland-design-works",
+    "name": "Portland Design Works",
+    "website": "https://ridepdw.com/",
+    "category": "Bags & Racks",
+    "riding_styles": [
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "Portland Design Works makes cycling accessories for everyday riding, including fenders, lights, bells, baskets, racks, and bottle cages.",
+    "featured_items": [
+      "Mid-fork front rack"
+    ],
+    "source_videos": [
+      {
+        "title": "Best Bike Accessories at MADE 2026",
+        "url": "https://www.youtube.com/watch?v=NjodRPolrOo"
+      }
+    ]
+  },
+  {
+    "id": "pass-and-stow-racks",
+    "name": "Pass and Stow Racks",
+    "website": "https://passandstowracks.com/",
+    "category": "Bags & Racks",
+    "riding_styles": [
+      "Touring",
+      "Urban Errands",
+      "Gravel"
+    ],
+    "location": "Oakland, CA",
+    "summary": "Pass and Stow Racks makes handmade bicycle racks in Oakland, California, for cargo, touring, commuting, and bikepacking.",
+    "featured_items": [
+      "Rear rack with interchangeable dropout"
+    ],
+    "source_videos": [
+      {
+        "title": "Best Bike Accessories at MADE 2026",
+        "url": "https://www.youtube.com/watch?v=NjodRPolrOo"
+      },
+      {
+        "title": "The CRAZIEST Bike Accessories at MADE 2024",
+        "url": "https://www.youtube.com/watch?v=aqfexkwO_r4"
+      }
+    ]
+  },
+  {
+    "id": "jacks-sacks",
+    "name": "Jack's Sacks",
+    "website": "https://jacksbikesacks.com/",
+    "category": "Bags & Racks",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "",
+    "summary": "Jack's Sacks makes bikepacking bags, including frame sacks, bar bags, and fork bags.",
+    "featured_items": [
+      "Fork Sack"
+    ],
+    "source_videos": [
+      {
+        "title": "The CRAZIEST Bike Accessories at MADE 2024",
+        "url": "https://www.youtube.com/watch?v=aqfexkwO_r4"
+      }
+    ]
+  },
+  {
+    "id": "white-industries",
+    "name": "White Industries",
+    "website": "https://www.whiteind.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Petaluma, California",
+    "summary": "White Industries designs and manufactures precision bicycle components in Petaluma, California.",
+    "featured_items": [
+      "Desert Sage Cerakote collection",
+      "Silver chain rings",
+      "Brompton-specific hub"
+    ],
+    "source_videos": [
+      {
+        "title": "Best Bike Accessories at MADE 2026",
+        "url": "https://www.youtube.com/watch?v=NjodRPolrOo"
+      },
+      {
+        "title": "HOTTEST Accessories at MADE 2025!",
+        "url": "https://www.youtube.com/watch?v=bp19IGyL_HM"
+      },
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      },
+      {
+        "title": "The INSANE Bikes of MADE 2024",
+        "url": "https://www.youtube.com/watch?v=urVZfOGiqLo"
+      },
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "paul-component-engineering",
+    "name": "Paul Component Engineering",
+    "website": "https://www.paulcomp.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Chico, CA",
+    "summary": "Paul Component Engineering makes bicycle components, including brakes, cranks, and dropper levers.",
+    "featured_items": [
+      "Dropper trigger",
+      "Paul Components parts"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes of MADE 2024",
+        "url": "https://www.youtube.com/watch?v=urVZfOGiqLo"
+      },
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      }
+    ]
+  },
+  {
+    "id": "madrone-cycles",
+    "name": "Madrone Cycles",
+    "website": "https://madronecycles.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "Ashland, Oregon",
+    "summary": "Madrone Cycles makes the Jab rebuildable mechanical rear derailleur for mountain, gravel, and downhill bikes.",
+    "featured_items": [
+      "Jab derailleur",
+      "Jab downhill version"
+    ],
+    "source_videos": [
+      {
+        "title": "Best Bike Accessories at MADE 2026",
+        "url": "https://www.youtube.com/watch?v=NjodRPolrOo"
+      },
+      {
+        "title": "HOTTEST Accessories at MADE 2025!",
+        "url": "https://www.youtube.com/watch?v=bp19IGyL_HM"
+      },
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      }
+    ]
+  },
+  {
+    "id": "velocity-usa",
+    "name": "Velocity USA",
+    "website": "https://velocityusa.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Grand Rapids, Michigan",
+    "summary": "Velocity USA makes aluminum bicycle rims and handbuilt wheels in Grand Rapids, Michigan.",
+    "featured_items": [
+      "Velocity Atlas rims"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      },
+      {
+        "title": "These Bikes Are Unbelievable! (Bespoked 2025)",
+        "url": "https://www.youtube.com/watch?v=pXLViDCvloI"
+      },
+      {
+        "title": "INSANE Bikes and Accessories of BESPOKED 2025!",
+        "url": "https://www.youtube.com/watch?v=CfjEXK-Ajq0"
+      }
+    ]
+  },
+  {
+    "id": "simworks",
+    "name": "SimWorks",
+    "website": "https://sim-works.com/en/",
+    "category": "Components",
+    "riding_styles": [
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "SimWorks makes bicycle components and accessories, including handlebars, fenders, racks, stems, and seat posts.",
+    "featured_items": [
+      "80 mil fenders",
+      "Getaround bar",
+      "Fun 3 bars"
+    ],
+    "source_videos": [
+      {
+        "title": "INSANE Bikes and Accessories of BESPOKED 2025!",
+        "url": "https://www.youtube.com/watch?v=CfjEXK-Ajq0"
+      },
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      },
+      {
+        "title": "HOTTEST Accessories at MADE 2025!",
+        "url": "https://www.youtube.com/watch?v=bp19IGyL_HM"
+      },
+      {
+        "title": "The INSANE Bikes of MADE 2025!",
+        "url": "https://www.youtube.com/watch?v=R1uobeAJ0hA"
+      }
+    ]
+  },
+  {
+    "id": "sinewave-cycles",
+    "name": "Sinewave Cycles",
+    "website": "https://www.sinewavecycles.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Touring"
+    ],
+    "location": "",
+    "summary": "Sinewave Cycles designs bicycle accessories, including dynamo lighting and chargers.",
+    "featured_items": [
+      "Beacon"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      }
+    ]
+  },
+  {
+    "id": "ornot",
+    "name": "Ornot",
+    "website": "https://www.ornotbike.com/",
+    "category": "Apparel & Footwear",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "San Francisco",
+    "summary": "Ornot is an independent cycling apparel brand based in San Francisco, making jerseys, bib shorts, and related clothing.",
+    "featured_items": [
+      "UV trail shirt",
+      "Micro grid trail shirt",
+      "Lightweight full-finger glove"
+    ],
+    "source_videos": [
+      {
+        "title": "Best Bike Accessories at MADE 2026",
+        "url": "https://www.youtube.com/watch?v=NjodRPolrOo"
+      }
+    ]
+  },
+  {
+    "id": "pinebury",
+    "name": "Pinebury",
+    "website": "https://pinebury.us/",
+    "category": "Apparel & Footwear",
+    "riding_styles": [
+      "Gravel",
+      "Urban Errands"
+    ],
+    "location": "Maine",
+    "summary": "Pinebury makes merino wool cycling and outdoor apparel in the USA.",
+    "featured_items": [
+      "Every season merino wool jersey",
+      "Summer wool sun hoodie",
+      "Continental jersey"
+    ],
+    "source_videos": [
+      {
+        "title": "Best Bike Accessories at MADE 2026",
+        "url": "https://www.youtube.com/watch?v=NjodRPolrOo"
+      }
+    ]
+  },
+  {
+    "id": "bert",
+    "name": "BERT",
+    "website": "https://thebertshoe.com/",
+    "category": "Apparel & Footwear",
+    "riding_styles": [
+      "Touring"
+    ],
+    "location": "Colombia",
+    "summary": "BERT makes a compact, packable pre- and post-activity shoe in Colombia.",
+    "featured_items": [
+      "BERT pre and post activity shoe"
+    ],
+    "source_videos": [
+      {
+        "title": "Best Bike Accessories at MADE 2026",
+        "url": "https://www.youtube.com/watch?v=NjodRPolrOo"
+      }
+    ]
+  },
+  {
+    "id": "mura-cycling",
+    "name": "Mura Cycling",
+    "website": "https://muracycling.com/",
+    "category": "Apparel & Footwear",
+    "riding_styles": [
+      "Touring"
+    ],
+    "location": "Brno",
+    "summary": "Mura Cycling makes wool cycling clothing, including t-shirts, jerseys, and pants, locally around Brno.",
+    "featured_items": [
+      "Wool t-shirts and jerseys",
+      "Wool pants"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "efficient-velo-tools",
+    "name": "Efficient Velo Tools",
+    "website": "https://www.efficientvelo.com/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Touring"
+    ],
+    "location": "Washougal, Washington",
+    "summary": "Efficient Velo Tools manufactures bicycle repair tools and workstands in Washougal, Washington.",
+    "featured_items": [
+      "Field Unit Comp workstand",
+      "Field Pro workstand"
+    ],
+    "source_videos": [
+      {
+        "title": "Best Bike Accessories at MADE 2026",
+        "url": "https://www.youtube.com/watch?v=NjodRPolrOo"
+      }
+    ]
+  },
+  {
+    "id": "hunt-bike-wheels",
+    "name": "Hunt Bike Wheels",
+    "website": "https://www.huntbikewheels.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "",
+    "summary": "Hunt Bike Wheels makes wide tubeless-ready bicycle wheels and was featured showing its Limitless gravel racing wheelset.",
+    "featured_items": [
+      "Limitless gravel racing wheelset"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "ortlieb",
+    "name": "Ortlieb",
+    "website": "https://www.ortlieb.com/",
+    "category": "Bags & Racks",
+    "riding_styles": [
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "Germany",
+    "summary": "Ortlieb makes waterproof bicycle bags in Germany and showed its Cyber collection and Quick-Lock 2.2 mounting system.",
+    "featured_items": [
+      "Cyber collection",
+      "Quick-Lock 2.2"
+    ],
+    "source_videos": [
+      {
+        "title": "Hottest Bikes and Accessories from Europe´s Best Bike Show - Cycling World 2025",
+        "url": "https://www.youtube.com/watch?v=Hk38jqO4qTQ"
+      },
+      {
+        "title": "Hot Finds from Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=NeSRhh6IE0U"
+      }
+    ]
+  },
+  {
+    "id": "blue-lug",
+    "name": "Blue Lug",
+    "website": "https://global.bluelug.com/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Urban Errands",
+      "Touring"
+    ],
+    "location": "Tokyo, Japan",
+    "summary": "Blue Lug is a Tokyo bicycle brand whose saddle and milk crate were named in Path Less Pedaled show coverage.",
+    "featured_items": [
+      "Blue Lug saddle",
+      "Milk crate"
+    ],
+    "source_videos": [
+      {
+        "title": "INSANE Bikes and Accessories of BESPOKED 2025!",
+        "url": "https://www.youtube.com/watch?v=CfjEXK-Ajq0"
+      },
+      {
+        "title": "Best Bike Accessories at MADE 2026",
+        "url": "https://www.youtube.com/watch?v=NjodRPolrOo"
+      }
+    ]
+  },
+  {
+    "id": "rons-bikes",
+    "name": "Ron's Bikes",
+    "website": "https://ronsbikes.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel",
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "Ron's Bikes was featured for a collaboration with Shovel Research on a 44-tooth chainring that also acts as a spider.",
+    "featured_items": [
+      "Chainring and spider collaboration with Shovel Research"
+    ],
+    "source_videos": [
+      {
+        "title": "HOTTEST Accessories at MADE 2025!",
+        "url": "https://www.youtube.com/watch?v=bp19IGyL_HM"
+      }
+    ]
+  },
+  {
+    "id": "mks",
+    "name": "MKS",
+    "website": "https://mkspedal.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "MKS, Mikashima Seisakusho, makes bicycle pedals and showed a low-profile pedal prototype called the Orbiter.",
+    "featured_items": [
+      "Orbiter pedal prototype"
+    ],
+    "source_videos": [
+      {
+        "title": "INSANE Bike Inventions from Bespoked 2025",
+        "url": "https://www.youtube.com/watch?v=Ej8ebnl4_IU"
+      },
+      {
+        "title": "HOTTEST Accessories at MADE 2025!",
+        "url": "https://www.youtube.com/watch?v=bp19IGyL_HM"
+      }
+    ]
+  },
+  {
+    "id": "spurcycle",
+    "name": "Spurcycle",
+    "website": "https://www.spurcycle.com/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Urban Errands",
+      "Gravel"
+    ],
+    "location": "",
+    "summary": "Spurcycle makes bicycle bells and accessories and showed the R50 Pro mirror with toolless bar-end installation.",
+    "featured_items": [
+      "R50 Pro mirror"
+    ],
+    "source_videos": [
+      {
+        "title": "Best Bike Accessories at MADE 2026",
+        "url": "https://www.youtube.com/watch?v=NjodRPolrOo"
+      }
+    ]
+  },
+  {
+    "id": "doom-bars",
+    "name": "Doom Bars",
+    "website": "https://www.doombars.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel",
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "Doom Bars is a handlebar maker. Its maker, Katon, showed a raw-steel randonneur-inspired gravel and commuter bicycle fitted with a front rack.",
+    "featured_items": [
+      "Doom Bars"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      }
+    ]
+  },
+  {
+    "id": "stomp-lox",
+    "name": "Stomp Lox",
+    "website": "https://stomplox.com/",
+    "category": "Apparel & Footwear",
+    "riding_styles": [
+      "Urban Errands",
+      "Gravel"
+    ],
+    "location": "Japan",
+    "summary": "Stomp Lox makes bicycle shoes in Japan and collaborated on a minimalist clipless shoe called the Slack.",
+    "featured_items": [
+      "Slack clipless shoe"
+    ],
+    "source_videos": [
+      {
+        "title": "HOTTEST Accessories at MADE 2025!",
+        "url": "https://www.youtube.com/watch?v=bp19IGyL_HM"
+      }
+    ]
+  },
+  {
+    "id": "tanaka-metal-works",
+    "name": "Tanaka Metal Works",
+    "website": "https://www.tanakametalworks.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "Tanaka Metal Works makes bottle cages, racks, and fenders and showed colored bottle cages, including a side-loading cage.",
+    "featured_items": [
+      "Side-loading bottle cage"
+    ],
+    "source_videos": [
+      {
+        "title": "HOTTEST Accessories at MADE 2025!",
+        "url": "https://www.youtube.com/watch?v=bp19IGyL_HM"
+      },
+      {
+        "title": "The CRAZIEST Bike Accessories at MADE 2024",
+        "url": "https://www.youtube.com/watch?v=aqfexkwO_r4"
+      }
+    ]
+  },
+  {
+    "id": "appleman-bicycles",
+    "name": "Appleman Bicycles",
+    "website": "https://applemanbicycles.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "",
+    "summary": "Appleman Bicycles showed a range of cranks from short to normal lengths, in multiple colors, plus a direct-mount chainring.",
+    "featured_items": [
+      "Cranks",
+      "Direct-mount chainring"
+    ],
+    "source_videos": [
+      {
+        "title": "The CRAZIEST Bike Accessories at MADE 2024",
+        "url": "https://www.youtube.com/watch?v=aqfexkwO_r4"
+      }
+    ]
+  },
+  {
+    "id": "garbaruk",
+    "name": "Garbaruk",
+    "website": "https://global.garbaruk.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "",
+    "summary": "Garbaruk makes lightweight aftermarket drivetrain parts and showed lightweight cassettes and derailleur prototypes.",
+    "featured_items": [
+      "Lightweight cassette"
+    ],
+    "source_videos": [
+      {
+        "title": "INSANE Bikes and Accessories of BESPOKED 2025!",
+        "url": "https://www.youtube.com/watch?v=CfjEXK-Ajq0"
+      }
+    ]
+  },
+  {
+    "id": "velo-lab",
+    "name": "Velo Lab",
+    "website": "https://velo-lab.de/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "Velo Lab builds light cargo bicycles with cable steering and showed the Mini Rafa, its first 20-inch bicycle.",
+    "featured_items": [
+      "Mini Rafa"
+    ],
+    "source_videos": [
+      {
+        "title": "These Bikes Are Unbelievable! (Bespoked 2025)",
+        "url": "https://www.youtube.com/watch?v=pXLViDCvloI"
+      }
+    ]
+  },
+  {
+    "id": "brother-cycles",
+    "name": "Brother Cycles",
+    "website": "https://www.brothercycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "",
+    "summary": "Brother Cycles makes road, gravel, adventure, and mountain bike frames and showed an apocalypse build based on the Big Bro.",
+    "featured_items": [
+      "Big Bro"
+    ],
+    "source_videos": [
+      {
+        "title": "Apocalypse Bike Builds at BESPOKED Manchester",
+        "url": "https://www.youtube.com/watch?v=ixZm-Ul4RMI"
+      }
+    ]
+  },
+  {
+    "id": "berthoud-cycles",
+    "name": "Berthoud Cycles",
+    "website": "https://berthoudcycles.fr/en/",
+    "category": "Components",
+    "riding_styles": [
+      "Touring",
+      "Gravel"
+    ],
+    "location": "",
+    "summary": "Berthoud Cycles, the Gilles Berthoud brand, makes handmade bicycles, leather saddles, bags, and fenders. Its mudguards were named on a featured bicycle.",
+    "featured_items": [
+      "Gilles Berthoud mudguards"
+    ],
+    "source_videos": [
+      {
+        "title": "These Bikes Are Unbelievable! (Bespoked 2025)",
+        "url": "https://www.youtube.com/watch?v=pXLViDCvloI"
+      }
+    ]
+  },
+  {
+    "id": "crane-bell-co",
+    "name": "Crane Bell Co.",
+    "website": "https://www.cranebellco.com/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Urban Errands",
+      "Touring"
+    ],
+    "location": "Osaka, Japan",
+    "summary": "Crane Bell Co. makes bicycle bells in Osaka and showed a drop-bar bell that mounts in the end of the handlebar.",
+    "featured_items": [
+      "Handlebar-end bell"
+    ],
+    "source_videos": [
+      {
+        "title": "INSANE Bike Inventions from Bespoked 2025",
+        "url": "https://www.youtube.com/watch?v=Ej8ebnl4_IU"
+      },
+      {
+        "title": "Hot Finds from Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=NeSRhh6IE0U"
+      },
+      {
+        "title": "Best Bike Accessories at MADE 2026",
+        "url": "https://www.youtube.com/watch?v=NjodRPolrOo"
+      }
+    ]
+  },
+  {
+    "id": "ingrid-components",
+    "name": "Ingrid Components",
+    "website": "https://ingridcomponents.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "",
+    "summary": "Ingrid Components makes bicycle drivetrain parts and showed a push-pull thumb shifter for flat-bar bicycles, plus later shifters.",
+    "featured_items": [
+      "Ingrid shifter"
+    ],
+    "source_videos": [
+      {
+        "title": "The CRAZIEST Bike Accessories at MADE 2024",
+        "url": "https://www.youtube.com/watch?v=aqfexkwO_r4"
+      },
+      {
+        "title": "Hot Finds from Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=NeSRhh6IE0U"
+      }
+    ]
+  },
+  {
+    "id": "restrap",
+    "name": "Restrap",
+    "website": "https://restrap.com/",
+    "category": "Bags & Racks",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "",
+    "summary": "Restrap makes bicycle bags and showed a new milled seat-post rack with a small quick-release pannier setup.",
+    "featured_items": [
+      "Milled rack"
+    ],
+    "source_videos": [
+      {
+        "title": "Hot Finds from Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=NeSRhh6IE0U"
+      }
+    ]
+  },
+  {
+    "id": "swift-industries",
+    "name": "Swift Industries",
+    "website": "https://builtbyswift.com/",
+    "category": "Bags & Racks",
+    "riding_styles": [
+      "Gravel",
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "Swift Industries makes bicycle bags and showed its Luminary Collection, a patterned bag line inspired by the northern lights.",
+    "featured_items": [
+      "Luminary Collection"
+    ],
+    "source_videos": [
+      {
+        "title": "Hot Finds from Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=NeSRhh6IE0U"
+      }
+    ]
+  },
+  {
+    "id": "tout-terrain",
+    "name": "Tout Terrain",
+    "website": "https://tout-terrain.de/en",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Freiburg, Germany",
+    "summary": "Tout Terrain builds adventure bicycles in Freiburg and showed the Series 6.4, winner of the Cycling World Gravel Bike Silver Award.",
+    "featured_items": [
+      "Series 6.4"
+    ],
+    "source_videos": [
+      {
+        "title": "Crazy Bikes of Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=_tFrRWQ-Etw"
+      }
+    ]
+  },
+  {
+    "id": "bombtrack-bicycle-co",
+    "name": "Bombtrack Bicycle Co.",
+    "website": "https://bombtrack.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "Bombtrack Bicycle Co. makes gravel, touring, and urban bicycles and showed a Beyond frame build inspired by Dune.",
+    "featured_items": [
+      "Beyond"
+    ],
+    "source_videos": [
+      {
+        "title": "Hottest Bikes and Accessories from Europe´s Best Bike Show - Cycling World 2025",
+        "url": "https://www.youtube.com/watch?v=Hk38jqO4qTQ"
+      },
+      {
+        "title": "Crazy Bikes of Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=_tFrRWQ-Etw"
+      }
+    ]
+  },
+  {
+    "id": "seido-components",
+    "name": "Seido Components",
+    "website": "https://www.seido-components.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "",
+    "summary": "Seido Components is the parts brand founded by Bombtrack in 2021 and is known for carbon forks with embedded mounts.",
+    "featured_items": [
+      "Carbon fork"
+    ],
+    "source_videos": [
+      {
+        "title": "Hot Finds from Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=NeSRhh6IE0U"
+      }
+    ]
+  },
+  {
+    "id": "amity-jackets",
+    "name": "Amity",
+    "website": "https://amity-jackets.com/en-int",
+    "category": "Apparel & Footwear",
+    "riding_styles": [
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "Amity makes functional jackets for commuters and city riders and showed a stretch wool jacket with reflective details.",
+    "featured_items": [
+      "Stretch wool jacket"
+    ],
+    "source_videos": [
+      {
+        "title": "Hot Finds from Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=NeSRhh6IE0U"
+      }
+    ]
+  },
+  {
+    "id": "ostrich",
+    "name": "Ostrich",
+    "website": "https://ostrich-az.com/",
+    "category": "Bags & Racks",
+    "riding_styles": [
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "Ostrich makes bicycle bags and showed small hip bags that can strap to a belt or handlebar, plus a classic randonneur bag.",
+    "featured_items": [
+      "Hip bag",
+      "Randonneur bag"
+    ],
+    "source_videos": [
+      {
+        "title": "Hot Finds from Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=NeSRhh6IE0U"
+      }
+    ]
+  },
+  {
+    "id": "cyber-cycles",
+    "name": "Cyber Cycles",
+    "website": "https://cybercycles.de/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "",
+    "summary": "Cyber Cycles makes handmade bicycle components and showed the Tubby Spider and a titanium integrated handlebar and stem.",
+    "featured_items": [
+      "Tubby Spider",
+      "Titanium integrated handlebar and stem"
+    ],
+    "source_videos": [
+      {
+        "title": "INSANE Bike Inventions from Bespoked 2025",
+        "url": "https://www.youtube.com/watch?v=Ej8ebnl4_IU"
+      }
+    ]
+  },
+  {
+    "id": "growtac",
+    "name": "Growtac",
+    "website": "https://growtac.com/eng/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "",
+    "summary": "Growtac makes bicycle controls and showed the Equal control lever, which can be set up for indexed or friction shifting.",
+    "featured_items": [
+      "Equal control lever"
+    ],
+    "source_videos": [
+      {
+        "title": "🔥HOTTEST🔥 New Bike Gear from the MADE Show!",
+        "url": "https://www.youtube.com/watch?v=MIAeh6-HnnE"
+      },
+      {
+        "title": "The INSANE Bikes of MADE 2025!",
+        "url": "https://www.youtube.com/watch?v=R1uobeAJ0hA"
+      }
+    ]
+  },
+  {
+    "id": "monopole",
+    "name": "MONoPOLE",
+    "website": "https://monopole.cc/en",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Urban Errands"
+    ],
+    "location": "Switzerland",
+    "summary": "MONoPOLE builds a Swiss everyday cargo bike and showed several builds, including a drop-bar version.",
+    "featured_items": [
+      "Cargo bike"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes of Bespoked Dresden!",
+        "url": "https://www.youtube.com/watch?v=8O7wiYnqI4Y"
+      },
+      {
+        "title": "INSANE Bikes and Accessories of BESPOKED 2025!",
+        "url": "https://www.youtube.com/watch?v=CfjEXK-Ajq0"
+      }
+    ]
+  },
+  {
+    "id": "house-of-looptail",
+    "name": "House of Looptail",
+    "website": "https://www.houseoflooptail.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "United States",
+    "summary": "House of Looptail is a US project that brings back older 26-inch mountain bike and clunker tires and related products.",
+    "featured_items": [
+      "Retro 26-inch tires"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "fo-goods",
+    "name": "fO.goods",
+    "website": "https://www.fogoods.de/",
+    "category": "Bags & Racks",
+    "riding_styles": [
+      "Gravel",
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "fO.goods makes bicycle bags and showed the Nummer 9 handlebar bag with its 66 stabilizer.",
+    "featured_items": [
+      "Nummer 9 handlebar bag"
+    ],
+    "source_videos": [
+      {
+        "title": "Hot Finds from Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=NeSRhh6IE0U"
+      }
+    ]
+  },
+  {
+    "id": "gramm-tourpacking",
+    "name": "gramm tourpacking",
+    "website": "https://www.gramm-tourpacking.com/",
+    "category": "Bags & Racks",
+    "riding_styles": [
+      "Touring",
+      "Gravel"
+    ],
+    "location": "Berlin, Germany",
+    "summary": "gramm tourpacking makes bikepacking bags in Berlin and showed a top-tube bag, with bags also named on a Drust bicycle.",
+    "featured_items": [
+      "Top tube bag"
+    ],
+    "source_videos": [
+      {
+        "title": "INSANE Bike Inventions from Bespoked 2025",
+        "url": "https://www.youtube.com/watch?v=Ej8ebnl4_IU"
+      },
+      {
+        "title": "The INSANE Bikes of Bespoked Dresden!",
+        "url": "https://www.youtube.com/watch?v=8O7wiYnqI4Y"
+      }
+    ]
+  },
+  {
+    "id": "drust-cycles",
+    "name": "Drust Cycles",
+    "website": "https://drustcycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Touring",
+      "Gravel"
+    ],
+    "location": "Germany",
+    "summary": "Drust Cycles is a German builder and showed a travel ATB with an S and S coupler and a fork that partly disassembles.",
+    "featured_items": [
+      "Travel ATB"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes of Bespoked Dresden!",
+        "url": "https://www.youtube.com/watch?v=8O7wiYnqI4Y"
+      }
+    ]
+  },
+  {
+    "id": "pilot-cycles",
+    "name": "Pilot Cycles",
+    "website": "https://pilotcycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "Netherlands",
+    "summary": "Pilot Cycles is a Dutch brand that builds only titanium bicycles and showed a titanium gravel bike with a titanium fork.",
+    "featured_items": [
+      "Titanium gravel bike"
+    ],
+    "source_videos": [
+      {
+        "title": "Crazy Bikes of Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=_tFrRWQ-Etw"
+      }
+    ]
+  },
+  {
+    "id": "manufaktur-83",
+    "name": "Manufaktur 83",
+    "website": "https://manufaktur83.bike/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "Germany",
+    "summary": "Manufaktur 83, or M83, builds gravel bicycles in Germany and showed a patented front rack with two fork mounting points.",
+    "featured_items": [
+      "Patented front rack"
+    ],
+    "source_videos": [
+      {
+        "title": "Hottest Bikes and Accessories from Europe´s Best Bike Show - Cycling World 2025",
+        "url": "https://www.youtube.com/watch?v=Hk38jqO4qTQ"
+      }
+    ]
+  },
+  {
+    "id": "red-rebane",
+    "name": "Red Rebane",
+    "website": "https://easy-exo.de/",
+    "category": "Bags & Racks",
+    "riding_styles": [
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "Red Rebane makes the EXO cargo carrier, a removable load platform for carrying bags, equipment, and instruments by bicycle.",
+    "featured_items": [
+      "EXO cargo carrier"
+    ],
+    "source_videos": [
+      {
+        "title": "Hottest Bikes and Accessories from Europe´s Best Bike Show - Cycling World 2025",
+        "url": "https://www.youtube.com/watch?v=Hk38jqO4qTQ"
+      }
+    ]
+  },
+  {
+    "id": "buendia-bicycles",
+    "name": "Buendia Bicycles",
+    "website": "https://www.buendiabicycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Urban Errands",
+      "Gravel"
+    ],
+    "location": "",
+    "summary": "Buendia Bicycles builds custom steel frames and showed an everyday basket bicycle set up for casual overnight bikepacking.",
+    "featured_items": [
+      "Everyday basket bicycle"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      }
+    ]
+  },
+  {
+    "id": "firefly-bicycles",
+    "name": "Firefly Bicycles",
+    "website": "https://fireflybicycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Boston, MA",
+    "summary": "Firefly Bicycles builds custom titanium and carbon bicycles in Boston. A featured titanium bicycle and fork were made by Firefly.",
+    "featured_items": [
+      "Custom titanium bicycle"
+    ],
+    "source_videos": [
+      {
+        "title": "These Bikes Are Unbelievable! (Bespoked 2025)",
+        "url": "https://www.youtube.com/watch?v=pXLViDCvloI"
+      }
+    ]
+  },
+  {
+    "id": "endless-bikes",
+    "name": "Endless Bikes",
+    "website": "https://endless-bikes.de/en/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Urban Errands"
+    ],
+    "location": "Munich, Germany",
+    "summary": "Endless Bikes is a Munich workshop and cargo-bike maker and showed Lusty, a kids cargo bike, plus a mini velo.",
+    "featured_items": [
+      "Lusty kids cargo bike"
+    ],
+    "source_videos": [
+      {
+        "title": "These Bikes Are Unbelievable! (Bespoked 2025)",
+        "url": "https://www.youtube.com/watch?v=pXLViDCvloI"
+      }
+    ]
+  },
+  {
+    "id": "silk-cycles",
+    "name": "Silk Cycles",
+    "website": "https://www.silkcycle.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Urban Errands",
+      "Touring"
+    ],
+    "location": "",
+    "summary": "Silk Cycles showed the Silk Tension folding bicycle, sized for Japanese train rules and using Dyneema.",
+    "featured_items": [
+      "Silk Tension folding bicycle"
+    ],
+    "source_videos": [
+      {
+        "title": "Crazy Bikes of Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=_tFrRWQ-Etw"
+      }
+    ]
+  },
+  {
+    "id": "blackheart-bike-company",
+    "name": "BlackHeart Bike Company",
+    "website": "https://blackheartbikeco.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "",
+    "summary": "BlackHeart Bike Company makes titanium and aluminum road and gravel bicycles and showed a new titanium gravel bicycle.",
+    "featured_items": [
+      "Titanium gravel bicycle"
+    ],
+    "source_videos": [
+      {
+        "title": "Hottest Bikes and Accessories from Europe´s Best Bike Show - Cycling World 2025",
+        "url": "https://www.youtube.com/watch?v=Hk38jqO4qTQ"
+      }
+    ]
+  },
+  {
+    "id": "ultradynamico",
+    "name": "Ultradynamico",
+    "website": "https://ultradynamico.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "",
+    "summary": "Ultradynamico makes bicycle tires. Its tires were named on featured gravel and bikepacking builds.",
+    "featured_items": [
+      "Ultradynamico tires"
+    ],
+    "source_videos": [
+      {
+        "title": "Hottest Bikes and Accessories from Europe´s Best Bike Show - Cycling World 2025",
+        "url": "https://www.youtube.com/watch?v=Hk38jqO4qTQ"
+      },
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "tannenwald",
+    "name": "Tannenwald",
+    "website": "https://www.tannenwald-bikes.de/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Rhineland-Pfalz, Germany",
+    "summary": "Tannenwald builds custom-geometry steel and titanium bicycles in Rhineland-Pfalz, including the touring-oriented Vogelfrei.",
+    "featured_items": [
+      "Vogelfrei"
+    ],
+    "source_videos": [
+      {
+        "title": "Crazy Bikes of Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=_tFrRWQ-Etw"
+      }
+    ]
+  },
+  {
+    "id": "capsuled",
+    "name": "Capsuled",
+    "website": "https://www.capsuled.cc/en/",
+    "category": "Bags & Racks",
+    "riding_styles": [
+      "Gravel",
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "Capsuled makes bikepacking and commuting bags and showed bikepacking bags with a transparent window so packed contents stay visible.",
+    "featured_items": [
+      "Bikepacking bag with transparent window"
+    ],
+    "source_videos": [
+      {
+        "title": "Hottest Bikes and Accessories from Europe´s Best Bike Show - Cycling World 2025",
+        "url": "https://www.youtube.com/watch?v=Hk38jqO4qTQ"
+      }
+    ]
+  },
+  {
+    "id": "stolen-garage",
+    "name": "Stolen Garage",
+    "website": "https://www.stolengarage.cc/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Paris, France",
+    "summary": "Stolen Garage builds custom steel and stainless frames in Paris and showed a custom touring gravel bicycle.",
+    "featured_items": [
+      "Custom touring gravel bicycle"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      }
+    ]
+  },
+  {
+    "id": "alberto",
+    "name": "Alberto",
+    "website": "https://www.alberto-pants.com/",
+    "category": "Apparel & Footwear",
+    "riding_styles": [
+      "Urban Errands"
+    ],
+    "location": "Mönchengladbach, Germany",
+    "summary": "Alberto is a pants maker from Mönchengladbach and showed waterproof, four-way-stretch bike jeans with reflective details.",
+    "featured_items": [
+      "Bike jeans"
+    ],
+    "source_videos": [
+      {
+        "title": "Hot Finds from Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=NeSRhh6IE0U"
+      }
+    ]
+  },
+  {
+    "id": "wren-sports",
+    "name": "Wren Sports",
+    "website": "https://wrensports.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "",
+    "summary": "Wren Sports is known for inverted suspension forks, which can carry a rack that does not move with the fork.",
+    "featured_items": [
+      "Inverted suspension fork"
+    ],
+    "source_videos": [
+      {
+        "title": "🔥HOTTEST🔥 New Bike Gear from the MADE Show!",
+        "url": "https://www.youtube.com/watch?v=MIAeh6-HnnE"
+      }
+    ]
+  },
+  {
+    "id": "wert-cycling",
+    "name": "Wert Cycling",
+    "website": "https://ridewert.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel"
+    ],
+    "location": "",
+    "summary": "Wert Cycling makes bicycle components and showed the STW titanium crankset, designed around stiffness or strength to weight.",
+    "featured_items": [
+      "STW titanium crankset"
+    ],
+    "source_videos": [
+      {
+        "title": "INSANE Bike Inventions from Bespoked 2025",
+        "url": "https://www.youtube.com/watch?v=Ej8ebnl4_IU"
+      }
+    ]
+  },
+  {
+    "id": "klickfix",
+    "name": "KLICKfix",
+    "website": "https://klickfix.com/en/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Urban Errands",
+      "Touring"
+    ],
+    "location": "",
+    "summary": "KLICKfix makes bicycle bag and rack mounting systems and had a booth displaying bags from the kids brand Lorie.",
+    "featured_items": [
+      "KLICKfix mounting system"
+    ],
+    "source_videos": [
+      {
+        "title": "Hot Finds from Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=NeSRhh6IE0U"
+      }
+    ]
+  },
+  {
+    "id": "pinion",
+    "name": "Pinion",
+    "website": "https://pinion.eu/",
+    "category": "Components",
+    "riding_styles": [
+      "Touring",
+      "Gravel"
+    ],
+    "location": "",
+    "summary": "Pinion makes bicycle gearboxes. Its booth showed a bicycle fitted with the Pinion P18.",
+    "featured_items": [
+      "Pinion P18"
+    ],
+    "source_videos": [
+      {
+        "title": "These Bikes Are Unbelievable! (Bespoked 2025)",
+        "url": "https://www.youtube.com/watch?v=pXLViDCvloI"
+      }
+    ]
+  },
+  {
+    "id": "hope-tech",
+    "name": "Hope Tech",
+    "website": "https://www.hopetech.com/",
+    "category": "Components",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Barnoldswick, England",
+    "summary": "Hope Tech makes bicycle components in Barnoldswick, England. Its brakes, hubs, rotors, and wheels were named on featured bicycles.",
+    "featured_items": [
+      "Hope brakes",
+      "Hope wheels"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      },
+      {
+        "title": "These Bikes Are Unbelievable! (Bespoked 2025)",
+        "url": "https://www.youtube.com/watch?v=pXLViDCvloI"
+      },
+      {
+        "title": "Crazy Bikes of Cycling World 2026",
+        "url": "https://www.youtube.com/watch?v=_tFrRWQ-Etw"
+      }
+    ]
+  },
+  {
+    "id": "busch-muller",
+    "name": "Busch + Müller",
+    "website": "https://bumm.de/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "",
+    "summary": "Busch + Müller makes bicycle lights, indicators, and mirrors. Its front and rear dynamo lights were named on featured bicycles.",
+    "featured_items": [
+      "Dynamo lights"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes at Bespoked Dresden 2026",
+        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      },
+      {
+        "title": "Hottest Bikes and Accessories from Europe´s Best Bike Show - Cycling World 2025",
+        "url": "https://www.youtube.com/watch?v=Hk38jqO4qTQ"
+      }
+    ]
+  },
+  {
+    "id": "fern-bicycles",
+    "name": "Fern Bicycles",
+    "website": "https://fern-fahrraeder.de/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Touring",
+      "Gravel"
+    ],
+    "location": "Berlin, Germany",
+    "summary": "Fern Bicycles builds custom steel bicycles and bikepacking gear in Berlin and shared a booth with gramm tourpacking.",
+    "featured_items": [
+      "Custom steel bicycle"
+    ],
+    "source_videos": [
+      {
+        "title": "The INSANE Bikes of Bespoked Dresden!",
+        "url": "https://www.youtube.com/watch?v=8O7wiYnqI4Y"
+      }
+    ]
+  }
+]

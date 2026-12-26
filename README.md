@@ -1,1 +1,55 @@
-# veredero
+# Veredero
+
+Independent bike and gear directory for gravel, touring, and urban errand riding.
+
+Production site: [https://veredero.com](https://veredero.com)
+
+## Stack
+
+- Next.js App Router
+- TypeScript
+- Tailwind CSS
+- Static maker pages generated from `src/data/makers.json`
+
+## Local development
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+## Production build
+
+```bash
+npm run build
+npm start
+```
+
+## Deploy on Vercel
+
+1. Import this repository into Vercel.
+2. Framework preset: Next.js.
+3. Attach the custom domain `veredero.com`.
+
+No environment variables are required for the current launch.
+
+## Catalog
+
+The verified seed catalog lives at `src/data/makers.json`. The directory renders every maker in that file. Maker profiles are statically generated at `/makers/[id]`.
+
+## Launch notes
+
+- Text-only maker cards and profiles; no product photography.
+- Newsletter signup validates email and shows a confirmation state. Wire it to Resend in a later step.
+- Outbound maker website links include `data-maker-id` for later PostHog click tracking.
+- Maker update, claim, and removal requests use `mailto:hello@veredero.com`.
+
+## Scripts
+
+- `npm run dev` — local development
+- `npm run build` — production build
+- `npm start` — serve the production build
+- `npm run lint` — ESLint
+- `npm run typecheck` — TypeScript

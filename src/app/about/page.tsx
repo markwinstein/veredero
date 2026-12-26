@@ -1,0 +1,104 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { MAKER_COUNT, SITE } from "@/lib/makers";
+
+export const metadata: Metadata = {
+  title: "About",
+  description:
+    "Veredero is an independent directory of small bicycle and gear makers for gravel, touring, and urban errand riding.",
+  alternates: {
+    canonical: "/about",
+  },
+};
+
+export default function AboutPage() {
+  return (
+    <div className="site-shell py-10">
+      <p className="eyebrow">About the directory</p>
+      <h1 className="mono mt-3 max-w-3xl text-[1.9rem] leading-tight font-medium text-ink">
+        A field guide to independent makers, written for people who ride.
+      </h1>
+      <div className="mt-6 max-w-2xl space-y-4 text-[1rem] leading-relaxed text-ink-muted">
+        <p>
+          Veredero collects small workshops and independent brands that make
+          bicycles, bags, components, apparel, and tools for gravel roads,
+          loaded touring, and everyday urban errands.
+        </p>
+        <p>
+          The launch catalog lists {MAKER_COUNT} makers. Each profile is a
+          text-only record: location, category, riding styles, featured gear,
+          source references, and a direct link to the maker&apos;s own website.
+          We do not host product photography.
+        </p>
+        <p>
+          The directory is meant to be useful in the workshop sense of the
+          word. Filter by riding style or category, search by maker, gear, or
+          place, then go straight to the people who build the kit.
+        </p>
+      </div>
+
+      <dl className="spec-grid mt-10 max-w-3xl">
+        <div className="spec-cell">
+          <dt className="mono text-[0.68rem] tracking-[0.14em] text-ink-muted">
+            FOCUS
+          </dt>
+          <dd className="mono mt-1 text-[0.92rem] text-ink">
+            Gravel, touring, urban errands
+          </dd>
+        </div>
+        <div className="spec-cell">
+          <dt className="mono text-[0.68rem] tracking-[0.14em] text-ink-muted">
+            CATALOG
+          </dt>
+          <dd className="mono mt-1 text-[0.92rem] text-ink">
+            {MAKER_COUNT} independent makers
+          </dd>
+        </div>
+        <div className="spec-cell">
+          <dt className="mono text-[0.68rem] tracking-[0.14em] text-ink-muted">
+            LISTINGS
+          </dt>
+          <dd className="mono mt-1 text-[0.92rem] text-ink">
+            Text-only maker profiles
+          </dd>
+        </div>
+        <div className="spec-cell">
+          <dt className="mono text-[0.68rem] tracking-[0.14em] text-ink-muted">
+            CONTACT
+          </dt>
+          <dd className="mt-1">
+            <a
+              href={`mailto:${SITE.email}`}
+              className="mono text-[0.92rem] text-accent no-underline hover:underline"
+            >
+              {SITE.email}
+            </a>
+          </dd>
+        </div>
+      </dl>
+
+      <section className="mt-10 max-w-2xl">
+        <h2 className="mono text-[0.78rem] tracking-[0.16em] text-ink-muted">
+          MAKERS
+        </h2>
+        <p className="mt-3 text-[0.98rem] leading-relaxed text-ink-muted">
+          If you build bikes or gear and want a listing updated, claimed, or
+          removed, write to{" "}
+          <a
+            href={`mailto:${SITE.email}?subject=Maker%20listing`}
+            className="text-accent no-underline hover:underline"
+          >
+            {SITE.email}
+          </a>
+          . Sponsorship inquiries can use the same address.
+        </p>
+      </section>
+
+      <p className="mt-8">
+        <Link href="/" className="mono text-[0.78rem] text-accent no-underline">
+          ← Browse the directory
+        </Link>
+      </p>
+    </div>
+  );
+}
