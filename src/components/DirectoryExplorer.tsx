@@ -138,7 +138,7 @@ export function DirectoryExplorer({ makers, initialFilters }: Props) {
         className="catalog-anchor mt-6 flex flex-wrap items-center justify-between gap-3"
       >
         <p className="mono text-[0.75rem] text-ink-muted" aria-live="polite">
-          Showing {results.length} {results.length === 1 ? "maker" : "makers"}
+          {filtersActive ? "Matching makers" : "Makers"}
         </p>
         {filtersActive ? (
           <button

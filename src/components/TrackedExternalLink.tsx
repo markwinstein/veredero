@@ -73,7 +73,7 @@ export function TrackedExternalLink({
   }
 
   return (
-    <a href={href} onClick={handleClick} {...rest}>
+    <a href={href} onClick={handleClick} {...rest} data-listing-outbound="true">
       {children}
     </a>
   );
