@@ -38,6 +38,15 @@ export async function generateMetadata({
       title: `${maker.name} · Veredero`,
       description: maker.summary,
       url: `/makers/${maker.id}`,
+      images: [
+        {
+          url: "/opengraph-image.png",
+          width: 1200,
+          height: 630,
+          alt: "Veredero — Independent Bike & Gear Makers",
+          type: "image/png",
+        },
+      ],
     },
   };
 }
