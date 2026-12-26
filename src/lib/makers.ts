@@ -161,5 +161,4 @@ export const SITE = {
   tagline: "Independent Bike & Gear Directory",
   description:
     "A field guide to independent makers of gear and bicycles for gravel, touring, and errands.",
-  email: "hello@veredero.com",
 } as const;

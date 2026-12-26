@@ -8,7 +8,6 @@ import {
   locationLabel,
   makers,
   relatedMakers,
-  SITE,
   websiteLabel,
 } from "@/lib/makers";
 
@@ -238,15 +237,13 @@ export default async function MakerDetailPage({
 
       <p className="mono mt-10 text-[0.72rem] leading-relaxed text-ink-muted">
         Are you this maker? Request an update, claim this listing, or ask for
-        removal at{" "}
-        <a
-          href={`mailto:${SITE.email}?subject=${encodeURIComponent(
-            `Maker listing: ${maker.name}`,
-          )}`}
+        removal with the{" "}
+        <Link
+          href="/contact?topic=maker"
           className="text-accent no-underline hover:underline"
         >
-          {SITE.email}
-        </a>
+          maker contact form
+        </Link>
         .
       </p>
     </div>
