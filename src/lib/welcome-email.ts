@@ -1,23 +1,31 @@
+import { escapeHtml } from "@/lib/unsubscribe";
+
 const SITE_URL = "https://veredero.com";
+const SITE_LABEL = "veredero.com";
 const REPLY_EMAIL = "hello@veredero.com";
 
 export const WELCOME_SUBJECT = "Welcome to Veredero";
 
-export function buildWelcomeText(): string {
+export function buildWelcomeText(unsubscribeUrl: string): string {
   return [
     "Welcome to Veredero.",
     "",
-    "You will receive one weekly issue every Tuesday at 8:17 a.m. Each issue features five independent makers and standout gear picks for gravel, touring, and in-town errands.",
+    "You will receive one weekly issue every Tuesday morning. Each issue features five independent makers and standout gear picks for gravel, touring, and in-town errands.",
     "",
     `Browse the directory: ${SITE_URL}`,
     "",
     `If you know an independent maker who belongs in the directory, reply to ${REPLY_EMAIL} and tell us who they are.`,
     "",
     "— Veredero",
+    "",
+    `${SITE_LABEL}: ${SITE_URL}`,
+    `Unsubscribe: ${unsubscribeUrl}`,
   ].join("\n");
 }
 
-export function buildWelcomeHtml(): string {
+export function buildWelcomeHtml(unsubscribeUrl: string): string {
+  const safeUnsubscribeUrl = escapeHtml(unsubscribeUrl);
+
   return `<!DOCTYPE html>
 <html lang="en" dir="ltr">
   <head>
@@ -54,11 +62,7 @@ export function buildWelcomeHtml(): string {
                     You are on the list for independent gear and bicycles made for gravel, touring, and in-town errands.
                   </p>
                   <p style="margin:0 0 16px 0;">
-                    Every Tuesday at 8:17 a.m. you will receive one weekly issue featuring five independent makers and standout gear picks.
-                  </p>
-                  <p style="margin:0 0 16px 0;">
-                    Start with the directory at
-                    <a href="${SITE_URL}" style="color:#2D5A3D;text-decoration:underline;">veredero.com</a>.
+                    Every Tuesday morning you will receive one weekly issue featuring five independent makers and standout gear picks.
                   </p>
                   <p style="margin:0 0 24px 0;">
                     If you know an independent maker who belongs here, reply to
@@ -70,6 +74,11 @@ export function buildWelcomeHtml(): string {
               <tr>
                 <td style="padding:16px 28px 28px 28px;border-top:1px solid rgba(28,27,24,0.16);font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:0.08em;color:#6D685F;">
                   INDEPENDENT BIKE &amp; GEAR DIRECTORY
+                  <div style="margin-top:12px;letter-spacing:0.04em;">
+                    <a href="${SITE_URL}" style="color:#2D5A3D;text-decoration:underline;">${SITE_LABEL}</a>
+                    <span style="color:#6D685F;"> · </span>
+                    <a href="${safeUnsubscribeUrl}" style="color:#2D5A3D;text-decoration:underline;">Unsubscribe</a>
+                  </div>
                 </td>
               </tr>
             </table>
