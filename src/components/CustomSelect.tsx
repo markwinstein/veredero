@@ -41,6 +41,7 @@ export function CustomSelect<T extends string>({
   const listboxId = `${reactId}-listbox`;
   const rootRef = useRef<HTMLDivElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
+  const menuRef = useRef<HTMLUListElement>(null);
   const optionRefs = useRef<Array<HTMLLIElement | null>>([]);
   const [open, setOpen] = useState(false);
   const selectedIndex = Math.max(
@@ -89,6 +90,7 @@ export function CustomSelect<T extends string>({
 
   useEffect(() => {
     if (!open) return;
+    menuRef.current?.scrollIntoView({ block: "nearest", inline: "nearest" });
     optionRefs.current[activeIndex]?.scrollIntoView({ block: "nearest" });
   }, [activeIndex, open]);
 
@@ -194,6 +196,7 @@ export function CustomSelect<T extends string>({
 
       {open ? (
         <ul
+          ref={menuRef}
           id={listboxId}
           className="custom-select-menu"
           role="listbox"
