@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { MAKER_COUNT, SITE } from "@/lib/makers";
+import { SITE } from "@/lib/makers";
 
 export const metadata: Metadata = {
   title: "About",
@@ -25,10 +25,9 @@ export default function AboutPage() {
           loaded touring, and everyday urban errands.
         </p>
         <p>
-          The launch catalog lists {MAKER_COUNT} makers. Each profile is a
-          text-only record: location, category, riding styles, featured gear,
-          source references, and a direct link to the maker&apos;s own website.
-          We do not host product photography.
+          Each profile is a text-only record: location, category, riding styles,
+          featured gear, source references, and a direct link to the
+          maker&apos;s own website. We do not host product photography.
         </p>
         <p>
           The directory is meant to be useful in the workshop sense of the
@@ -51,7 +50,7 @@ export default function AboutPage() {
             CATALOG
           </dt>
           <dd className="mono mt-1 text-[0.92rem] text-ink">
-            {MAKER_COUNT} independent makers
+            Independent makers
           </dd>
         </div>
         <div className="spec-cell">
