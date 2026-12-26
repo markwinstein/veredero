@@ -227,7 +227,7 @@ body {
 .custom-select-chevron {
   position: absolute;
   top: 50%;
-  right: 15px;
+  right: 13px;
   width: 12px;
   height: 12px;
   color: var(--ink);

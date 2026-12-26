@@ -16,7 +16,7 @@ import {
   type RidingStyle,
 } from "@/lib/types";
 
-const PAGE_SIZE = 24;
+const PAGE_SIZE = 18;
 
 type Props = {
   makers: Maker[];
@@ -97,7 +97,7 @@ export function DirectoryExplorer({ makers, initialFilters }: Props) {
           <p className="eyebrow">A field guide to independent makers</p>
           <h1 className="mono mt-3 text-[1.7rem] leading-tight font-medium text-ink sm:text-[2.05rem]">
             Gear and bicycles from small makers, for gravel, touring, and
-            errands.
+            in-town errands.
           </h1>
         </div>
         <label className="block w-full lg:max-w-xs">
