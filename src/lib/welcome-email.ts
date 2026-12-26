@@ -3,6 +3,7 @@ import { escapeHtml } from "@/lib/unsubscribe";
 const SITE_URL = "https://veredero.com";
 const SITE_LABEL = "veredero.com";
 const REPLY_EMAIL = "hello@veredero.com";
+const POSTAL_ADDRESS = "500 Westover Dr #7506 · Sanford, NC 27330 · USA";
 
 export const WELCOME_SUBJECT = "Welcome to Veredero";
 
@@ -20,6 +21,7 @@ export function buildWelcomeText(unsubscribeUrl: string): string {
     "",
     `${SITE_LABEL}: ${SITE_URL}`,
     `unsubscribe: ${unsubscribeUrl}`,
+    POSTAL_ADDRESS,
   ].join("\n");
 }
 
@@ -78,6 +80,9 @@ export function buildWelcomeHtml(unsubscribeUrl: string): string {
                     <a href="${SITE_URL}" style="color:#2D5A3D;text-decoration:underline;">${SITE_LABEL}</a>
                     <span style="color:#6D685F;"> · </span>
                     <a href="${safeUnsubscribeUrl}" style="color:#2D5A3D;text-decoration:underline;">unsubscribe</a>
+                  </div>
+                  <div style="margin-top:10px;letter-spacing:0.04em;line-height:1.5;color:#6D685F;">
+                    ${POSTAL_ADDRESS}
                   </div>
                 </td>
               </tr>
