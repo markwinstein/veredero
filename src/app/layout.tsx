@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Mono, Inter } from "next/font/google";
 import { Header } from "@/components/Header";
+import { NewsletterPrompt } from "@/components/NewsletterPrompt";
 import { PostHogProvider } from "@/components/PostHogProvider";
 import { SponsorBar } from "@/components/SponsorBar";
 import { SITE } from "@/lib/makers";
@@ -97,6 +98,7 @@ export default function RootLayout({
             {children}
           </main>
           <SponsorBar />
+          <NewsletterPrompt />
         </PostHogProvider>
       </body>
     </html>
