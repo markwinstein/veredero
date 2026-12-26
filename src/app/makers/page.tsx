@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { locationLabel, makers, makersByLetter, MAKER_COUNT } from "@/lib/makers";
+import { locationLabel, makersByLetter } from "@/lib/makers";
 
 export const metadata: Metadata = {
   title: "Makers",
@@ -21,9 +21,8 @@ export default function MakersIndexPage() {
         All makers, A–Z
       </h1>
       <p className="mt-3 max-w-2xl text-[0.98rem] leading-relaxed text-ink-muted">
-        {MAKER_COUNT} independent workshops and small brands making bicycles,
-        bags, components, apparel, and tools for gravel, touring, and urban
-        errands.
+        Independent workshops and small brands making bicycles, bags,
+        components, apparel, and tools for gravel, touring, and urban errands.
       </p>
 
       <nav aria-label="Alphabetical" className="mt-6 flex flex-wrap gap-2">
@@ -66,7 +65,7 @@ export default function MakersIndexPage() {
           ← Back to the directory
         </Link>
       </p>
-      <p className="sr-only">{makers.length} makers listed.</p>
+      <p className="sr-only">Makers listed.</p>
     </div>
   );
 }
