@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { MakerCard } from "@/components/MakerCard";
 import {
   categorySlug,
@@ -15,6 +15,8 @@ import {
   type Maker,
   type RidingStyle,
 } from "@/lib/types";
+
+const PAGE_SIZE = 24;
 
 type Props = {
   makers: Maker[];
@@ -33,12 +35,37 @@ function writeFiltersToUrl(filters: DirectoryFilters) {
   window.history.replaceState(null, "", next);
 }
 
+function pageItems(current: number, total: number): Array<number | "ellipsis"> {
+  if (total <= 7) {
+    return Array.from({ length: total }, (_, index) => index + 1);
+  }
+
+  const items: Array<number | "ellipsis"> = [1];
+  const start = Math.max(2, current - 1);
+  const end = Math.min(total - 1, current + 1);
+
+  if (start > 2) items.push("ellipsis");
+  for (let page = start; page <= end; page += 1) items.push(page);
+  if (end < total - 1) items.push("ellipsis");
+  items.push(total);
+  return items;
+}
+
 export function DirectoryExplorer({ makers, initialFilters }: Props) {
   const [filters, setFilters] = useState<DirectoryFilters>(initialFilters);
+  const [page, setPage] = useState(1);
+  const catalogRef = useRef<HTMLDivElement>(null);
 
   const results = useMemo(
     () => filterMakers(makers, filters),
     [makers, filters],
+  );
+
+  const pageCount = Math.max(1, Math.ceil(results.length / PAGE_SIZE));
+  const currentPage = Math.min(page, pageCount);
+  const pageResults = results.slice(
+    (currentPage - 1) * PAGE_SIZE,
+    currentPage * PAGE_SIZE,
   );
 
   const filtersActive =
@@ -48,11 +75,19 @@ export function DirectoryExplorer({ makers, initialFilters }: Props) {
 
   function update(next: DirectoryFilters) {
     setFilters(next);
+    setPage(1);
     writeFiltersToUrl(next);
   }
 
   function clearFilters() {
     update({ query: "", style: "All", category: "All" });
+  }
+
+  function goToPage(nextPage: number) {
+    const clamped = Math.min(pageCount, Math.max(1, nextPage));
+    if (clamped === currentPage) return;
+    setPage(clamped);
+    catalogRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   return (
@@ -98,7 +133,10 @@ export function DirectoryExplorer({ makers, initialFilters }: Props) {
         />
       </div>
 
-      <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
+      <div
+        ref={catalogRef}
+        className="catalog-anchor mt-6 flex flex-wrap items-center justify-between gap-3"
+      >
         <p className="mono text-[0.75rem] text-ink-muted" aria-live="polite">
           Showing {results.length} {results.length === 1 ? "maker" : "makers"}
         </p>
@@ -114,11 +152,20 @@ export function DirectoryExplorer({ makers, initialFilters }: Props) {
       </div>
 
       {results.length > 0 ? (
-        <div className="maker-grid mt-5">
-          {results.map((maker) => (
-            <MakerCard key={maker.id} maker={maker} />
-          ))}
-        </div>
+        <>
+          <div className="maker-grid mt-5">
+            {pageResults.map((maker) => (
+              <MakerCard key={maker.id} maker={maker} />
+            ))}
+          </div>
+          {pageCount > 1 ? (
+            <DirectoryPagination
+              page={currentPage}
+              pageCount={pageCount}
+              onPageChange={goToPage}
+            />
+          ) : null}
+        </>
       ) : (
         <div className="hairline mt-5 bg-paper-raised px-5 py-10 text-center">
           <p className="mono text-sm text-ink">No makers match these filters.</p>
@@ -132,6 +179,68 @@ export function DirectoryExplorer({ makers, initialFilters }: Props) {
         </div>
       )}
     </div>
+  );
+}
+
+function DirectoryPagination({
+  page,
+  pageCount,
+  onPageChange,
+}: {
+  page: number;
+  pageCount: number;
+  onPageChange: (page: number) => void;
+}) {
+  const items = pageItems(page, pageCount);
+
+  return (
+    <nav className="directory-pagination" aria-label="Directory pages">
+      <p className="directory-pagination-status">
+        Page {page} of {pageCount}
+      </p>
+      <div className="directory-pagination-controls">
+        <button
+          type="button"
+          className="directory-pagination-btn"
+          aria-label="Previous page"
+          disabled={page <= 1}
+          onClick={() => onPageChange(page - 1)}
+        >
+          ←
+        </button>
+        {items.map((item, index) =>
+          item === "ellipsis" ? (
+            <span
+              key={`ellipsis-${index}`}
+              className="directory-pagination-ellipsis"
+              aria-hidden="true"
+            >
+              …
+            </span>
+          ) : (
+            <button
+              key={item}
+              type="button"
+              className="directory-pagination-btn"
+              aria-label={`Page ${item}`}
+              aria-current={item === page ? "page" : undefined}
+              onClick={() => onPageChange(item)}
+            >
+              {item}
+            </button>
+          ),
+        )}
+        <button
+          type="button"
+          className="directory-pagination-btn"
+          aria-label="Next page"
+          disabled={page >= pageCount}
+          onClick={() => onPageChange(page + 1)}
+        >
+          →
+        </button>
+      </div>
+    </nav>
   );
 }
 

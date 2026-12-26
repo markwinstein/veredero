@@ -2,6 +2,7 @@
 
 import { FormEvent, useState } from "react";
 import { useSearchParams } from "next/navigation";
+import { CustomSelect } from "@/components/CustomSelect";
 import {
   CONTACT_LIMITS,
   CONTACT_TOPICS,
@@ -148,26 +149,26 @@ function ContactFormFields({ initialTopic }: { initialTopic: ContactTopic }) {
           />
         </label>
 
-        <label className="block">
-          <span className="mono text-[0.68rem] tracking-[0.14em] text-ink-muted">
+        <div className="block">
+          <span
+            id="contact-topic-label"
+            className="mono text-[0.68rem] tracking-[0.14em] text-ink-muted"
+          >
             TOPIC
           </span>
-          <select
-            className="field mt-2"
+          <CustomSelect
+            id="contact-topic"
+            className="mt-2"
             name="topic"
+            labelledBy="contact-topic-label"
             value={topic}
-            onChange={(event) => {
-              setTopic(parseContactTopic(event.target.value));
+            options={CONTACT_TOPICS}
+            onChange={(next) => {
+              setTopic(parseContactTopic(next));
               if (status === "error") setStatus("idle");
             }}
-          >
-            {CONTACT_TOPICS.map((item) => (
-              <option key={item.value} value={item.value}>
-                {item.label}
-              </option>
-            ))}
-          </select>
-        </label>
+          />
+        </div>
 
         <label className="block">
           <span className="mono text-[0.68rem] tracking-[0.14em] text-ink-muted">
