@@ -1,4 +1,4 @@
-import { SITE } from "@/lib/makers";
+import Link from "next/link";
 
 export function SponsorBar() {
   return (
@@ -14,12 +14,12 @@ export function SponsorBar() {
             <span className="text-ink-muted"> · slot available</span>
           </p>
         </div>
-        <a
-          href={`mailto:${SITE.email}?subject=Sponsor%20Veredero`}
+        <Link
+          href="/contact?topic=sponsor"
           className="mono text-[0.75rem] text-accent no-underline hover:underline"
         >
           Sponsor this directory →
-        </a>
+        </Link>
       </div>
     </aside>
   );

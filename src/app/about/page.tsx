@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { SITE } from "@/lib/makers";
 
 export const metadata: Metadata = {
   title: "About",
@@ -66,12 +65,12 @@ export default function AboutPage() {
             CONTACT
           </dt>
           <dd className="mt-1">
-            <a
-              href={`mailto:${SITE.email}`}
+            <Link
+              href="/contact"
               className="mono text-[0.92rem] text-accent no-underline hover:underline"
             >
-              {SITE.email}
-            </a>
+              Contact the directory
+            </Link>
           </dd>
         </div>
       </dl>
@@ -82,14 +81,21 @@ export default function AboutPage() {
         </h2>
         <p className="mt-3 text-[0.98rem] leading-relaxed text-ink-muted">
           If you build bikes or gear and want a listing updated, claimed, or
-          removed, write to{" "}
-          <a
-            href={`mailto:${SITE.email}?subject=Maker%20listing`}
+          removed, use the{" "}
+          <Link
+            href="/contact?topic=maker"
             className="text-accent no-underline hover:underline"
           >
-            {SITE.email}
-          </a>
-          . Sponsorship inquiries can use the same address.
+            maker contact form
+          </Link>
+          . Sponsorship inquiries can use the{" "}
+          <Link
+            href="/contact?topic=sponsor"
+            className="text-accent no-underline hover:underline"
+          >
+            sponsorship form
+          </Link>
+          .
         </p>
       </section>
 
