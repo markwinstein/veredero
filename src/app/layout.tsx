@@ -41,11 +41,28 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     title: "Veredero — Independent Bike & Gear Directory",
     description: SITE.description,
+    images: [
+      {
+        url: "/opengraph-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Veredero — Independent Bike & Gear Makers",
+        type: "image/png",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Veredero — Independent Bike & Gear Directory",
     description: SITE.description,
+    images: [
+      {
+        url: "/twitter-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Veredero — Independent Bike & Gear Makers",
+      },
+    ],
   },
   alternates: {
     canonical: "/",
