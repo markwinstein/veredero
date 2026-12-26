@@ -19,7 +19,7 @@ export function buildWelcomeText(unsubscribeUrl: string): string {
     "— Veredero",
     "",
     `${SITE_LABEL}: ${SITE_URL}`,
-    `Unsubscribe: ${unsubscribeUrl}`,
+    `unsubscribe: ${unsubscribeUrl}`,
   ].join("\n");
 }
 
@@ -77,7 +77,7 @@ export function buildWelcomeHtml(unsubscribeUrl: string): string {
                   <div style="margin-top:12px;letter-spacing:0.04em;">
                     <a href="${SITE_URL}" style="color:#2D5A3D;text-decoration:underline;">${SITE_LABEL}</a>
                     <span style="color:#6D685F;"> · </span>
-                    <a href="${safeUnsubscribeUrl}" style="color:#2D5A3D;text-decoration:underline;">Unsubscribe</a>
+                    <a href="${safeUnsubscribeUrl}" style="color:#2D5A3D;text-decoration:underline;">unsubscribe</a>
                   </div>
                 </td>
               </tr>
