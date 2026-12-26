@@ -16,7 +16,7 @@ import {
   type RidingStyle,
 } from "@/lib/types";
 
-const PAGE_SIZE = 18;
+const PAGE_SIZE = 24;
 
 type Props = {
   makers: Maker[];
