@@ -41,9 +41,12 @@ NEXT_PUBLIC_POSTHOG_HOST=https://us.i.posthog.com
 RESEND_API_KEY=
 CONTACT_TO_EMAIL=
 CONTACT_FROM_EMAIL=Veredero <noreply@veredero.com>
+NEXT_PUBLIC_TURNSTILE_SITE_KEY=
+TURNSTILE_SECRET=
+TURNSTILE_HOSTNAMES=veredero.com,www.veredero.com
 ```
 
-If `NEXT_PUBLIC_POSTHOG_KEY` is missing, the site still builds and runs; analytics calls no-op. The contact form needs `RESEND_API_KEY` and `CONTACT_TO_EMAIL` to deliver messages.
+If `NEXT_PUBLIC_POSTHOG_KEY` is missing, the site still builds and runs; analytics calls no-op. The contact form needs `RESEND_API_KEY` and `CONTACT_TO_EMAIL` to deliver messages, plus Turnstile keys and `TURNSTILE_HOSTNAMES` for bot verification. Preview deployments also accept the current `*.vercel.app` host.
 
 ## Catalog
 

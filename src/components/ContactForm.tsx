@@ -1,8 +1,12 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { FormEvent, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { CustomSelect } from "@/components/CustomSelect";
+import {
+  TurnstileWidget,
+  type TurnstileWidgetHandle,
+} from "@/components/TurnstileWidget";
 import {
   CONTACT_LIMITS,
   CONTACT_TOPICS,
@@ -31,8 +35,10 @@ function ContactFormFields({ initialTopic }: { initialTopic: ContactTopic }) {
   const [topic, setTopic] = useState<ContactTopic>(initialTopic);
   const [message, setMessage] = useState("");
   const [website, setWebsite] = useState("");
+  const [turnstileToken, setTurnstileToken] = useState("");
   const [status, setStatus] = useState<Status>("idle");
   const [error, setError] = useState("");
+  const turnstileRef = useRef<TurnstileWidgetHandle>(null);
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -57,6 +63,11 @@ function ContactFormFields({ initialTopic }: { initialTopic: ContactTopic }) {
       setError("Enter a message.");
       return;
     }
+    if (!turnstileToken) {
+      setStatus("error");
+      setError("Please complete the verification and try again.");
+      return;
+    }
 
     setStatus("loading");
     setError("");
@@ -71,6 +82,7 @@ function ContactFormFields({ initialTopic }: { initialTopic: ContactTopic }) {
           topic,
           message: trimmedMessage,
           website: website.trim(),
+          turnstileToken,
         }),
       });
 
@@ -88,6 +100,9 @@ function ContactFormFields({ initialTopic }: { initialTopic: ContactTopic }) {
     } catch {
       setStatus("error");
       setError("Unable to send your message. Please try again.");
+    } finally {
+      turnstileRef.current?.reset();
+      setTurnstileToken("");
     }
   }
 
@@ -209,10 +224,14 @@ function ContactFormFields({ initialTopic }: { initialTopic: ContactTopic }) {
       ) : null}
 
       <div className="mt-5">
+        <TurnstileWidget ref={turnstileRef} onTokenChange={setTurnstileToken} />
+      </div>
+
+      <div className="mt-5">
         <button
           type="submit"
           className="btn-accent"
-          disabled={status === "loading"}
+          disabled={status === "loading" || !turnstileToken}
         >
           {status === "loading" ? "Sending…" : "Send message"}
         </button>
