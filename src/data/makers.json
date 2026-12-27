@@ -167,7 +167,7 @@
       "Touring"
     ],
     "location": "El Retiro, Colombia",
-    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Km%2023%20V%C3%ADa%20Medell%C3%ADn%E2%80%93Llanogrande%2C%20Don%20Diego%2C%20El%20Retiro%2C%20Antioquia%2C%20Colombia",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Scarab+Cycles+El+Retiro+Colombia",
     "summary": "Scarab Cycles builds rider-specific steel bicycles one at a time in El Retiro, Colombia.",
     "featured_items": [
       {
@@ -175,8 +175,7 @@
         "name": "The Páramo",
         "url": "https://www.scarabcycles.com/pages/paramo",
         "summary": "Rider-specific steel gravel frameset designed for rough, unpaved roads, with variants up to the Páramo Ultra clearing 700×55 tires."
-      },
-      "Andis"
+      }
     ],
     "source_videos": [
       {
@@ -441,8 +440,7 @@
         "name": "Farfarer One-Wheeled Trailer",
         "url": "https://www.francescycles.com/farfarer-trailers",
         "summary": "One-wheeled touring and cargo trailer under 10 lb with a rigid hitch and mid-point couplers so it breaks down into a standard bike box."
-      },
-      "Mixtehaul"
+      }
     ],
     "source_videos": [
       {
@@ -767,8 +765,7 @@
         "name": "Love Handles Rack Harness",
         "url": "https://www.southcitystitchworks.com/products/love-handles-rack-harness",
         "summary": "Rack harness that cinches a dry bag to your rack with Voile straps and adds two zippered side pockets for small essentials."
-      },
-      "Bike bags"
+      }
     ],
     "source_videos": [
       {
@@ -979,7 +976,12 @@
         "url": "https://madronecycles.com/products/custom-jab-derailleur",
         "summary": "Cable-actuated mechanical 1x rear derailleur machined from aluminum and stainless steel, built to be adjusted, rebuilt, or reconfigured with common tools."
       },
-      "Jab downhill version"
+      {
+        "slug": "dh-jab-derailleur",
+        "name": "DH Jab Derailleur",
+        "url": "https://madronecycles.com/products/dh-jab-derailleur",
+        "summary": "Rebuildable downhill version of the Jab with a compact DH cage for DH cassettes, an adjustable clutch, and a clutch cover that doubles as a bash guard."
+      }
     ],
     "source_videos": [
       {
