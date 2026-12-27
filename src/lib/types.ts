@@ -16,6 +16,15 @@ export type SourceVideo = {
   url: string;
 };
 
+export type FeaturedGearItem = {
+  slug: string;
+  name: string;
+  url: string;
+  summary: string;
+};
+
+export type FeaturedGear = string | FeaturedGearItem;
+
 export type Maker = {
   id: string;
   name: string;
@@ -23,8 +32,9 @@ export type Maker = {
   category: Category;
   riding_styles: RidingStyle[];
   location: string;
+  locationMapUrl?: string;
   summary: string;
-  featured_items: string[];
+  featured_items: FeaturedGear[];
   source_videos: SourceVideo[];
 };
 

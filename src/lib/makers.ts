@@ -4,6 +4,8 @@ import {
   RIDING_STYLES,
   type Category,
   type DirectoryFilters,
+  type FeaturedGear,
+  type FeaturedGearItem,
   type Maker,
   type RidingStyle,
 } from "@/lib/types";
@@ -29,6 +31,39 @@ export function getMaker(id: string): Maker | undefined {
 
 export function locationLabel(location: string): string {
   return location.trim() ? location : "Location unlisted";
+}
+
+export function isFeaturedGearItem(
+  item: FeaturedGear,
+): item is FeaturedGearItem {
+  return typeof item !== "string";
+}
+
+export function featuredGearName(item: FeaturedGear): string {
+  return isFeaturedGearItem(item) ? item.name : item;
+}
+
+export function featuredGearSummary(
+  item: FeaturedGear,
+  makerName: string,
+): string {
+  return isFeaturedGearItem(item)
+    ? item.summary
+    : `Featured gear from ${makerName}`;
+}
+
+export function featuredGearKey(item: FeaturedGear): string {
+  return isFeaturedGearItem(item) ? item.slug : item;
+}
+
+export function locationMapHref(maker: Maker): string | null {
+  const explicit = maker.locationMapUrl?.trim();
+  return explicit ? explicit : null;
+}
+
+export function featuredGearSearchText(item: FeaturedGear): string[] {
+  if (!isFeaturedGearItem(item)) return [item];
+  return [item.name, item.summary, item.slug];
 }
 
 export function websiteLabel(website: string): string {
@@ -91,7 +126,7 @@ export function makerMatchesQuery(maker: Maker, query: string): boolean {
     maker.category,
     maker.website,
     ...maker.riding_styles,
-    ...maker.featured_items,
+    ...maker.featured_items.flatMap(featuredGearSearchText),
   ]
     .join(" ")
     .toLowerCase();
