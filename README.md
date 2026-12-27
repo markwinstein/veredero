@@ -40,6 +40,7 @@ NEXT_PUBLIC_POSTHOG_KEY=
 NEXT_PUBLIC_POSTHOG_HOST=https://us.i.posthog.com
 RESEND_API_KEY=
 RESEND_NEWSLETTER_SEGMENT_ID=
+UNSUBSCRIBE_SECRET=
 CONTACT_TO_EMAIL=
 CONTACT_FROM_EMAIL=Veredero <noreply@veredero.com>
 NEXT_PUBLIC_TURNSTILE_SITE_KEY=
@@ -47,7 +48,7 @@ TURNSTILE_SECRET=
 TURNSTILE_HOSTNAMES=veredero.com,www.veredero.com
 ```
 
-If `NEXT_PUBLIC_POSTHOG_KEY` is missing, the site still builds and runs; analytics calls no-op. The contact form needs `RESEND_API_KEY` and `CONTACT_TO_EMAIL` to deliver messages, plus Turnstile keys and `TURNSTILE_HOSTNAMES` for bot verification. Newsletter signup needs `RESEND_API_KEY` and `RESEND_NEWSLETTER_SEGMENT_ID`. Preview deployments also accept the current `*.vercel.app` host.
+If `NEXT_PUBLIC_POSTHOG_KEY` is missing, the site still builds and runs; analytics calls no-op. The contact form needs `RESEND_API_KEY` and `CONTACT_TO_EMAIL` to deliver messages, plus Turnstile keys and `TURNSTILE_HOSTNAMES` for bot verification. Newsletter signup needs `RESEND_API_KEY` and `RESEND_NEWSLETTER_SEGMENT_ID`. Welcome emails include a signed unsubscribe link; `UNSUBSCRIBE_SECRET` is optional and falls back to `RESEND_API_KEY`. Preview deployments also accept the current `*.vercel.app` host.
 
 ## Catalog
 
@@ -56,7 +57,7 @@ The verified seed catalog lives at `src/data/makers.json`. The directory renders
 ## Launch notes
 
 - Text-only maker cards and profiles; no product photography.
-- Newsletter signup posts to `/api/subscribe`, adds the contact to the Resend newsletter segment, and sends a welcome email. After a second listing click in a visit, a dismissible prompt invites the same signup.
+- Newsletter signup posts to `/api/subscribe`, adds the contact to the Resend newsletter segment, and sends a welcome email with a signed unsubscribe link. `/api/unsubscribe` accepts browser `GET` clicks and RFC 8058 one-click `POST` requests, then marks the Resend contact as unsubscribed. After a second listing click in a visit, a dismissible prompt invites the same signup.
 - Outbound maker website and source-reference links emit a PostHog `maker_outbound_click` event.
 - Maker update, claim, and removal requests go through `/contact?topic=maker`.
 

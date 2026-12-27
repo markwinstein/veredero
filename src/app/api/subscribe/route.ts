@@ -6,6 +6,11 @@ import {
   normalizeNewsletterEmail,
 } from "@/lib/newsletter";
 import {
+  buildUnsubscribeUrl,
+  getUnsubscribeSecret,
+  publicOriginFromRequest,
+} from "@/lib/unsubscribe";
+import {
   buildWelcomeHtml,
   buildWelcomeText,
   WELCOME_SUBJECT,
@@ -139,10 +144,17 @@ async function ensureActiveContact(
 async function sendWelcomeEmail(
   resend: Resend,
   email: string,
+  origin: string,
 ): Promise<void> {
   const from =
     process.env.CONTACT_FROM_EMAIL?.trim() || "Veredero <noreply@veredero.com>";
   const replyTo = process.env.CONTACT_TO_EMAIL?.trim() || "hello@veredero.com";
+  const secret = getUnsubscribeSecret();
+  if (!secret) {
+    throw new Error("Unable to sign the welcome email unsubscribe link.");
+  }
+
+  const unsubscribeUrl = buildUnsubscribeUrl(origin, email, secret);
   const idempotencyKey = `welcome-email/${createHash("sha256")
     .update(email)
     .digest("hex")
@@ -154,8 +166,12 @@ async function sendWelcomeEmail(
       to: email,
       replyTo,
       subject: WELCOME_SUBJECT,
-      html: buildWelcomeHtml(),
-      text: buildWelcomeText(),
+      html: buildWelcomeHtml(unsubscribeUrl),
+      text: buildWelcomeText(unsubscribeUrl),
+      headers: {
+        "List-Unsubscribe": `<${unsubscribeUrl}>`,
+        "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
+      },
     },
     { idempotencyKey },
   );
@@ -208,7 +224,11 @@ export async function POST(request: Request) {
 
     if (!alreadySubscribed) {
       try {
-        await sendWelcomeEmail(resend, email);
+        await sendWelcomeEmail(
+          resend,
+          email,
+          publicOriginFromRequest(request),
+        );
       } catch (error) {
         console.error(
           "Newsletter welcome email failed:",

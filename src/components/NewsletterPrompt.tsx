@@ -201,8 +201,8 @@ export function NewsletterPrompt() {
           id={descriptionId}
           className="mt-3 text-[0.95rem] leading-relaxed text-ink-muted"
         >
-          One weekly issue at 8:17 a.m. with independent gear and bicycles for
-          gravel, touring, and in-town errands.
+          One weekly issue on Tuesday morning with independent gear and bicycles
+          for gravel, touring, and in-town errands.
         </p>
 
         {status === "success" || status === "already" ? (
