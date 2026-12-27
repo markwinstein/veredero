@@ -1,11 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Suspense } from "react";
-import {
-  FeaturedGearCards,
-  FeaturedGearList,
-} from "@/components/FeaturedGearList";
+import { FeaturedGearList } from "@/components/FeaturedGearList";
 import { TrackedExternalLink } from "@/components/TrackedExternalLink";
 import {
   categorySlug,
@@ -194,9 +190,7 @@ export default async function MakerDetailPage({
         <h2 className="mono text-[0.78rem] tracking-[0.16em] text-ink-muted">
           FEATURED GEAR
         </h2>
-        <Suspense fallback={<FeaturedGearCards {...gearProps} />}>
-          <FeaturedGearList {...gearProps} />
-        </Suspense>
+        <FeaturedGearList {...gearProps} />
       </section>
 
       <section className="mt-10">
