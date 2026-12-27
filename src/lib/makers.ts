@@ -58,12 +58,7 @@ export function featuredGearKey(item: FeaturedGear): string {
 
 export function locationMapHref(maker: Maker): string | null {
   const explicit = maker.locationMapUrl?.trim();
-  if (explicit) return explicit;
-
-  const location = maker.location.trim();
-  if (!location) return null;
-
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location)}`;
+  return explicit ? explicit : null;
 }
 
 export function featuredGearSearchText(item: FeaturedGear): string[] {

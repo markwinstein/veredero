@@ -166,7 +166,7 @@
       "Gravel",
       "Touring"
     ],
-    "location": "El Retiro, Colombia",
+    "location": "El Retiro, Antioquia, Colombia",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Scarab+Cycles+El+Retiro+Colombia",
     "summary": "Scarab Cycles builds rider-specific steel bicycles one at a time in El Retiro, Colombia.",
     "featured_items": [
@@ -431,8 +431,7 @@
       "Urban Errands",
       "Touring"
     ],
-    "location": "Santa Cruz, California",
-    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Santa%20Cruz%2C%20California",
+    "location": "Santa Cruz, CA, USA",
     "summary": "Frances Cycles designs and builds fully integrated bicycles and the Farfarer trailer in Santa Cruz, California.",
     "featured_items": [
       {
@@ -756,8 +755,7 @@
       "Gravel",
       "Touring"
     ],
-    "location": "St. Louis",
-    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Lemp%20Brewery%2C%20St.%20Louis%2C%20Missouri",
+    "location": "St. Louis, MO, USA",
     "summary": "South City Stitchworks makes functional bike bags, including custom bikepacking bags, in St. Louis.",
     "featured_items": [
       {
@@ -850,8 +848,7 @@
       "Urban Errands",
       "Gravel"
     ],
-    "location": "Oakland, CA",
-    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Oakland%2C%20CA",
+    "location": "Oakland, CA, USA",
     "summary": "Pass and Stow Racks makes handmade bicycle racks in Oakland, California, for cargo, touring, commuting, and bikepacking.",
     "featured_items": [
       {
@@ -966,7 +963,7 @@
     "riding_styles": [
       "Gravel"
     ],
-    "location": "Ashland, Oregon",
+    "location": "Ashland, OR, USA",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=300%20East%20Hersey%20Street%2C%20Unit%2012B%2C%20Ashland%2C%20Oregon%2097520",
     "summary": "Madrone Cycles makes the Jab rebuildable mechanical rear derailleur for mountain, gravel, and downhill bikes.",
     "featured_items": [
