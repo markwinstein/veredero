@@ -1,11 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import {
+  FeaturedGearCards,
+  FeaturedGearList,
+} from "@/components/FeaturedGearList";
 import { TrackedExternalLink } from "@/components/TrackedExternalLink";
 import {
   categorySlug,
   getMaker,
   locationLabel,
+  locationMapHref,
   makers,
   relatedMakers,
   websiteLabel,
@@ -62,6 +68,15 @@ export default async function MakerDetailPage({
 
   const related = relatedMakers(maker, 6);
   const domain = websiteLabel(maker.website);
+  const mapHref = locationMapHref(maker);
+  const locationText = locationLabel(maker.location);
+  const gearProps = {
+    items: maker.featured_items,
+    makerId: maker.id,
+    makerName: maker.name,
+    makerCategory: maker.category,
+    makerRidingStyles: maker.riding_styles,
+  };
 
   return (
     <div className="site-shell py-8">
@@ -119,7 +134,19 @@ export default async function MakerDetailPage({
                 LOCATION
               </dt>
               <dd className="mono mt-1 text-[0.92rem] text-ink">
-                {locationLabel(maker.location)}
+                {mapHref ? (
+                  <a
+                    href={mapHref}
+                    target="_blank"
+                    rel="noopener"
+                    className="location-map-link"
+                  >
+                    {locationText}
+                    <span aria-hidden="true"> ↗</span>
+                  </a>
+                ) : (
+                  locationText
+                )}
               </dd>
             </div>
             <div className="spec-cell">
@@ -167,16 +194,9 @@ export default async function MakerDetailPage({
         <h2 className="mono text-[0.78rem] tracking-[0.16em] text-ink-muted">
           FEATURED GEAR
         </h2>
-        <ul className="mt-4 grid gap-3 md:grid-cols-2 lg:grid-cols-3">
-          {maker.featured_items.map((item) => (
-            <li key={item} className="hairline bg-paper-raised px-4 py-4">
-              <p className="mono text-[0.95rem] text-ink">{item}</p>
-              <p className="mt-1 text-[0.82rem] text-ink-muted">
-                Featured gear from {maker.name}
-              </p>
-            </li>
-          ))}
-        </ul>
+        <Suspense fallback={<FeaturedGearCards {...gearProps} />}>
+          <FeaturedGearList {...gearProps} />
+        </Suspense>
       </section>
 
       <section className="mt-10">

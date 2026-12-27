@@ -385,6 +385,27 @@ body {
   }
 }
 
+.location-map-link {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.location-map-link:hover {
+  text-decoration: underline;
+}
+
+.gear-card {
+  border: 1px solid var(--hairline);
+  background: var(--paper-raised);
+  padding: 1rem;
+}
+
+.gear-card.is-highlighted {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 14%, var(--paper-raised));
+  box-shadow: inset 3px 0 0 var(--secondary);
+}
+
 .maker-card {
   display: flex;
   flex-direction: column;

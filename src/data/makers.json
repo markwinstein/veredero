@@ -167,9 +167,15 @@
       "Touring"
     ],
     "location": "El Retiro, Colombia",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Km%2023%20V%C3%ADa%20Medell%C3%ADn%E2%80%93Llanogrande%2C%20Don%20Diego%2C%20El%20Retiro%2C%20Antioquia%2C%20Colombia",
     "summary": "Scarab Cycles builds rider-specific steel bicycles one at a time in El Retiro, Colombia.",
     "featured_items": [
-      "Paramo",
+      {
+        "slug": "paramo",
+        "name": "The Páramo",
+        "url": "https://www.scarabcycles.com/pages/paramo",
+        "summary": "Rider-specific steel gravel frameset designed for rough, unpaved roads, with variants up to the Páramo Ultra clearing 700×55 tires."
+      },
       "Andis"
     ],
     "source_videos": [
@@ -427,8 +433,15 @@
       "Touring"
     ],
     "location": "Santa Cruz, California",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Santa%20Cruz%2C%20California",
     "summary": "Frances Cycles designs and builds fully integrated bicycles and the Farfarer trailer in Santa Cruz, California.",
     "featured_items": [
+      {
+        "slug": "farfarer",
+        "name": "Farfarer One-Wheeled Trailer",
+        "url": "https://www.francescycles.com/farfarer-trailers",
+        "summary": "One-wheeled touring and cargo trailer under 10 lb with a rigid hitch and mid-point couplers so it breaks down into a standard bike box."
+      },
       "Mixtehaul"
     ],
     "source_videos": [
@@ -746,8 +759,15 @@
       "Touring"
     ],
     "location": "St. Louis",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Lemp%20Brewery%2C%20St.%20Louis%2C%20Missouri",
     "summary": "South City Stitchworks makes functional bike bags, including custom bikepacking bags, in St. Louis.",
     "featured_items": [
+      {
+        "slug": "love-handles-rack-harness",
+        "name": "Love Handles Rack Harness",
+        "url": "https://www.southcitystitchworks.com/products/love-handles-rack-harness",
+        "summary": "Rack harness that cinches a dry bag to your rack with Voile straps and adds two zippered side pockets for small essentials."
+      },
       "Bike bags"
     ],
     "source_videos": [
@@ -834,9 +854,15 @@
       "Gravel"
     ],
     "location": "Oakland, CA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Oakland%2C%20CA",
     "summary": "Pass and Stow Racks makes handmade bicycle racks in Oakland, California, for cargo, touring, commuting, and bikepacking.",
     "featured_items": [
-      "Rear rack with interchangeable dropout"
+      {
+        "slug": "rear-rack",
+        "name": "The Rear Rack",
+        "url": "https://passandstowracks.com/products/rear-rack",
+        "summary": "Handmade 570 g rear rack with modular dropouts and in-house stays sized in 1/2 inch increments instead of long seat-stay struts."
+      }
     ],
     "source_videos": [
       {
@@ -944,9 +970,15 @@
       "Gravel"
     ],
     "location": "Ashland, Oregon",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=300%20East%20Hersey%20Street%2C%20Unit%2012B%2C%20Ashland%2C%20Oregon%2097520",
     "summary": "Madrone Cycles makes the Jab rebuildable mechanical rear derailleur for mountain, gravel, and downhill bikes.",
     "featured_items": [
-      "Jab derailleur",
+      {
+        "slug": "custom-jab-derailleur",
+        "name": "Custom Jab Derailleur",
+        "url": "https://madronecycles.com/products/custom-jab-derailleur",
+        "summary": "Cable-actuated mechanical 1x rear derailleur machined from aluminum and stainless steel, built to be adjusted, rebuilt, or reconfigured with common tools."
+      },
       "Jab downhill version"
     ],
     "source_videos": [

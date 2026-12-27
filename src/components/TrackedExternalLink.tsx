@@ -5,7 +5,10 @@ import posthog from "posthog-js";
 import type { AnchorHTMLAttributes, MouseEvent, ReactNode } from "react";
 import type { Category, RidingStyle } from "@/lib/types";
 
-export type MakerOutboundLinkType = "maker_website" | "source_reference";
+export type MakerOutboundLinkType =
+  | "maker_website"
+  | "source_reference"
+  | "featured_gear";
 
 export type MakerOutboundClickProperties = {
   maker_id: string;
@@ -15,6 +18,9 @@ export type MakerOutboundClickProperties = {
   destination_url: string;
   source_page: string;
   link_type: MakerOutboundLinkType;
+  gear_name?: string;
+  gear_url?: string;
+  gear_slug?: string;
 };
 
 export function captureMakerOutboundClick(
@@ -43,6 +49,9 @@ type TrackedExternalLinkProps = Omit<
   makerCategory: Category;
   makerRidingStyles: RidingStyle[];
   linkType: MakerOutboundLinkType;
+  gearName?: string;
+  gearUrl?: string;
+  gearSlug?: string;
   children: ReactNode;
 };
 
@@ -53,6 +62,9 @@ export function TrackedExternalLink({
   makerCategory,
   makerRidingStyles,
   linkType,
+  gearName,
+  gearUrl,
+  gearSlug,
   onClick,
   children,
   ...rest
@@ -68,6 +80,9 @@ export function TrackedExternalLink({
       destination_url: href,
       source_page: pathname,
       link_type: linkType,
+      ...(gearName ? { gear_name: gearName } : {}),
+      ...(gearUrl ? { gear_url: gearUrl } : {}),
+      ...(gearSlug ? { gear_slug: gearSlug } : {}),
     });
     onClick?.(event);
   }

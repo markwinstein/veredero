@@ -58,7 +58,7 @@ The verified seed catalog lives at `src/data/makers.json`. The directory renders
 
 - Text-only maker cards and profiles; no product photography.
 - Newsletter signup posts to `/api/subscribe`, adds the contact to the Resend newsletter segment, and sends a welcome email with a signed unsubscribe link. `/api/unsubscribe` accepts browser `GET` clicks and RFC 8058 one-click `POST` requests, then marks the Resend contact as unsubscribed. After a second listing click in a visit, a dismissible prompt invites the same signup.
-- Outbound maker website and source-reference links emit a PostHog `maker_outbound_click` event.
+- Outbound maker website, source-reference, and featured-gear links emit a PostHog `maker_outbound_click` event. Featured-gear cards with a product URL open that page in a new tab and keep the Veredero referrer.
 - Maker update, claim, and removal requests go through `/contact?topic=maker`.
 
 ## Scripts
