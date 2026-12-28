@@ -35,6 +35,7 @@ export function NewsletterForm() {
       email: value,
       source: "header",
       website,
+      signupPath: window.location.pathname,
     });
 
     if (!result.ok) {

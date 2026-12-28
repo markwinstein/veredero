@@ -149,6 +149,7 @@ export function NewsletterPrompt() {
       email: value,
       source: "second_click_modal",
       website,
+      signupPath: window.location.pathname,
     });
 
     if (!result.ok) {
