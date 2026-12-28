@@ -12,7 +12,7 @@ export type NewsletterSource = (typeof NEWSLETTER_SOURCES)[number];
 export const NEWSLETTER_COPY = {
   invalidEmail: "Enter a valid email address.",
   genericError: "Unable to subscribe right now. Please try again later.",
-  subscribed: "You're on the list — check your inbox.",
+  subscribed: "Check your inbox to confirm your subscription.",
   alreadySubscribed: "You're already on the list.",
 } as const;
 

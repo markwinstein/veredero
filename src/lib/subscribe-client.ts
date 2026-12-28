@@ -8,6 +8,7 @@ export async function submitNewsletterSubscription(input: {
   email: string;
   source: string;
   website: string;
+  signupPath: string;
 }): Promise<SubscribeResult> {
   try {
     const response = await fetch("/api/subscribe", {
@@ -17,6 +18,7 @@ export async function submitNewsletterSubscription(input: {
         email: input.email,
         source: input.source,
         website: input.website,
+        signupPath: input.signupPath,
       }),
     });
 
