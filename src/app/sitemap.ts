@@ -29,6 +29,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.5,
     },
+    {
+      url: `${SITE.url}/privacy`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.4,
+    },
     ...makers.map((maker) => ({
       url: `${SITE.url}/makers/${maker.id}`,
       lastModified,

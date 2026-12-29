@@ -6,7 +6,11 @@ export const NEWSLETTER_PROMPT_DISMISSED_KEY =
 export const NEWSLETTER_LISTING_CLICKS_KEY = "veredero_listing_clicks";
 export const NEWSLETTER_SUBSCRIBED_EVENT = "veredero-newsletter-subscribed";
 
-export const NEWSLETTER_SOURCES = ["header", "second_click_modal"] as const;
+export const NEWSLETTER_SOURCES = [
+  "header",
+  "second_click_modal",
+  "tuesday_picks_modal",
+] as const;
 export type NewsletterSource = (typeof NEWSLETTER_SOURCES)[number];
 
 export const NEWSLETTER_COPY = {
