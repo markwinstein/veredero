@@ -39,6 +39,7 @@ export function HeaderCtas() {
       <NewsletterSignupModal
         open={openModal === "newsletter"}
         onClose={() => setOpenModal(null)}
+        source="tuesday_picks_modal"
       />
       <SubmitMakerModal
         open={openModal === "maker"}

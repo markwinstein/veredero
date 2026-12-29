@@ -8,8 +8,10 @@ import {
 import {
   isValidNewsletterEmail,
   NEWSLETTER_COPY,
+  NEWSLETTER_TURNSTILE_ACTION,
   normalizeNewsletterEmail,
 } from "@/lib/newsletter";
+import { verifyTurnstileToken } from "@/lib/turnstile";
 import { isActiveNewsletterSubscriber } from "@/lib/resend-newsletter";
 import {
   buildSubscribeConfirmUrl,
@@ -99,6 +101,19 @@ export async function POST(request: Request) {
 
   if (!isValidNewsletterEmail(email)) {
     return jsonError(INVALID_EMAIL, 400);
+  }
+
+  const turnstileToken =
+    body && typeof body === "object"
+      ? (body as Record<string, unknown>).turnstileToken
+      : undefined;
+  const verificationError = await verifyTurnstileToken(
+    request,
+    turnstileToken,
+    NEWSLETTER_TURNSTILE_ACTION,
+  );
+  if (verificationError) {
+    return verificationError;
   }
 
   const signupPath = sanitizeSignupPath(

@@ -51,7 +51,7 @@ TURNSTILE_SECRET=
 TURNSTILE_HOSTNAMES=veredero.com,www.veredero.com
 ```
 
-If `NEXT_PUBLIC_POSTHOG_KEY` is missing, the site still builds and runs; analytics calls no-op. The contact form needs `RESEND_API_KEY` and `CONTACT_TO_EMAIL` to deliver messages, plus Turnstile keys and `TURNSTILE_HOSTNAMES` for bot verification. Newsletter signup needs `RESEND_API_KEY` and `RESEND_NEWSLETTER_SEGMENT_ID`. Confirmation and unsubscribe links are signed with `UNSUBSCRIBE_SECRET`, which falls back to `RESEND_API_KEY`. After a subscriber confirms, Veredero can POST a signed payload to `VEREDERO_SUBSCRIBER_WEBHOOK_URL` when both webhook variables are set, and can capture a non-PII `newsletter_confirmed` event when a PostHog key is present. Preview deployments also accept the current `*.vercel.app` host.
+If `NEXT_PUBLIC_POSTHOG_KEY` is missing, the site still builds and runs; analytics calls no-op. The contact form needs `RESEND_API_KEY` and `CONTACT_TO_EMAIL` to deliver messages, plus Turnstile keys and `TURNSTILE_HOSTNAMES` for bot verification. Newsletter signup needs `RESEND_API_KEY` and `RESEND_NEWSLETTER_SEGMENT_ID`, plus the same Turnstile keys and hostnames. Confirmation and unsubscribe links are signed with `UNSUBSCRIBE_SECRET`, which falls back to `RESEND_API_KEY`. After a subscriber confirms, Veredero can POST a signed payload to `VEREDERO_SUBSCRIBER_WEBHOOK_URL` when both webhook variables are set, and can capture a non-PII `newsletter_confirmed` event when a PostHog key is present. Preview deployments also accept the current `*.vercel.app` host.
 
 ## Catalog
 
@@ -60,7 +60,7 @@ The verified seed catalog lives at `src/data/makers.json`. The directory renders
 ## Launch notes
 
 - Text-only maker cards and profiles; no product photography.
-- Newsletter signup posts to `/api/subscribe` and sends a double opt-in confirmation email. The header CTA “Get Tuesday's picks” opens that signup modal. The contact is added to the Resend newsletter segment only after `/api/subscribe/confirm` verifies the signed token. Confirmed first-time subscribers can notify `VEREDERO_SUBSCRIBER_WEBHOOK_URL` and a server-side PostHog `newsletter_confirmed` event. `/api/unsubscribe` accepts browser `GET` clicks and RFC 8058 one-click `POST` requests, then marks the Resend contact as unsubscribed. After a second listing click in a visit, a dismissible prompt invites the same signup.
+- Newsletter signup posts to `/api/subscribe`, passes Cloudflare Turnstile, and sends a double opt-in confirmation email. The header CTA “Get Tuesday's picks” opens that signup modal. The contact is added to the Resend newsletter segment only after `/api/subscribe/confirm` verifies the signed token. Confirmed first-time subscribers can notify `VEREDERO_SUBSCRIBER_WEBHOOK_URL` and a server-side PostHog `newsletter_confirmed` event. `/api/unsubscribe` accepts browser `GET` clicks and RFC 8058 one-click `POST` requests, then marks the Resend contact as unsubscribed. After a second listing click in a visit, a dismissible prompt invites the same signup.
 - Maker suggestions from the “Submit a maker” modal post to `/api/submit-maker`, pass Cloudflare Turnstile, and email `CONTACT_TO_EMAIL` (or `hello@veredero.com`) through Resend.
 - `/privacy` describes the site’s actual collection, storage, and processors.
 - Outbound maker website, source-reference, and featured-gear links emit a PostHog `maker_outbound_click` event. Featured-gear cards with a product URL open that page in a new tab and keep the Veredero referrer.
