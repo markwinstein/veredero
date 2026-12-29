@@ -5,6 +5,7 @@ export const NEWSLETTER_PROMPT_DISMISSED_KEY =
   "veredero_newsletter_prompt_dismissed";
 export const NEWSLETTER_LISTING_CLICKS_KEY = "veredero_listing_clicks";
 export const NEWSLETTER_SUBSCRIBED_EVENT = "veredero-newsletter-subscribed";
+export const NEWSLETTER_TURNSTILE_ACTION = "newsletter";
 
 export const NEWSLETTER_SOURCES = [
   "header",

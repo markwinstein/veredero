@@ -39,8 +39,8 @@ export default function PrivacyPage() {
           <p>
             Maker submissions and contact messages. The details you enter are
             delivered to our inbox so we can review a suggested maker or reply
-            to you. These forms are protected against spam by Cloudflare
-            Turnstile. You can also{" "}
+            to you. Newsletter signup, maker submissions, and contact messages
+            are protected against spam by Cloudflare Turnstile. You can also{" "}
             <Link
               href="/contact"
               className="text-accent no-underline hover:underline"

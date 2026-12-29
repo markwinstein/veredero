@@ -9,6 +9,7 @@ export async function submitNewsletterSubscription(input: {
   source: string;
   website: string;
   signupPath: string;
+  turnstileToken: string;
 }): Promise<SubscribeResult> {
   try {
     const response = await fetch("/api/subscribe", {
@@ -19,6 +20,7 @@ export async function submitNewsletterSubscription(input: {
         source: input.source,
         website: input.website,
         signupPath: input.signupPath,
+        turnstileToken: input.turnstileToken,
       }),
     });
 
