@@ -10,6 +10,7 @@ import {
   locationMapHref,
   makers,
   relatedMakers,
+  sourceActionLabel,
   websiteLabel,
 } from "@/lib/makers";
 
@@ -213,7 +214,7 @@ export default async function MakerDetailPage({
               >
                 <span className="mono text-[0.88rem] text-ink">{video.title}</span>
                 <span className="mono text-[0.72rem] text-accent">
-                  Watch on YouTube ↗
+                  {sourceActionLabel(video.url)} ↗
                 </span>
               </TrackedExternalLink>
             </li>

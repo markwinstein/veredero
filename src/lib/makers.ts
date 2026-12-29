@@ -77,6 +77,35 @@ export function websiteLabel(website: string): string {
   }
 }
 
+const YOUTUBE_HOSTS = new Set([
+  "youtube.com",
+  "www.youtube.com",
+  "m.youtube.com",
+  "youtu.be",
+]);
+
+const SOURCE_PUBLICATION_NAMES: Record<string, string> = {
+  "theradavist.com": "The Radavist",
+  "bikepacking.com": "BIKEPACKING.com",
+  "cyclingabout.com": "CYCLINGABOUT",
+  "made.bike": "MADE Bike Show",
+  "bespoked.cc": "BESPOKED",
+};
+
+export function sourceActionLabel(url: string): string {
+  try {
+    const host = new URL(url).hostname.toLowerCase();
+    if (YOUTUBE_HOSTS.has(host)) {
+      return "Watch on YouTube";
+    }
+    const bareHost = host.replace(/^www\./, "");
+    const publication = SOURCE_PUBLICATION_NAMES[bareHost];
+    return publication ? `Read on ${publication}` : `Read on ${bareHost}`;
+  } catch {
+    return "View source";
+  }
+}
+
 export function categorySlug(category: Category): string {
   return category
     .toLowerCase()
