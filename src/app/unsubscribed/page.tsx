@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { firstSearchParam } from "@/lib/newsletter-status";
 
 export const metadata: Metadata = {
   title: "Unsubscribed",
@@ -17,35 +18,36 @@ type UnsubscribedPageProps = {
   searchParams: Promise<{ status?: string | string[] }>;
 };
 
-function firstValue(value: string | string[] | undefined): string {
-  if (Array.isArray(value)) return value[0] ?? "";
-  return value ?? "";
-}
-
 export default async function UnsubscribedPage({
   searchParams,
 }: UnsubscribedPageProps) {
   const params = await searchParams;
-  const status = firstValue(params.status);
+  const status = firstSearchParam(params.status);
 
   const copy =
     status === "invalid"
       ? {
           eyebrow: "Unsubscribe",
-          title: "This unsubscribe link is not valid.",
-          body: "The link may be incomplete or expired. If you still receive the weekly issue, reply to hello@veredero.com and we will remove you from the list.",
+          title: "This unsubscribe link has expired or is incomplete.",
+          body: "If you still receive the weekly issue, we will remove you from the list.",
         }
       : status === "error"
         ? {
             eyebrow: "Unsubscribe",
-            title: "We could not update your subscription.",
-            body: "Please try the unsubscribe link again in a moment, or write to hello@veredero.com and we will take you off the list.",
+            title: "We were unable to update your subscription.",
+            body: "Please try again in a moment and we will take you off the list.",
           }
-        : {
-            eyebrow: "Unsubscribed",
-            title: "You are off the list.",
-            body: "You will no longer receive the Veredero weekly issue. The directory remains open whenever you want to browse independent makers.",
-          };
+        : status === "ok"
+          ? {
+              eyebrow: "Unsubscribed",
+              title: "You are off the list.",
+              body: "You will stop receiving the Veredero weekly issue. The directory remains open whenever you want to browse independent makers.",
+            }
+          : {
+              eyebrow: "Unsubscribe",
+              title: "Use the unsubscribe link in any weekly issue.",
+              body: "Open that link, then click Unsubscribe to leave the list.",
+            };
 
   return (
     <div className="site-shell py-16">
@@ -55,6 +57,17 @@ export default async function UnsubscribedPage({
       </h1>
       <p className="mt-4 max-w-xl text-[1rem] leading-relaxed text-ink-muted">
         {copy.body}
+        {status === "invalid" || status === "error" ? (
+          <>
+            {" "}
+            <Link
+              href="/contact"
+              className="text-accent no-underline hover:underline"
+            >
+              Contact
+            </Link>
+          </>
+        ) : null}
       </p>
       <p className="mt-8">
         <Link href="/" className="mono text-[0.78rem] text-accent no-underline">

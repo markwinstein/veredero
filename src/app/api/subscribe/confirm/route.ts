@@ -1,5 +1,6 @@
 import { Resend } from "resend";
 import { matchMakerNameByEmail } from "@/lib/maker-email-match";
+import { wantsJsonResponse } from "@/lib/newsletter-status";
 import { captureNewsletterConfirmed } from "@/lib/posthog-server";
 import {
   countActiveSegmentSubscribers,
@@ -17,14 +18,58 @@ export const dynamic = "force-dynamic";
 
 type ConfirmStatus = "confirmed" | "already" | "invalid" | "error";
 
+const CONFIRM_ERRORS: Record<"invalid" | "error", string> = {
+  invalid: "This confirmation link has expired or is incomplete.",
+  error: "We were unable to confirm your subscription.",
+};
+
+function redirectToLanding(request: Request) {
+  const token = new URL(request.url).searchParams.get("token")?.trim() ?? "";
+  const url = new URL("/subscribe/confirm", publicOriginFromRequest(request));
+  if (token) url.searchParams.set("token", token);
+  return Response.redirect(url, 302);
+}
+
+function confirmJson(status: ConfirmStatus) {
+  if (status === "confirmed" || status === "already") {
+    return Response.json({ ok: true, status });
+  }
+
+  return Response.json(
+    { ok: false, status, error: CONFIRM_ERRORS[status] },
+    { status: status === "invalid" ? 400 : 500 },
+  );
+}
+
 function redirectToStatus(request: Request, status: ConfirmStatus) {
   const url = new URL("/subscribed", publicOriginFromRequest(request));
   url.searchParams.set("status", status);
   return Response.redirect(url, 303);
 }
 
-async function confirmFromRequest(request: Request): Promise<ConfirmStatus> {
-  const token = new URL(request.url).searchParams.get("token")?.trim() ?? "";
+async function readConfirmToken(request: Request): Promise<string> {
+  const fromQuery = new URL(request.url).searchParams.get("token")?.trim() ?? "";
+  if (fromQuery) return fromQuery;
+
+  const contentType = request.headers.get("content-type") ?? "";
+  try {
+    if (contentType.includes("application/json")) {
+      const body = (await request.json()) as Record<string, unknown>;
+      return typeof body.token === "string" ? body.token.trim() : "";
+    }
+
+    const form = await request.formData();
+    const token = form.get("token");
+    return typeof token === "string" ? token.trim() : "";
+  } catch {
+    return "";
+  }
+}
+
+async function confirmFromToken(
+  request: Request,
+  token: string,
+): Promise<ConfirmStatus> {
   const secret = getUnsubscribeSecret();
 
   if (!token || !secret) {
@@ -104,6 +149,16 @@ async function confirmFromRequest(request: Request): Promise<ConfirmStatus> {
 }
 
 export async function GET(request: Request) {
-  const status = await confirmFromRequest(request);
+  return redirectToLanding(request);
+}
+
+export async function POST(request: Request) {
+  const token = await readConfirmToken(request);
+  const status = await confirmFromToken(request, token);
+
+  if (wantsJsonResponse(request)) {
+    return confirmJson(status);
+  }
+
   return redirectToStatus(request, status);
 }

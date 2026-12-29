@@ -103,7 +103,7 @@ export function verifySubscribeConfirmToken(
 }
 
 export function buildSubscribeConfirmUrl(origin: string, token: string): string {
-  const url = new URL("/api/subscribe/confirm", origin);
+  const url = new URL("/subscribe/confirm", origin);
   url.searchParams.set("token", token);
   return url.toString();
 }

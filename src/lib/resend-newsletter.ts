@@ -35,6 +35,20 @@ export function isAlreadyExistsError(
   );
 }
 
+export function isAlreadyRemovedFromSegmentError(
+  error: ResendErrorLike | null | undefined,
+): boolean {
+  if (!error) return false;
+  if (isNotFoundError(error)) return true;
+  const message = errorMessage(error);
+  return (
+    message.includes("not in segment") ||
+    message.includes("not a member") ||
+    message.includes("does not belong") ||
+    message.includes("already removed")
+  );
+}
+
 export async function contactIsInSegment(
   resend: Resend,
   email: string,
@@ -79,6 +93,16 @@ async function addContactToSegment(
   const { error } = await resend.contacts.segments.add({ email, segmentId });
   if (!error || isAlreadyExistsError(error)) return;
   throw new Error(error.message || "Unable to add contact to segment.");
+}
+
+export async function removeContactFromSegment(
+  resend: Resend,
+  email: string,
+  segmentId: string,
+): Promise<void> {
+  const { error } = await resend.contacts.segments.remove({ email, segmentId });
+  if (!error || isAlreadyRemovedFromSegmentError(error)) return;
+  throw new Error(error.message || "Unable to remove contact from segment.");
 }
 
 export async function ensureActiveContact(
