@@ -85,8 +85,8 @@ export function NewsletterSignupModal({
         id="newsletter-modal-description"
         className="mt-3 text-[0.98rem] leading-relaxed text-ink-muted"
       >
-        Small-batch makers for gravel, touring, and in-town errands—one short
-        email a week, no filler.
+        Small-batch makers for gravel, touring, and in-town errands. One short
+        email per week, with no filler.
       </p>
 
       {status === "success" || status === "already" ? (
