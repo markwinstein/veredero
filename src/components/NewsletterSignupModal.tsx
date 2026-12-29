@@ -110,7 +110,7 @@ export function NewsletterSignupModal({
             name="email"
             autoComplete="email"
             inputMode="email"
-            placeholder="you@example.com"
+            placeholder="Your email"
             value={email}
             disabled={status === "loading"}
             onChange={(event) => {

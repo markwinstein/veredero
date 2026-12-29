@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 
@@ -23,7 +24,30 @@ export function Modal({
 }: ModalProps) {
   const dialogRef = useRef<HTMLDivElement>(null);
   const previouslyFocused = useRef<HTMLElement | null>(null);
+  const onCloseRef = useRef(onClose);
+  const openedPathnameRef = useRef<string | null>(null);
   const titleFallbackId = useId();
+  const pathname = usePathname();
+
+  useEffect(() => {
+    onCloseRef.current = onClose;
+  }, [onClose]);
+
+  useEffect(() => {
+    if (!open) {
+      openedPathnameRef.current = null;
+      return;
+    }
+
+    if (openedPathnameRef.current === null) {
+      openedPathnameRef.current = pathname;
+      return;
+    }
+
+    if (openedPathnameRef.current !== pathname) {
+      onCloseRef.current();
+    }
+  }, [open, pathname]);
 
   useEffect(() => {
     if (!open) return;
@@ -51,7 +75,7 @@ export function Modal({
     function onKeyDown(event: KeyboardEvent) {
       if (event.key === "Escape") {
         event.preventDefault();
-        onClose();
+        onCloseRef.current();
         return;
       }
 
@@ -92,7 +116,7 @@ export function Modal({
       document.removeEventListener("keydown", onKeyDown);
       previouslyFocused.current?.focus({ preventScroll: true });
     };
-  }, [open, onClose]);
+  }, [open]);
 
   if (!open || typeof document === "undefined") return null;
 
@@ -102,7 +126,7 @@ export function Modal({
         type="button"
         className="modal-backdrop"
         aria-label="Close dialog"
-        onClick={onClose}
+        onClick={() => onCloseRef.current()}
       />
       <div
         ref={dialogRef}
@@ -117,7 +141,7 @@ export function Modal({
           type="button"
           className="modal-close"
           aria-label="Close"
-          onClick={onClose}
+          onClick={() => onCloseRef.current()}
         >
           <span aria-hidden="true">×</span>
         </button>

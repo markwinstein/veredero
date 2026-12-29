@@ -15,6 +15,8 @@
   --hairline-strong: rgba(28, 27, 24, 0.32);
   --dot: rgba(28, 27, 24, 0.15);
   --focus: #2d5a3d;
+  --modal-backdrop: rgba(8, 7, 6, 0.86);
+  --modal-backdrop-blur: 24px;
   color-scheme: light;
 }
 
@@ -30,6 +32,8 @@
   --hairline-strong: rgba(237, 233, 224, 0.3);
   --dot: rgba(237, 233, 224, 0.12);
   --focus: #5a9b71;
+  --modal-backdrop: rgba(8, 7, 6, 0.86);
+  --modal-backdrop-blur: 24px;
   color-scheme: dark;
 }
 
@@ -216,6 +220,14 @@ body {
 
 .field::placeholder {
   color: var(--ink-muted);
+}
+
+@media (max-width: 900px) {
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+  }
 }
 
 .custom-select {
@@ -555,14 +567,10 @@ body {
   width: 100%;
   height: 100dvh;
   border: 0;
-  background: rgba(12, 11, 9, 0.78);
-  -webkit-backdrop-filter: blur(18px);
-  backdrop-filter: blur(18px);
+  background: var(--modal-backdrop);
+  -webkit-backdrop-filter: blur(var(--modal-backdrop-blur));
+  backdrop-filter: blur(var(--modal-backdrop-blur));
   cursor: pointer;
-}
-
-[data-theme="dark"] .modal-backdrop {
-  background: rgba(0, 0, 0, 0.82);
 }
 
 .modal-panel {
@@ -602,6 +610,14 @@ body {
 
 .modal-close:hover {
   border-color: var(--ink);
+}
+
+@media (max-width: 900px) {
+  .modal-panel input,
+  .modal-panel textarea,
+  .modal-panel select {
+    font-size: 16px;
+  }
 }
 
 @media (min-width: 640px) {
