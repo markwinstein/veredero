@@ -1,13 +1,24 @@
 "use client";
 
 import { useState } from "react";
+import { usePathname } from "next/navigation";
 import { NewsletterSignupModal } from "@/components/NewsletterSignupModal";
 import { SubmitMakerModal } from "@/components/SubmitMakerModal";
 
 type OpenModal = "newsletter" | "maker" | null;
 
 export function HeaderCtas() {
-  const [openModal, setOpenModal] = useState<OpenModal>(null);
+  const pathname = usePathname();
+  const [session, setSession] = useState<{
+    path: string;
+    modal: OpenModal;
+  }>({ path: pathname, modal: null });
+
+  const openModal = session.path === pathname ? session.modal : null;
+
+  function setOpenModal(modal: OpenModal) {
+    setSession({ path: pathname, modal });
+  }
 
   return (
     <div className="header-ctas">

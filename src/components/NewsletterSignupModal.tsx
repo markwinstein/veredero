@@ -1,6 +1,6 @@
 "use client";
 
-import { FormEvent, useRef, useState } from "react";
+import { FormEvent, useState } from "react";
 import { Modal } from "@/components/Modal";
 import { PrivacyLink } from "@/components/PrivacyLink";
 import { captureNewsletterSubscribed } from "@/lib/analytics";
@@ -26,7 +26,6 @@ export function NewsletterSignupModal({
   const [website, setWebsite] = useState("");
   const [status, setStatus] = useState<Status>("idle");
   const [error, setError] = useState("");
-  const emailRef = useRef<HTMLInputElement>(null);
 
   function handleClose() {
     onClose();
@@ -74,7 +73,6 @@ export function NewsletterSignupModal({
       onClose={handleClose}
       labelledBy="newsletter-modal-title"
       describedBy="newsletter-modal-description"
-      initialFocusRef={emailRef}
     >
       <p className="eyebrow">Every Tuesday morning</p>
       <h2
@@ -106,7 +104,6 @@ export function NewsletterSignupModal({
             Email address
           </label>
           <input
-            ref={emailRef}
             id="tuesday-picks-email"
             className="field"
             type="email"
@@ -166,7 +163,7 @@ export function NewsletterSignupModal({
       )}
 
       <p className="mt-5 text-[0.82rem] text-ink-muted">
-        Unsubscribe any time. <PrivacyLink />
+        Unsubscribe any time. <PrivacyLink onClick={handleClose} />
       </p>
     </Modal>
   );

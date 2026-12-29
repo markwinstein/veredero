@@ -30,7 +30,6 @@ export function SubmitMakerModal({ open, onClose }: SubmitMakerModalProps) {
   const [turnstileToken, setTurnstileToken] = useState("");
   const [status, setStatus] = useState<Status>("idle");
   const [error, setError] = useState("");
-  const nameRef = useRef<HTMLInputElement>(null);
   const turnstileRef = useRef<TurnstileWidgetHandle>(null);
 
   function handleClose() {
@@ -114,7 +113,6 @@ export function SubmitMakerModal({ open, onClose }: SubmitMakerModalProps) {
       onClose={handleClose}
       labelledBy="submit-maker-title"
       describedBy="submit-maker-description"
-      initialFocusRef={nameRef}
     >
       <p className="eyebrow">Suggest a maker</p>
       <h2
@@ -147,7 +145,6 @@ export function SubmitMakerModal({ open, onClose }: SubmitMakerModalProps) {
                 MAKER NAME
               </span>
               <input
-                ref={nameRef}
                 className="field mt-2"
                 type="text"
                 name="name"
@@ -254,7 +251,7 @@ export function SubmitMakerModal({ open, onClose }: SubmitMakerModalProps) {
       )}
 
       <p className="mt-5 text-[0.82rem] text-ink-muted">
-        Reviewed by hand. <PrivacyLink />
+        Reviewed by hand. <PrivacyLink onClick={handleClose} />
       </p>
     </Modal>
   );

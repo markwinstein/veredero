@@ -1,12 +1,6 @@
 "use client";
 
-import {
-  useEffect,
-  useId,
-  useRef,
-  type ReactNode,
-  type RefObject,
-} from "react";
+import { useEffect, useId, useRef, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 
 type ModalProps = {
@@ -14,7 +8,6 @@ type ModalProps = {
   onClose: () => void;
   labelledBy: string;
   describedBy?: string;
-  initialFocusRef?: RefObject<HTMLElement | null>;
   children: ReactNode;
 };
 
@@ -26,7 +19,6 @@ export function Modal({
   onClose,
   labelledBy,
   describedBy,
-  initialFocusRef,
   children,
 }: ModalProps) {
   const dialogRef = useRef<HTMLDivElement>(null);
@@ -54,10 +46,7 @@ export function Modal({
     document.body.style.top = `-${scrollY}px`;
     document.body.style.width = "100%";
 
-    const focusTarget =
-      initialFocusRef?.current ??
-      dialogRef.current?.querySelector<HTMLElement>(FOCUSABLE_SELECTOR);
-    focusTarget?.focus({ preventScroll: true });
+    dialogRef.current?.focus({ preventScroll: true });
 
     function onKeyDown(event: KeyboardEvent) {
       if (event.key === "Escape") {
@@ -75,10 +64,18 @@ export function Modal({
 
       const first = focusable[0];
       const last = focusable[focusable.length - 1];
-      if (event.shiftKey && document.activeElement === first) {
+      const active = document.activeElement;
+
+      if (active === dialogRef.current) {
+        event.preventDefault();
+        (event.shiftKey ? last : first).focus();
+        return;
+      }
+
+      if (event.shiftKey && active === first) {
         event.preventDefault();
         last.focus();
-      } else if (!event.shiftKey && document.activeElement === last) {
+      } else if (!event.shiftKey && active === last) {
         event.preventDefault();
         first.focus();
       }
@@ -95,7 +92,7 @@ export function Modal({
       document.removeEventListener("keydown", onKeyDown);
       previouslyFocused.current?.focus({ preventScroll: true });
     };
-  }, [open, onClose, initialFocusRef]);
+  }, [open, onClose]);
 
   if (!open || typeof document === "undefined") return null;
 
@@ -113,6 +110,7 @@ export function Modal({
         aria-modal="true"
         aria-labelledby={labelledBy || titleFallbackId}
         aria-describedby={describedBy}
+        tabIndex={-1}
         className="modal-panel"
       >
         <button
