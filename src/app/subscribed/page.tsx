@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { firstSearchParam } from "@/lib/newsletter-status";
 
 export const metadata: Metadata = {
   title: "Subscribed",
@@ -17,29 +18,24 @@ type SubscribedPageProps = {
   searchParams: Promise<{ status?: string | string[] }>;
 };
 
-function firstValue(value: string | string[] | undefined): string {
-  if (Array.isArray(value)) return value[0] ?? "";
-  return value ?? "";
-}
-
 export default async function SubscribedPage({
   searchParams,
 }: SubscribedPageProps) {
   const params = await searchParams;
-  const status = firstValue(params.status);
+  const status = firstSearchParam(params.status);
 
   const copy =
     status === "invalid"
       ? {
           eyebrow: "Confirm subscription",
-          title: "This confirmation link is not valid.",
-          body: "The link may be incomplete or expired. Submit the signup form again and we will send a fresh confirmation email.",
+          title: "This confirmation link has expired or is incomplete.",
+          body: "Submit the signup form again and we will send a fresh confirmation email.",
         }
       : status === "error"
         ? {
             eyebrow: "Confirm subscription",
-            title: "We could not confirm your subscription.",
-            body: "Please try the confirmation link again in a moment, or write to hello@veredero.com and we will add you to the list.",
+            title: "We were unable to confirm your subscription.",
+            body: "Please try again in a moment and we will add you to the list.",
           }
         : status === "already"
           ? {
@@ -47,11 +43,17 @@ export default async function SubscribedPage({
               title: "You are already on the list.",
               body: "This email is already confirmed for the Veredero weekly issue. Tuesday morning issues will keep arriving as usual.",
             }
-          : {
-              eyebrow: "Subscribed",
-              title: "Your subscription is confirmed.",
-              body: "You will receive one weekly issue every Tuesday morning, featuring independent makers of gear and bicycles for gravel, touring, and in-town errands.",
-            };
+          : status === "confirmed"
+            ? {
+                eyebrow: "Subscribed",
+                title: "Your subscription is confirmed.",
+                body: "You will receive one weekly issue every Tuesday morning, featuring independent makers of gear and bicycles for gravel, touring, and in-town errands.",
+              }
+            : {
+                eyebrow: "Confirm subscription",
+                title: "Confirm from the email we sent.",
+                body: "Open the confirmation email and click Confirm my spot to join the weekly issue.",
+              };
 
   return (
     <div className="site-shell py-16">
@@ -61,6 +63,17 @@ export default async function SubscribedPage({
       </h1>
       <p className="mt-4 max-w-xl text-[1rem] leading-relaxed text-ink-muted">
         {copy.body}
+        {status === "error" ? (
+          <>
+            {" "}
+            <Link
+              href="/contact"
+              className="text-accent no-underline hover:underline"
+            >
+              Contact
+            </Link>
+          </>
+        ) : null}
       </p>
       <p className="mt-8">
         <Link href="/" className="mono text-[0.78rem] text-accent no-underline">

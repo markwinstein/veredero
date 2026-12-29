@@ -1,5 +1,7 @@
 import { Resend } from "resend";
 import { isValidNewsletterEmail, normalizeNewsletterEmail } from "@/lib/newsletter";
+import { wantsJsonResponse } from "@/lib/newsletter-status";
+import { removeContactFromSegment } from "@/lib/resend-newsletter";
 import {
   getUnsubscribeSecret,
   parseUnsubscribeCredentials,
@@ -9,38 +11,36 @@ import {
 
 export const dynamic = "force-dynamic";
 
-type ResendErrorLike = {
-  message?: string;
-  name?: string;
-  statusCode?: number | null;
-};
-
 type UnsubscribeStatus = "ok" | "invalid" | "error";
 
-function errorMessage(error: ResendErrorLike | null | undefined): string {
-  return (error?.message ?? "").toLowerCase();
-}
+const UNSUBSCRIBE_ERRORS: Record<"invalid" | "error", string> = {
+  invalid: "This unsubscribe link has expired or is incomplete.",
+  error: "We were unable to update your subscription.",
+};
 
-function isNotFoundError(error: ResendErrorLike | null | undefined): boolean {
-  if (!error) return false;
-  const message = errorMessage(error);
-  return (
-    error.statusCode === 404 ||
-    error.name === "not_found" ||
-    message.includes("not found")
-  );
-}
-
-function redirectToStatus(request: Request, status: UnsubscribeStatus) {
-  const url = new URL("/unsubscribed", publicOriginFromRequest(request));
-  if (status !== "ok") {
-    url.searchParams.set("status", status);
-  }
-  return Response.redirect(url, 303);
+function redirectToLanding(request: Request) {
+  const incoming = new URL(request.url);
+  const url = new URL("/unsubscribe", publicOriginFromRequest(request));
+  const email = incoming.searchParams.get("email")?.trim() ?? "";
+  const token = incoming.searchParams.get("token")?.trim() ?? "";
+  if (email) url.searchParams.set("email", email);
+  if (token) url.searchParams.set("token", token);
+  return Response.redirect(url, 302);
 }
 
 function oneClickResponse(status: number) {
   return new Response(null, { status });
+}
+
+function unsubscribeJson(status: UnsubscribeStatus) {
+  if (status === "ok") {
+    return Response.json({ ok: true });
+  }
+
+  return Response.json(
+    { ok: false, error: UNSUBSCRIBE_ERRORS[status] },
+    { status: status === "invalid" ? 400 : 500 },
+  );
 }
 
 async function readCredentials(request: Request): Promise<{
@@ -76,23 +76,28 @@ async function readCredentials(request: Request): Promise<{
   }
 }
 
-async function markContactUnsubscribed(email: string): Promise<boolean> {
+async function removeContactFromNewsletterSegment(
+  email: string,
+): Promise<boolean> {
   const apiKey = process.env.RESEND_API_KEY?.trim();
-  if (!apiKey) {
+  const segmentId = process.env.RESEND_NEWSLETTER_SEGMENT_ID?.trim();
+  if (!apiKey || !segmentId) {
     console.error("Newsletter unsubscribe is missing Resend configuration.");
     return false;
   }
 
   const resend = new Resend(apiKey);
-  const { error } = await resend.contacts.update({
-    email,
-    unsubscribed: true,
-  });
 
-  if (!error || isNotFoundError(error)) return true;
-
-  console.error("Newsletter unsubscribe failed:", error.message);
-  return false;
+  try {
+    await removeContactFromSegment(resend, email, segmentId);
+    return true;
+  } catch (error) {
+    console.error(
+      "Newsletter unsubscribe failed:",
+      error instanceof Error ? error.message : "unknown error",
+    );
+    return false;
+  }
 }
 
 async function unsubscribeFromRequest(
@@ -113,17 +118,20 @@ async function unsubscribeFromRequest(
     return "invalid";
   }
 
-  const updated = await markContactUnsubscribed(email);
-  return updated ? "ok" : "error";
+  const removed = await removeContactFromNewsletterSegment(email);
+  return removed ? "ok" : "error";
 }
 
 export async function GET(request: Request) {
-  const status = await unsubscribeFromRequest(request);
-  return redirectToStatus(request, status);
+  return redirectToLanding(request);
 }
 
 export async function POST(request: Request) {
   const status = await unsubscribeFromRequest(request);
+
+  if (wantsJsonResponse(request)) {
+    return unsubscribeJson(status);
+  }
 
   if (status === "ok") {
     return oneClickResponse(200);

@@ -46,6 +46,17 @@ export function parseUnsubscribeCredentials(input: {
 }
 
 export function buildUnsubscribeUrl(origin: string, email: string, secret: string): string {
+  const url = new URL("/unsubscribe", origin);
+  url.searchParams.set("email", email);
+  url.searchParams.set("token", createUnsubscribeToken(email, secret));
+  return url.toString();
+}
+
+export function buildUnsubscribeApiUrl(
+  origin: string,
+  email: string,
+  secret: string,
+): string {
   const url = new URL("/api/unsubscribe", origin);
   url.searchParams.set("email", email);
   url.searchParams.set("token", createUnsubscribeToken(email, secret));
