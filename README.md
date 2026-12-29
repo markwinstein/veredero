@@ -60,7 +60,9 @@ The verified seed catalog lives at `src/data/makers.json`. The directory renders
 ## Launch notes
 
 - Text-only maker cards and profiles; no product photography.
-- Newsletter signup posts to `/api/subscribe` and sends a double opt-in confirmation email. The contact is added to the Resend newsletter segment only after `/api/subscribe/confirm` verifies the signed token. Confirmed first-time subscribers can notify `VEREDERO_SUBSCRIBER_WEBHOOK_URL` and a server-side PostHog `newsletter_confirmed` event. `/api/unsubscribe` accepts browser `GET` clicks and RFC 8058 one-click `POST` requests, then marks the Resend contact as unsubscribed. After a second listing click in a visit, a dismissible prompt invites the same signup.
+- Newsletter signup posts to `/api/subscribe` and sends a double opt-in confirmation email. The header CTA “Get Tuesday's picks” opens that signup modal. The contact is added to the Resend newsletter segment only after `/api/subscribe/confirm` verifies the signed token. Confirmed first-time subscribers can notify `VEREDERO_SUBSCRIBER_WEBHOOK_URL` and a server-side PostHog `newsletter_confirmed` event. `/api/unsubscribe` accepts browser `GET` clicks and RFC 8058 one-click `POST` requests, then marks the Resend contact as unsubscribed. After a second listing click in a visit, a dismissible prompt invites the same signup.
+- Maker suggestions from the “Submit a maker” modal post to `/api/submit-maker`, pass Cloudflare Turnstile, and email `CONTACT_TO_EMAIL` (or `hello@veredero.com`) through Resend.
+- `/privacy` describes the site’s actual collection, storage, and processors.
 - Outbound maker website, source-reference, and featured-gear links emit a PostHog `maker_outbound_click` event. Featured-gear cards with a product URL open that page in a new tab and keep the Veredero referrer.
 - Maker update, claim, and removal requests go through `/contact?topic=maker`.
 

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { NewsletterForm } from "@/components/NewsletterForm";
+import { HeaderCtas } from "@/components/HeaderCtas";
 import { ThemeToggle } from "@/components/ThemeToggle";
 
 const NAV = [
@@ -12,12 +12,11 @@ const NAV = [
 export function Header() {
   return (
     <header className="hairline-b">
-      <div className="site-shell header-bar">
-        <div className="header-left flex items-center justify-start">
-          <NewsletterForm />
-        </div>
-
-        <Link href="/" className="flex flex-col items-center gap-1 no-underline">
+      <div className="site-shell header-shell">
+        <Link
+          href="/"
+          className="header-brand flex flex-col items-center gap-1 no-underline lg:items-start"
+        >
           <span className="mono text-[1.35rem] font-medium tracking-[0.22em] text-ink">
             VEREDERO
           </span>
@@ -41,6 +40,8 @@ export function Header() {
           </nav>
           <ThemeToggle />
         </div>
+
+        <HeaderCtas />
       </div>
     </header>
   );

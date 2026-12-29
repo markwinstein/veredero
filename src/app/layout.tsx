@@ -3,6 +3,7 @@ import { IBM_Plex_Mono, Inter } from "next/font/google";
 import { Header } from "@/components/Header";
 import { NewsletterPrompt } from "@/components/NewsletterPrompt";
 import { PostHogProvider } from "@/components/PostHogProvider";
+import { SiteFooter } from "@/components/SiteFooter";
 import { SponsorBar } from "@/components/SponsorBar";
 import { SITE } from "@/lib/makers";
 import { themeInitScript } from "@/lib/theme";
@@ -98,6 +99,7 @@ export default function RootLayout({
             {children}
           </main>
           <SponsorBar />
+          <SiteFooter />
           <NewsletterPrompt />
         </PostHogProvider>
       </body>

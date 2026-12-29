@@ -47,6 +47,7 @@ export type TurnstileWidgetHandle = {
 
 type TurnstileWidgetProps = {
   onTokenChange: (token: string) => void;
+  action?: string;
 };
 
 function subscribeTheme(onStoreChange: () => void) {
@@ -71,7 +72,7 @@ function getServerThemeSnapshot(): Theme {
 export const TurnstileWidget = forwardRef<
   TurnstileWidgetHandle,
   TurnstileWidgetProps
->(function TurnstileWidget({ onTokenChange }, ref) {
+>(function TurnstileWidget({ onTokenChange, action = "contact" }, ref) {
   const containerRef = useRef<HTMLDivElement>(null);
   const widgetIdRef = useRef<TurnstileWidgetId | null>(null);
   const onTokenChangeRef = useRef(onTokenChange);
@@ -111,7 +112,7 @@ export const TurnstileWidget = forwardRef<
 
     widgetIdRef.current = window.turnstile.render(container, {
       sitekey,
-      action: "contact",
+      action,
       theme,
       callback: (token) => {
         onTokenChangeRef.current(token);
@@ -123,7 +124,7 @@ export const TurnstileWidget = forwardRef<
         clearToken();
       },
     });
-  }, [clearToken, removeWidget, sitekey, theme]);
+  }, [action, clearToken, removeWidget, sitekey, theme]);
 
   useImperativeHandle(
     ref,
