@@ -1,0 +1,334 @@
+{
+  "pending_makers": [
+    {
+      "name": "Atelier Wolken",
+      "url": "https://www.atelier-wolken.de/",
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Brompton",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Rizzo Cycles",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Elephant",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Baum Cycles",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Ritchey",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Starfish Bicycles",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Nagasawa",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Sycip",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "La Fourche Cycles",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Equilibrium",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Grepp",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Scolarian",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Toxic Works",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Crumbworks",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Morralito",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Prova",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Aya",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Cook Paint Works",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Cicli Barco",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Selwyn Bicycles",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Alps",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Cherubim",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Yanagi",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Après",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "D3",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Project D",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Tailfin",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Vigore",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Klink Cycles",
+      "url": "https://www.klinkcycles.com/",
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Pechtregon",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Mountain Goat",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Moots",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "No. 22",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Reeb",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Cane Creek",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Starling Cycles",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "COGTINUUM",
+      "url": null,
+      "source_url": "https://theradavist.com/framebuilders"
+    },
+    {
+      "name": "Bruce Gordon",
+      "url": null,
+      "source_url": "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
+    },
+    {
+      "name": "Fyxo",
+      "url": null,
+      "source_url": "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
+    },
+    {
+      "name": "Surly",
+      "url": null,
+      "source_url": "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
+    },
+    {
+      "name": "CYC",
+      "url": null,
+      "source_url": "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
+    },
+    {
+      "name": "Hunter Cycles",
+      "url": null,
+      "source_url": "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
+    },
+    {
+      "name": "Velvet Cycles",
+      "url": null,
+      "source_url": "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
+    },
+    {
+      "name": "R-Werks",
+      "url": null,
+      "source_url": "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
+    },
+    {
+      "name": "Dead Forest Bicycles",
+      "url": null,
+      "source_url": "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
+    },
+    {
+      "name": "Singular",
+      "url": null,
+      "source_url": "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
+    },
+    {
+      "name": "Stooge",
+      "url": null,
+      "source_url": "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
+    },
+    {
+      "name": "Crust Bikes",
+      "url": null,
+      "source_url": "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
+    },
+    {
+      "name": "Trek",
+      "url": null,
+      "source_url": "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
+    }
+  ],
+  "sources": [
+    {
+      "name": "MADE Bike Show",
+      "url": "https://made.bike/",
+      "status": "in_progress",
+      "processed_urls": [
+        "https://made.bike/"
+      ],
+      "last_checked": "2026-12-29T08:54:30.825Z"
+    },
+    {
+      "name": "BESPOKED",
+      "url": "https://www.bespoked.cc/",
+      "status": "in_progress",
+      "processed_urls": [
+        "https://www.bespoked.cc/"
+      ],
+      "last_checked": "2026-12-29T08:54:30.825Z"
+    },
+    {
+      "name": "The Radavist: Framebuilders",
+      "url": "https://theradavist.com/framebuilders",
+      "status": "in_progress",
+      "processed_urls": [
+        "https://theradavist.com/framebuilders",
+        "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
+      ],
+      "last_checked": "2026-12-29T08:54:30.825Z"
+    },
+    {
+      "name": "BIKEPACKING.com",
+      "url": "https://bikepacking.com/",
+      "status": "queued",
+      "processed_urls": [],
+      "last_checked": null
+    },
+    {
+      "name": "BIKEPACKING.com on YouTube",
+      "url": "https://www.youtube.com/@bikepackingcom",
+      "status": "queued",
+      "processed_urls": [],
+      "last_checked": null
+    },
+    {
+      "name": "CYCLINGABOUT",
+      "url": "https://www.cyclingabout.com/",
+      "status": "queued",
+      "processed_urls": [],
+      "last_checked": null
+    },
+    {
+      "name": "CYCLINGABOUT on YouTube",
+      "url": "https://www.youtube.com/@CYCLINGABOUT",
+      "status": "queued",
+      "processed_urls": [],
+      "last_checked": null
+    },
+    {
+      "name": "Shifter on YouTube",
+      "url": "https://www.youtube.com/@Shifter_Cycling",
+      "status": "queued",
+      "processed_urls": [],
+      "last_checked": null
+    },
+    {
+      "name": "The Cargobike Channel on YouTube",
+      "url": "https://www.youtube.com/@thecargobikechannel",
+      "status": "queued",
+      "processed_urls": [],
+      "last_checked": null
+    },
+    {
+      "name": "Path Less Pedaled",
+      "url": "https://youtube.com/@pathlesspedaledtv",
+      "status": "queued",
+      "processed_urls": [],
+      "last_checked": null
+    }
+  ],
+  "next_source": "BIKEPACKING.com"
+}

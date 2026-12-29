@@ -63,6 +63,10 @@
       {
         "title": "The INSANE Bikes at Bespoked Dresden 2026",
         "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      },
+      {
+        "title": "Sour Bicycles Ghost Train Drop-Bar 32er",
+        "url": "https://theradavist.com/sour-bicycles-ghost-train-drop-bar-32er"
       }
     ]
   },
@@ -105,6 +109,10 @@
       {
         "title": "The INSANE Bikes at Bespoked Dresden 2026",
         "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+      },
+      {
+        "title": "Inside the Adventure Dojo: A Visit to Curve Cycling in Melbourne Australia",
+        "url": "https://theradavist.com/shop-visit-to-curve-cycling"
       }
     ]
   },
@@ -419,6 +427,10 @@
       {
         "title": "The INSANE Bikes of MADE 2024",
         "url": "https://www.youtube.com/watch?v=urVZfOGiqLo"
+      },
+      {
+        "title": "John’s Significant Other Ded Rek Review: Pinnacle",
+        "url": "https://theradavist.com/significant-other-ded-rek-review"
       }
     ]
   },
@@ -525,6 +537,10 @@
       {
         "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
         "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      },
+      {
+        "title": "BTCHN’ Bikes Introduces “The Jerk” Handmade Steel Enduro Full Suspension",
+        "url": "https://theradavist.com/btchn-bikes-jerk-steel-enduro-full-suspension"
       }
     ]
   },
@@ -588,6 +604,14 @@
       {
         "title": "INSANE Bikes and Accessories of BESPOKED 2025!",
         "url": "https://www.youtube.com/watch?v=CfjEXK-Ajq0"
+      },
+      {
+        "title": "Stayer Cycles Cargo Bike Conversion",
+        "url": "https://theradavist.com/stayer-cycles-cargo-bike-conversion"
+      },
+      {
+        "title": "The Radavist's 2026 Top Ten Beautiful Bicycles and Framebuilder Showcase Award",
+        "url": "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
       }
     ]
   },
@@ -952,6 +976,10 @@
       {
         "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
         "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+      },
+      {
+        "title": "The Radavist's 2026 Top Ten Beautiful Bicycles and Framebuilder Showcase Award",
+        "url": "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
       }
     ]
   },
@@ -1056,6 +1084,10 @@
       {
         "title": "The INSANE Bikes of MADE 2025!",
         "url": "https://www.youtube.com/watch?v=R1uobeAJ0hA"
+      },
+      {
+        "title": "2026 Bespoked Osaka Picks 04: Crumbworks, Morralito, Prova, Sim Works, Stayer",
+        "url": "https://theradavist.com/2026-bespoked-osaka-picks-05"
       }
     ]
   },
@@ -1255,6 +1287,10 @@
       {
         "title": "Best Bike Accessories at MADE 2026",
         "url": "https://www.youtube.com/watch?v=NjodRPolrOo"
+      },
+      {
+        "title": "Origins and Activations: How Ronnie Romance Found Inspiration at Blue Lug Bike Shops",
+        "url": "https://theradavist.com/blue-lug-bike-shops"
       }
     ]
   },
@@ -2287,6 +2323,169 @@
       {
         "title": "The INSANE Bikes of Bespoked Dresden!",
         "url": "https://www.youtube.com/watch?v=8O7wiYnqI4Y"
+      }
+    ]
+  },
+  {
+    "id": "quirk-cycles",
+    "name": "Quirk Cycles",
+    "website": "https://www.quirkcycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "London, England, United Kingdom",
+    "locationMapUrl": "https://www.google.com/maps/place/Quirk+Cycles/@51.5437042,-0.0231124,17z/data=!3m1!4b1!4m6!3m5!1s0x48761e7b43cf3e6b:0xef2cddf31ea5c605!8m2!3d51.5437042!4d-0.0231124!16s%2Fg%2F11y2nkpmzn",
+    "summary": "Handmade stainless steel road and gravel bicycles, built to order.",
+    "featured_items": [
+      {
+        "slug": "kegety",
+        "name": "Kegety",
+        "url": "https://www.quirkcycles.com/kegety",
+        "summary": "Columbus XCr stainless steel gravel bike for loaded routes and mixed terrain, with integrated mudguard mounts and a 1x drivetrain."
+      },
+      {
+        "slug": "mamtor",
+        "name": "Mamtor",
+        "url": "https://www.quirkcycles.com/mamtor",
+        "summary": "Stainless steel road bike for long days on mixed surfaces, paired with an ENVE All-Road fork."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Quirk Cycles Shifts to Stainless",
+        "url": "https://theradavist.com/quirk-cycles-shifts-to-stainless"
+      }
+    ]
+  },
+  {
+    "id": "bordure-cycles",
+    "name": "Bordure Cycles",
+    "website": "https://www.bordurecycles.com/en",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Épernay, Grand Est, France",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=49%20rue%20Henri%20Martin%2C%2051200%20%C3%89pernay%2C%20France",
+    "summary": "Titanium and carbon fiber bicycle frames, offered in stock sizes or custom geometry.",
+    "featured_items": [
+      {
+        "slug": "symbiose-50",
+        "name": "Symbiose 50",
+        "url": "https://www.bordurecycles.com/en/symbiose50",
+        "summary": "Titanium gravel bike with 50 mm tire clearance, available in six stock sizes or as a custom frame."
+      },
+      {
+        "slug": "symbiose-x",
+        "name": "Symbiose X 56",
+        "url": "https://www.bordurecycles.com/en/symbiosex56",
+        "summary": "Titanium gravel bike clearing tires up to 56 mm, with support for a suspension fork and optional custom geometry."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Bordure Cycles Rolls Out Titanium 32er Gravel Bike",
+        "url": "https://theradavist.com/bordure-cycles-rolls-out-titanium-32er-gravel-bike"
+      }
+    ]
+  },
+  {
+    "id": "haute-bicycle-co",
+    "name": "Haute Bicycle Co.",
+    "website": "https://haute.bike/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Richmond, Virginia, USA",
+    "summary": "Handmade off-road bicycles and stainless steel handlebar bag supports.",
+    "featured_items": [
+      {
+        "slug": "the-sauce",
+        "name": "The Sauce",
+        "url": "https://haute.bike/products/the-sauce",
+        "summary": "Gravel bike made from Columbus butted tubes and 4130 chromoly, with adjustable dropouts for changing the chainstay length."
+      },
+      {
+        "slug": "twisted-t-bar",
+        "name": "Twisted T-Bar",
+        "url": "https://haute.bike/products/twisted-t-bar-2-0",
+        "summary": "Stainless steel handlebar bag support that mounts beneath the stem and keeps the bag clear of the frame and cables."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Readers’ Rides: Ben’s Custom Painted Haute Bicycle Co. Streak",
+        "url": "https://theradavist.com/readers-rides-bens-custom-painted-haute-bicycle-co-streak"
+      }
+    ]
+  },
+  {
+    "id": "stinner-frameworks",
+    "name": "Stinner Frameworks",
+    "website": "https://www.stinnerframeworks.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Santa Barbara, California, USA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=650%20Ward%20Dr.%20Suite%20105%2C%20Santa%20Barbara%2C%20California",
+    "summary": "Stock and fully custom steel and titanium bicycles for road, gravel, and mountain riding.",
+    "featured_items": [
+      {
+        "slug": "refugio-podium",
+        "name": "Refugio Podium",
+        "url": "https://www.stinnerframeworks.com/products/refugio-podium",
+        "summary": "Handbuilt titanium gravel bike offered as a frameset or as a complete bike with SRAM wireless gravel groupsets."
+      },
+      {
+        "slug": "carrizo-podium",
+        "name": "Carrizo Podium",
+        "url": "https://www.stinnerframeworks.com/products/carrizo-podium",
+        "summary": "Straight-gauge titanium all-road bike with clearance for 700 × 40 mm tires and geometry for long-distance riding."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Stinner Frameworks Refugio and Carrizo Podium Titanium Bikes",
+        "url": "https://theradavist.com/stinner-frameworks-refugio-carrizo-podium-titanium-bikes"
+      }
+    ]
+  },
+  {
+    "id": "sturdy-cycles",
+    "name": "Sturdy Cycles",
+    "website": "https://sturdycycles.co.uk/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Frome, Somerset, United Kingdom",
+    "summary": "Titanium bicycles and CNC-machined titanium components, designed, fabricated, and finished in the same workshop.",
+    "featured_items": [
+      {
+        "slug": "drove",
+        "name": "Drove",
+        "url": "https://sturdycycles.co.uk/products/drove",
+        "summary": "Made-to-order titanium gravel frame for long off-road days, offered in six sizes and three stack heights."
+      },
+      {
+        "slug": "titanium-crankset",
+        "name": "Machined Titanium Crankset",
+        "url": "https://sturdycycles.co.uk/products/titanium-crankset",
+        "summary": "CNC-machined Grade 5 titanium crankset in lengths from 150 to 180 mm, with road and wide gravel spacing options."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Sturdy Cycles Launches Two New Cnc-Machined, Uk-Made Titanium Bikes: Fosse for Road and Drove for Gravel",
+        "url": "https://theradavist.com/sturdy-cycles-two-new-cnc-machined-uk-made-titanium-bikes"
       }
     ]
   }
