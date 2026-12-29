@@ -6,7 +6,7 @@ export function PrivacyLink({ className }: { className?: string }) {
       href="/privacy"
       className={
         className ??
-        "text-ink-muted underline decoration-[var(--hairline-strong)] underline-offset-2 hover:text-ink"
+        "text-accent underline decoration-[color-mix(in_srgb,var(--accent)_55%,transparent)] underline-offset-2 hover:text-ink"
       }
     >
       Privacy

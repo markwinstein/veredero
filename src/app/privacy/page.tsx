@@ -38,15 +38,16 @@ export default function PrivacyPage() {
           </p>
           <p>
             Maker submissions and contact messages. The details you enter are
-            emailed to{" "}
-            <a
-              href="mailto:hello@veredero.com"
+            delivered to our inbox so we can review a suggested maker or reply
+            to you. These forms are protected against spam by Cloudflare
+            Turnstile. You can also{" "}
+            <Link
+              href="/contact"
               className="text-accent no-underline hover:underline"
             >
-              hello@veredero.com
-            </a>{" "}
-            so we can review a suggested maker or reply to you. These forms are
-            protected against spam by Cloudflare Turnstile.
+              use our contact form
+            </Link>
+            .
           </p>
           <p>
             Visitor statistics. PostHog records aggregate page views, outbound
@@ -102,13 +103,13 @@ export default function PrivacyPage() {
           <p>
             Unsubscribe at any time using the link in any email. To have your
             email address or a submission deleted, or to ask what we hold about
-            you, write to{" "}
-            <a
-              href="mailto:hello@veredero.com"
+            you,{" "}
+            <Link
+              href="/contact"
               className="text-accent no-underline hover:underline"
             >
-              hello@veredero.com
-            </a>
+              use our contact form
+            </Link>
             .
           </p>
         </div>
@@ -123,13 +124,13 @@ export default function PrivacyPage() {
             Entries summarize independent makers and their products based on
             publicly available information, in our own words, with direct links
             to each maker&apos;s site. If you are a maker and want your listing
-            updated, corrected, or removed, write to{" "}
-            <a
-              href="mailto:hello@veredero.com"
+            updated, corrected, or removed,{" "}
+            <Link
+              href="/contact"
               className="text-accent no-underline hover:underline"
             >
-              hello@veredero.com
-            </a>{" "}
+              use our contact form
+            </Link>{" "}
             and we will sort it out.
           </p>
         </div>
