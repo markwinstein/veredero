@@ -2488,5 +2488,179 @@
         "url": "https://theradavist.com/sturdy-cycles-two-new-cnc-machined-uk-made-titanium-bikes"
       }
     ]
+  },
+  {
+    "id": "rizzo-cycles",
+    "name": "Rizzo Cycles",
+    "website": "https://rizzocycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Madrid, Community of Madrid, Spain",
+    "summary": "Custom steel and titanium frames for road, gravel, and loaded bikepacking, built with TIG welding and selected 3D-printed parts.",
+    "featured_items": [
+      {
+        "slug": "titanium-gravel-frame",
+        "name": "Titanium Gravel Frame",
+        "url": "https://rizzocycles.com/gravel/",
+        "summary": "Custom titanium gravel frames with generous tire clearance, a vibration-damping rear triangle, and room for bags on mixed unpaved routes."
+      },
+      {
+        "slug": "titanium-gravel-3d-integrated",
+        "name": "Titanium Gravel 3D Integrated",
+        "url": "https://rizzocycles.com/tigravel3d/",
+        "summary": "Titanium gravel platform with a custom 3D-printed upper head tube for full cable integration, UDH-ready dropouts, and clearance for 700x50c tires."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Rizzo Cycles Has Titanium Slingshots and Hammers For The Holidays",
+        "url": "https://theradavist.com/rizzo-cycles-has-titanium-slingshots-and-hammers-for-the-holidays"
+      },
+      {
+        "title": "Frame by Frame: The Story of Rizzo Cycles",
+        "url": "https://theradavist.com/story-of-rizzo-cycles"
+      }
+    ]
+  },
+  {
+    "id": "elephant-bikes",
+    "name": "Elephant Bikes",
+    "website": "https://www.elephantbikes.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "Colbert, Washington, USA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=18423%20N%20Atlantic%2C%20Colbert%2C%20WA%2099005",
+    "summary": "Small-batch steel frames for mixed pavement, gravel, and trail riding, with rack and fender mounts for commuting and overnight trips.",
+    "featured_items": [
+      {
+        "slug": "nfz",
+        "name": "NFZ",
+        "url": "https://www.elephantbikes.com/stock/",
+        "summary": "Steel mixed-terrain frame for pavement, gravel, and trails, with rack and fender mounts, 29x2.6-inch tire clearance, and room for light camping loads."
+      },
+      {
+        "slug": "cyclocross",
+        "name": "Cyclocross",
+        "url": "https://www.elephantbikes.com/custom/",
+        "summary": "Cyclocross racing frame with fender eyelets and bottle braze-ons, used by many riders for commuting as well as cross and trail rides."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Elephant NFZ Hardtail: Desire Lines",
+        "url": "https://theradavist.com/elephant-nfz-hardtail"
+      }
+    ]
+  },
+  {
+    "id": "baum-cycles",
+    "name": "Baum Cycles",
+    "website": "https://baumcycles.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Geelong, Victoria, Australia",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=7%20Seabright%20Street%2C%20North%20Shore%2C%20Victoria%2C%20Australia",
+    "summary": "Handmade steel and titanium bicycles for road, gravel, and mountain riding, with stock or custom fit.",
+    "featured_items": [
+      {
+        "slug": "orbis-x",
+        "name": "Orbis X",
+        "url": "https://baumcycles.com/orbis-x/",
+        "summary": "Versatile gravel bike with clearance for 50 mm tires, a 3D-printed yoke, and geometry for mixed paved and unpaved roads."
+      },
+      {
+        "slug": "dbm",
+        "name": "DBM",
+        "url": "https://baumcycles.com/dbm/",
+        "summary": "Adventure gravel bike with titanium tubing, rack eyelets, and clearance for tires up to 2.6 inches or 66 mm."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Baum Cycles Rolls Out Extensa 32er Hardtail",
+        "url": "https://theradavist.com/baum-extensa-32er-hardtail"
+      }
+    ]
+  },
+  {
+    "id": "ritchey",
+    "name": "Ritchey",
+    "website": "https://ritcheylogic.com/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "San Carlos, California, USA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=551%20Taylor%20Way%20Unit%208%2C%20San%20Carlos%2C%20CA%2094070",
+    "summary": "Steel gravel frames, dropper seatposts, and other components for mixed-surface and bikepacking rides.",
+    "featured_items": [
+      {
+        "slug": "outback-frameset",
+        "name": "Outback Frameset",
+        "url": "https://ritcheylogic.com/bike/frames/outback-frameset",
+        "summary": "Steel gravel frameset with rack and fender mounts, internal dropper and dynamo routing, and clearance for 700 x 48 mm or 650 x 2.0 inch tires."
+      },
+      {
+        "slug": "wcs-gravel-dropper",
+        "name": "WCS Gravel Dropper Seatpost",
+        "url": "https://ritcheylogic.com/bike/seatposts/wcs-gravel-dropper-seatpost",
+        "summary": "27.2 mm dropper seatpost with 70 mm or 100 mm of travel for gravel riding and loaded bikepacking miles."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "The Radavist Podcast Ep11: Tom Ritchey Part Two — Technology vs Timelessness in Bike Design",
+        "url": "https://theradavist.com/the-radavist-podcast-ep11-tom-ritchey-part-two"
+      },
+      {
+        "title": "The Radavist Podcast Ep 10: Tom Ritchey — The Man, the Myth, the Maker Has a New Memoir!",
+        "url": "https://theradavist.com/the-radavist-podcast-ep10-tom-ritchey-memoir"
+      }
+    ]
+  },
+  {
+    "id": "starfish-bicycles",
+    "name": "Starfish Bicycles",
+    "website": "https://www.starfishbicycles.dk/",
+    "category": "Bicycles & Framebuilders",
+    "riding_styles": [
+      "Gravel",
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "Svendborg, Region of Southern Denmark, Denmark",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=%C3%98stre%20Havnevej%2015B%2C%205700%20Svendborg%2C%20Denmark",
+    "summary": "Handmade steel bicycles, front racks, and accessories for commuting, long days in the saddle, and gravel rides.",
+    "featured_items": [
+      {
+        "slug": "solaster",
+        "name": "Solaster Frameset",
+        "url": "https://xn--sstjernecykler-qqb.dk/solaster",
+        "summary": "Semi-custom steel frameset for commuting, long days in the saddle, and weekend gravel rides, with 48 mm tire clearance plus fenders and low-trail geometry."
+      },
+      {
+        "slug": "silver-heron",
+        "name": "Silver Heron",
+        "url": "https://xn--sstjernecykler-qqb.dk/silver_heron",
+        "summary": "Polished stainless steel front rack for light loads, with a tall tombstone that supports a handlebar or randonneur bag."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Solaster by Starfish Bicycles Open for Pre-Order",
+        "url": "https://theradavist.com/solaster-by-starfish-bicycles-open-for-pre-order"
+      }
+    ]
   }
 ]

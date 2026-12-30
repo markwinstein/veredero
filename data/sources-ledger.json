@@ -3,37 +3,12 @@
     {
       "name": "Atelier Wolken",
       "url": "https://www.atelier-wolken.de/",
-      "source_url": "https://theradavist.com/framebuilders"
+      "source_url": "https://theradavist.com/atelier-wolken-bromton-20-conversion-kit"
     },
     {
       "name": "Brompton",
       "url": null,
-      "source_url": "https://theradavist.com/framebuilders"
-    },
-    {
-      "name": "Rizzo Cycles",
-      "url": null,
-      "source_url": "https://theradavist.com/framebuilders"
-    },
-    {
-      "name": "Elephant",
-      "url": null,
-      "source_url": "https://theradavist.com/framebuilders"
-    },
-    {
-      "name": "Baum Cycles",
-      "url": null,
-      "source_url": "https://theradavist.com/framebuilders"
-    },
-    {
-      "name": "Ritchey",
-      "url": null,
-      "source_url": "https://theradavist.com/framebuilders"
-    },
-    {
-      "name": "Starfish Bicycles",
-      "url": null,
-      "source_url": "https://theradavist.com/framebuilders"
+      "source_url": "https://theradavist.com/atelier-wolken-bromton-20-conversion-kit"
     },
     {
       "name": "Nagasawa",
@@ -203,7 +178,7 @@
     {
       "name": "Surly",
       "url": null,
-      "source_url": "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
+      "source_url": "https://theradavist.com/elephant-nfz-hardtail"
     },
     {
       "name": "CYC",
@@ -249,6 +224,21 @@
       "name": "Trek",
       "url": null,
       "source_url": "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
+    },
+    {
+      "name": "Rivendell Bicycle Works",
+      "url": null,
+      "source_url": "https://theradavist.com/elephant-nfz-hardtail"
+    },
+    {
+      "name": "Revelate Designs",
+      "url": null,
+      "source_url": "https://theradavist.com/elephant-nfz-hardtail"
+    },
+    {
+      "name": "Newmen",
+      "url": null,
+      "source_url": "https://theradavist.com/baum-extensa-32er-hardtail"
     }
   ],
   "sources": [
@@ -276,9 +266,17 @@
       "status": "in_progress",
       "processed_urls": [
         "https://theradavist.com/framebuilders",
-        "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles"
+        "https://theradavist.com/the-radavists-2026-top-ten-beautiful-bicycles",
+        "https://theradavist.com/atelier-wolken-bromton-20-conversion-kit",
+        "https://theradavist.com/rizzo-cycles-has-titanium-slingshots-and-hammers-for-the-holidays",
+        "https://theradavist.com/story-of-rizzo-cycles",
+        "https://theradavist.com/elephant-nfz-hardtail",
+        "https://theradavist.com/baum-extensa-32er-hardtail",
+        "https://theradavist.com/the-radavist-podcast-ep11-tom-ritchey-part-two",
+        "https://theradavist.com/the-radavist-podcast-ep10-tom-ritchey-memoir",
+        "https://theradavist.com/solaster-by-starfish-bicycles-open-for-pre-order"
       ],
-      "last_checked": "2026-12-29T08:54:30.825Z"
+      "last_checked": "2026-12-30T08:58:47.481Z"
     },
     {
       "name": "BIKEPACKING.com",
