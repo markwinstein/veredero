@@ -23,10 +23,10 @@ export const CATEGORY_LANDINGS: Record<Category, TaxonomyLanding> = {
     navLabel: "Bicycles & Framebuilders",
     title: "Independent Bicycles and Framebuilders",
     description:
-      "Independent framebuilders and bicycle makers building gravel, touring, and city bikes, with workshop locations and featured machines.",
+      "Independent framebuilders and bicycle makers building steel, titanium, and custom bikes.",
     h1: "Independent bicycles and framebuilders",
     intro:
-      "These workshops weld, braze, and finish complete bicycles and frames for mixed-surface rides, loaded tours, and everyday city miles. Each profile names the builder, the place they work, and the machines they put forward, with a direct path to the maker's own site.",
+      "Independent framebuilders and bicycle makers building steel, titanium, and custom bikes.",
   },
   Components: {
     slug: categorySlug("Components"),
@@ -34,10 +34,10 @@ export const CATEGORY_LANDINGS: Record<Category, TaxonomyLanding> = {
     navLabel: "Components",
     title: "Independent Bicycle Components",
     description:
-      "Independent makers of bicycle components for gravel, touring, and urban riding, from finishing kits to drivetrain and cockpit parts.",
+      "Independent shops building cranks, hubs, handlebars, brakes, and drivetrain parts.",
     h1: "Independent bicycle components",
     intro:
-      "Small shops and specialist brands here make the parts that finish a bike: bars, stems, racks hardware, lighting mounts, and other cockpit or drivetrain pieces. Use these profiles to find the workshop, the riding styles they serve, and the components they highlight.",
+      "Independent shops building cranks, hubs, handlebars, brakes, and drivetrain parts.",
   },
   "Bags & Racks": {
     slug: categorySlug("Bags & Racks"),
@@ -45,10 +45,10 @@ export const CATEGORY_LANDINGS: Record<Category, TaxonomyLanding> = {
     navLabel: "Bags & Racks",
     title: "Independent Bike Bags and Racks",
     description:
-      "Independent makers of bikepacking bags, panniers, baskets, and racks for gravel, touring, and urban errands.",
+      "Independent makers sewing bikepacking bags and panniers, and building front and rear racks.",
     h1: "Independent bike bags and racks",
     intro:
-      "This group covers soft goods and cargo hardware for carrying kit on gravel roads, long tours, and errands around town. Browse makers of frame bags, panniers, baskets, and racks, then open a profile for location, featured pieces, and the maker's website.",
+      "Independent makers sewing bikepacking bags and panniers, and building front and rear racks.",
   },
   "Apparel & Footwear": {
     slug: categorySlug("Apparel & Footwear"),
@@ -56,10 +56,10 @@ export const CATEGORY_LANDINGS: Record<Category, TaxonomyLanding> = {
     navLabel: "Apparel & Footwear",
     title: "Independent Cycling Apparel and Footwear",
     description:
-      "Independent makers of cycling apparel and footwear for gravel, touring, and everyday riding.",
+      "Independent makers designing riding clothes, merino layers, and cycling shoes.",
     h1: "Independent cycling apparel and footwear",
     intro:
-      "These makers sew and build clothing and shoes meant for real miles: mixed weather, loaded days, and rides that start at the front door. Each listing records the workshop, riding styles, and featured garments or footwear.",
+      "Independent makers designing riding clothes, merino layers, and cycling shoes.",
   },
   "Accessories & Tools": {
     slug: categorySlug("Accessories & Tools"),
@@ -67,10 +67,10 @@ export const CATEGORY_LANDINGS: Record<Category, TaxonomyLanding> = {
     navLabel: "Accessories & Tools",
     title: "Independent Bike Accessories and Tools",
     description:
-      "Independent makers of bicycle accessories and tools for gravel, touring, and urban errand riding.",
+      "Independent makers building lights, cages, repair tools, and everyday riding accessories.",
     h1: "Independent bike accessories and tools",
     intro:
-      "Workshops in this category make the small kit that keeps a bike useful: lights, bells, pumps, multi-tools, and other accessories. Open a profile for the maker's location, featured tools, and a direct link to their site.",
+      "Independent makers building lights, cages, repair tools, and everyday riding accessories.",
   },
 };
 
@@ -81,10 +81,10 @@ export const RIDING_LANDINGS: Record<RidingStyle, TaxonomyLanding> = {
     navLabel: "Gravel",
     title: "Gravel Riding Makers",
     description:
-      "Independent makers of gravel bikes, bags, components, and kit for mixed-surface riding.",
+      "Independent framebuilders, bag makers, and component shops building for gravel roads and dirt.",
     h1: "Makers for gravel riding",
     intro:
-      "Gravel riding asks for bikes and kit that stay composed on pavement, dirt, and broken roads. This page gathers independent makers whose work is tagged for gravel, from framebuilders to bag makers and component shops.",
+      "Independent framebuilders, bag makers, and component shops building for gravel roads and dirt.",
   },
   Touring: {
     slug: styleSlug("Touring"),
@@ -92,10 +92,10 @@ export const RIDING_LANDINGS: Record<RidingStyle, TaxonomyLanding> = {
     navLabel: "Touring",
     title: "Touring and Bikepacking Makers",
     description:
-      "Independent makers of touring bicycles, racks, bags, and gear for loaded travel.",
+      "Independent makers building bikes, racks, bags, and gear for long-distance bicycle touring.",
     h1: "Makers for touring and loaded travel",
     intro:
-      "Touring and bikepacking reward durable bikes, stable racks, and bags that stay put for days at a time. These independent makers build for loaded miles, with profiles that point to location, featured gear, and the maker's own website.",
+      "Independent makers building bikes, racks, bags, and gear for long-distance bicycle touring.",
   },
   "Urban Errands": {
     slug: styleSlug("Urban Errands"),
@@ -103,10 +103,10 @@ export const RIDING_LANDINGS: Record<RidingStyle, TaxonomyLanding> = {
     navLabel: "Urban Errands",
     title: "Urban Errand Riding Makers",
     description:
-      "Independent makers of city bikes, bags, racks, and kit for everyday urban errands.",
+      "Independent makers building practical bikes, baskets, racks, and gear for errands around town.",
     h1: "Makers for urban errands",
     intro:
-      "City errands need bikes and cargo kit that work in traffic, at the shop, and on the ride home. This page lists independent makers tagged for urban riding, including utility bikes, baskets, racks, and everyday accessories.",
+      "Independent makers building practical bikes, baskets, racks, and gear for errands around town.",
   },
 };
 
