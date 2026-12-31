@@ -20,7 +20,7 @@ export default function MakersIndexPage() {
         All makers, A–Z
       </h1>
       <p className="mt-3 max-w-2xl text-[0.98rem] leading-relaxed text-ink-muted">
-        Independent workshops and small brands making bicycles, bags,
+        Independent workshops and brands making bicycles, bags,
         components, apparel, and tools for gravel, touring, and urban errands.
       </p>
 
