@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "About",
   description:
-    "Veredero is an independent directory of small bicycle and gear makers for gravel, touring, and urban errand riding.",
+    "Veredero is an independent directory of independent bicycle and gear makers for gravel, touring, and urban errand riding.",
   path: "/about",
 });
 
@@ -18,19 +18,13 @@ export default function AboutPage() {
       </h1>
       <div className="mt-6 max-w-2xl space-y-4 text-[1rem] leading-relaxed text-ink-muted">
         <p>
-          Veredero collects small workshops and independent brands that make
-          bicycles, bags, components, apparel, and tools for gravel roads,
-          loaded touring, and everyday urban errands.
+          Veredero is a directory of independent makers building bicycles, bags, components, apparel, and tools for gravel, touring, and errands around town.
         </p>
         <p>
-          Each profile is a text-only record: location, category, riding styles,
-          featured gear, source references, and a direct link to the
-          maker&apos;s own website. We do not host product photography.
+          Each profile links directly to the maker&apos;s own website and highlights specific gear along with reviews, interviews, and videos where you can learn more. Listing is free.
         </p>
         <p>
-          The directory is meant to be useful in the workshop sense of the
-          word. Filter by riding style or category, search by maker, gear, or
-          place, then go straight to the people who build the kit.
+          Filter by riding style or category, search by city or gear type, or subscribe to our email list to receive a short weekly look at featured makers.
         </p>
       </div>
 
