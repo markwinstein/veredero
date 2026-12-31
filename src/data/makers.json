@@ -2662,5 +2662,193 @@
         "url": "https://theradavist.com/solaster-by-starfish-bicycles-open-for-pre-order"
       }
     ]
+  },
+  {
+    "id": "klite",
+    "name": "kLite",
+    "website": "https://www.klite.com.au/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Newcastle, New South Wales, Australia",
+    "summary": "Dynamo-powered bicycle lights and device chargers for unsupported touring, bikepacking, and endurance riding.",
+    "featured_items": [
+      {
+        "slug": "ultra-adventure-light",
+        "name": "ULTRA Adventure Light",
+        "url": "https://www.klite.com.au/product-page/ultra-adventure-light",
+        "summary": "Field-repairable dynamo lighting and USB charging system with a 1,300 lumen wide beam for rough tracks and low-speed riding."
+      },
+      {
+        "slug": "qube-rear-light",
+        "name": "QUBE USB Rear Light",
+        "url": "https://www.klite.com.au/product-page/klite-qube-rear-flashing-bicycle-light",
+        "summary": "Waterproof rear light that runs from a USB charger or cache battery, with steady and flashing modes and an automatic standby function."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "kLite Micro USB Charger Review: Dynamo Charging Simplified",
+        "url": "https://bikepacking.com/gear/klite-micro-usb-charger-review/"
+      },
+      {
+        "title": "Long-Term Review: kLite ULTRA V2 Dynamo Light + Charging System",
+        "url": "https://exploringwild.com/klite-gravel-ultra-dynamo-light-review/"
+      }
+    ]
+  },
+  {
+    "id": "supernova-lights",
+    "name": "Supernova Lights",
+    "website": "https://supernova-lights.com/en/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Touring",
+      "Urban Errands",
+      "Gravel"
+    ],
+    "location": "Gundelfingen, Baden-Württemberg, Germany",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Industriestra%C3%9Fe%2026%2C%2079194%20Gundelfingen%2C%20Germany",
+    "summary": "Repairable dynamo and battery-powered bicycle lights for touring, commuting, and night riding on and off the road.",
+    "featured_items": [
+      {
+        "slug": "m99-dy-pro",
+        "name": "M99 DY PRO",
+        "url": "https://supernova-lights.com/en/products/m99-dy-pro",
+        "summary": "Dynamo-powered front light with an 11-LED matrix, high beam, and output of up to 1,000 lumens."
+      },
+      {
+        "slug": "e3-pro-2",
+        "name": "E3 PRO 2",
+        "url": "https://supernova-lights.com/en/products/e3-pro-2",
+        "summary": "Front light for bicycle travelers and commuters that stays bright at low speeds and works alongside USB charging modules."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Supernova M99 DY PRO Review: Shine Brighter",
+        "url": "https://bikepacking.com/gear/supernova-m99-dy-pro-review/"
+      },
+      {
+        "title": "Review: Supernova E3 Pro Dynamo Lights",
+        "url": "https://www.cyclingabout.com/review-supernova-e3-pro-dynamo-lights/"
+      }
+    ]
+  },
+  {
+    "id": "dynaplug",
+    "name": "Dynaplug",
+    "website": "https://shop.dynaplug.com/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Gravel",
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "Chico, California, USA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=13267%20Contractors%20Drive%2C%20STE%20D%2C%20Chico%2C%20CA%2095973",
+    "summary": "Tubeless tire repair plugs and compact tools for fixing punctures during a ride.",
+    "featured_items": [
+      {
+        "slug": "pill",
+        "name": "Pill",
+        "url": "https://shop.dynaplug.com/products/dynaplug%C2%AE-pill",
+        "summary": "Aluminum tubeless repair tool that stores up to five loaded insertion tubes, an air stopper, and a small knife, weighing 46 grams when fully loaded."
+      },
+      {
+        "slug": "racer-pro",
+        "name": "Racer Pro",
+        "url": "https://shop.dynaplug.com/products/dynaplug%C2%AE-racer-pro",
+        "summary": "Twin-tube tire repair tool holding four preloaded plugs under snap-on caps that keep out dirt."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Dynaplug Review: Micro Pro Tubeless Tire Repair Kit",
+        "url": "https://bikepacking.com/gear/dynaplug-review/"
+      },
+      {
+        "title": "Dynaplug tubeless tyre repair kit review: lots of choices, all fantastic",
+        "url": "https://velo.outsideonline.com/road/road-gear/dynaplug-tubeless-tyre-repair-review-air-racer-carbonlite/"
+      }
+    ]
+  },
+  {
+    "id": "king-cage",
+    "name": "King Cage",
+    "website": "https://kingcage.com/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Gravel",
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "Durango, Colorado, USA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=867%20County%20Road%20204%2C%20Durango%2C%20CO%2081301%2C%20United%20States",
+    "summary": "Handmade titanium and stainless steel water bottle cages, cargo cages, and flask holders for bicycles.",
+    "featured_items": [
+      {
+        "slug": "longer-thing-cage",
+        "name": "Longer Thing Cage",
+        "url": "https://kingcage.com/products/longer-thing-cage",
+        "summary": "Elongated titanium cargo cage for carrying tents, stacked cooking gear, or several water bottles on a front fork."
+      },
+      {
+        "slug": "manything-cage",
+        "name": "Manything Cage",
+        "url": "https://kingcage.com/products/many-things-cage",
+        "summary": "Titanium cargo cage sized for large bottles, sleeping bags, tents, and camping fuel."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "King Cage Longer Thing Cage Review: Stack, Strap, Repeat",
+        "url": "https://bikepacking.com/gear/king-cage-longer-thing-cage-review/"
+      },
+      {
+        "title": "King Titanium Bottle Cage Review",
+        "url": "https://www.gravelcyclist.com/bicycle-tech/king-titanium-bottle-cage-review/"
+      }
+    ]
+  },
+  {
+    "id": "daysaver",
+    "name": "Daysaver",
+    "website": "https://daysaver.fun/en-int",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Gravel",
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "Zurich, Canton of Zurich, Switzerland",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Birmensdorferstra%C3%9Fe%2080%2C%208003%20Z%C3%BCrich%2C%20Switzerland",
+    "summary": "Modular bicycle repair tools and pumps that combine into compact kits for carrying in a pocket or mounting on a bike.",
+    "featured_items": [
+      {
+        "slug": "all-you-need-gravel-road",
+        "name": "All-you-need Gravel/Road",
+        "url": "https://daysaver.fun/en-int/products/the-all-you-need-gravel-road-value-combination",
+        "summary": "Flat tire kit for gravel and road bikes that pairs the Incredible6 multitool with a compact high-pressure pump."
+      },
+      {
+        "slug": "essential8",
+        "name": "Essential8",
+        "url": "https://daysaver.fun/en-int/products/bike-multitool-essential8",
+        "summary": "33 gram pocket multitool with eight tools, expandable with separate chain breaker and tire lever modules."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Daysaver Incredible Pump 30PO and Incredible6 Multitool Combination",
+        "url": "https://bikepacking.com/news/daysaver-incredible-pump-30po-multitool-combination/"
+      },
+      {
+        "title": "Daysaver Essential8 + Coworking6TL : le multitool minimaliste qui fait (vraiment) tout",
+        "url": "https://www.gravelrepublic.cc/test-daysaver-essential8-coworking6tl/"
+      }
+    ]
   }
 ]

@@ -283,10 +283,35 @@
     {
       "name": "BIKEPACKING.com",
       "url": "https://bikepacking.com/",
-      "status": "queued",
-      "processed_urls": [],
-      "pending_makers": [],
-      "last_checked": null
+      "status": "in_progress",
+      "processed_urls": [
+        "https://bikepacking.com/gear/klite-micro-usb-charger-review/",
+        "https://bikepacking.com/gear/supernova-m99-dy-pro-review/",
+        "https://bikepacking.com/gear/dynaplug-review/",
+        "https://bikepacking.com/gear/king-cage-longer-thing-cage-review/",
+        "https://bikepacking.com/news/daysaver-incredible-pump-30po-multitool-combination/",
+        "https://bikepacking.com/news/nua-ti-mur-rack-intro/",
+        "https://bikepacking.com/news/memento-mullet-rack-intro/",
+        "https://bikepacking.com/news/exposure-ht1500-intro/"
+      ],
+      "pending_makers": [
+        {
+          "name": "Nua",
+          "url": "https://www.nuabikes.com/",
+          "source_url": "https://bikepacking.com/news/nua-ti-mur-rack-intro/"
+        },
+        {
+          "name": "Memento Cycles",
+          "url": "https://mementocycles.com/",
+          "source_url": "https://bikepacking.com/news/memento-mullet-rack-intro/"
+        },
+        {
+          "name": "Exposure Lights",
+          "url": "https://www.exposurelights.com/",
+          "source_url": "https://bikepacking.com/news/exposure-ht1500-intro/"
+        }
+      ],
+      "last_checked": "2026-12-31T08:55:01.112Z"
     },
     {
       "name": "BIKEPACKING.com on YouTube",
@@ -351,7 +376,23 @@
       "processed_urls": [],
       "pending_makers": [],
       "last_checked": null
+    },
+    {
+      "name": "Exploring Wild",
+      "url": "https://exploringwild.com/",
+      "status": "queued",
+      "processed_urls": [],
+      "pending_makers": [],
+      "last_checked": null
+    },
+    {
+      "name": "Gravel Cyclist",
+      "url": "https://www.gravelcyclist.com/",
+      "status": "queued",
+      "processed_urls": [],
+      "pending_makers": [],
+      "last_checked": null
     }
   ],
-  "next_source": "BIKEPACKING.com"
+  "next_source": "BIKEPACKING.com on YouTube"
 }
