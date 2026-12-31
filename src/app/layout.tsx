@@ -6,6 +6,7 @@ import { PostHogProvider } from "@/components/PostHogProvider";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SponsorBar } from "@/components/SponsorBar";
 import { SITE } from "@/lib/makers";
+import { OG_IMAGE_ALT, SITE_TITLE } from "@/lib/seo";
 import { themeInitScript } from "@/lib/theme";
 import "./globals.css";
 
@@ -25,7 +26,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://veredero.com"),
   title: {
-    default: "Veredero — Independent Bike & Gear Directory",
+    default: SITE_TITLE,
     template: "%s · Veredero",
   },
   description: SITE.description,
@@ -42,28 +43,28 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: SITE.url,
     siteName: SITE.name,
-    title: "Veredero — Independent Bike & Gear Directory",
+    title: SITE_TITLE,
     description: SITE.description,
     images: [
       {
         url: "/opengraph-image.png",
         width: 1200,
         height: 630,
-        alt: "Veredero — Independent Bike & Gear Makers",
+        alt: OG_IMAGE_ALT,
         type: "image/png",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Veredero — Independent Bike & Gear Directory",
+    title: SITE_TITLE,
     description: SITE.description,
     images: [
       {
         url: "/twitter-image.png",
         width: 1200,
         height: 630,
-        alt: "Veredero — Independent Bike & Gear Makers",
+        alt: OG_IMAGE_ALT,
       },
     ],
   },

@@ -3,21 +3,17 @@ import Link from "next/link";
 import { ConfirmSubscriptionForm } from "@/components/ConfirmSubscriptionForm";
 import { firstSearchParam } from "@/lib/newsletter-status";
 import { verifySubscribeConfirmToken } from "@/lib/subscribe-confirm";
+import { pageMetadata } from "@/lib/seo";
 import { getUnsubscribeSecret } from "@/lib/unsubscribe";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Confirm subscription",
   description: "Confirm your Veredero weekly issue subscription.",
-  robots: {
-    index: false,
-    follow: false,
-  },
-  alternates: {
-    canonical: "/subscribe/confirm",
-  },
-};
+  path: "/subscribe/confirm",
+  index: false,
+});
 
 type ConfirmPageProps = {
   searchParams: Promise<{ token?: string | string[] }>;
