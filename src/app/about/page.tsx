@@ -21,7 +21,7 @@ export default function AboutPage() {
           Veredero is a directory of independent makers building bicycles, bags, components, apparel, and tools for gravel, touring, and errands around town.
         </p>
         <p>
-          Each profile links directly to the maker&apos;s own website and highlights specific gear along with reviews, interviews, and videos where you can see the work up close. Listing is free.
+          Each profile links directly to the maker&apos;s own website and highlights specific gear along with reviews, interviews, and videos where you can learn more. Listing is free.
         </p>
         <p>
           Filter by riding style or category, search by city or gear type, or subscribe to our email list to receive a short weekly look at featured makers.
