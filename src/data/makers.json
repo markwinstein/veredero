@@ -585,7 +585,7 @@
       "Gravel"
     ],
     "location": "Northern California",
-    "summary": "Titanium and chromoly handlebars, seat posts, and independently built bike frames.",
+    "summary": "Titanium and chromoly handlebars, seat posts, and batch-built bike frames.",
     "featured_items": [
       "32-inch bicycle",
       "Titanium drop bars"
@@ -660,7 +660,7 @@
       "Touring"
     ],
     "location": "East London",
-    "summary": "Independent steel frames, wheels, and components.",
+    "summary": "Small-batch steel frames, wheels, and components.",
     "featured_items": [
       "Pink bicycle",
       "STEA ATB"
@@ -944,7 +944,7 @@
         "slug": "rear-rack",
         "name": "The Rear Rack",
         "url": "https://passandstowracks.com/products/rear-rack",
-        "summary": "Handmade 570 g rear rack with modular dropouts and in-house stays sized in 1/2 inch increments, using compact mounts along the seat stays."
+        "summary": "Handmade 570 g rear rack with modular dropouts and in-house stays sized in 1/2 inch increments instead of long seat-stay struts."
       }
     ],
     "source_videos": [
@@ -2602,7 +2602,7 @@
     ],
     "location": "Colbert, Washington, USA",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=18423%20N%20Atlantic%2C%20Colbert%2C%20WA%2099005",
-    "summary": "Independent steel frames for mixed pavement, gravel, and trail riding, with rack and fender mounts for commuting and overnight trips.",
+    "summary": "Small-batch steel frames for mixed pavement, gravel, and trail riding, with rack and fender mounts for commuting and overnight trips.",
     "featured_items": [
       {
         "slug": "nfz",
