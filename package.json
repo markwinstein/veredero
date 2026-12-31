@@ -2,7 +2,7 @@
   "name": "veredero",
   "version": "1.0.0",
   "private": true,
-  "description": "Veredero — independent bike and gear directory",
+  "description": "Veredero: independent bike and gear directory",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

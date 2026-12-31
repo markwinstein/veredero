@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { makers, SITE } from "@/lib/makers";
+import { CATEGORY_LANDING_LIST, RIDING_LANDING_LIST } from "@/lib/taxonomy";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
@@ -17,6 +18,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.8,
     },
+    ...CATEGORY_LANDING_LIST.map((landing) => ({
+      url: `${SITE.url}${landing.path}`,
+      lastModified,
+      changeFrequency: "weekly" as const,
+      priority: 0.85,
+    })),
+    ...RIDING_LANDING_LIST.map((landing) => ({
+      url: `${SITE.url}${landing.path}`,
+      lastModified,
+      changeFrequency: "weekly" as const,
+      priority: 0.85,
+    })),
     {
       url: `${SITE.url}/about`,
       lastModified,

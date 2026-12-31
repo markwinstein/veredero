@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { TaxonomyNav } from "@/components/TaxonomyNav";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "About",
+export const metadata: Metadata = pageMetadata({
+  title: "About the Directory",
   description:
     "Veredero is an independent directory of small bicycle and gear makers for gravel, touring, and urban errand riding.",
-  alternates: {
-    canonical: "/about",
-  },
-};
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (
@@ -24,9 +24,10 @@ export default function AboutPage() {
           loaded touring, and everyday urban errands.
         </p>
         <p>
-          Each profile is a text-only record: location, category, riding styles,
-          featured gear, source references, and a direct link to the
-          maker&apos;s own website. We do not host product photography.
+          Each profile is a text-only record of location, category, riding
+          styles, featured gear, source references, and a direct link to the
+          maker&apos;s own website. Listings stay text-only so each profile is
+          easy to scan.
         </p>
         <p>
           The directory is meant to be useful in the workshop sense of the
@@ -34,6 +35,8 @@ export default function AboutPage() {
           place, then go straight to the people who build the kit.
         </p>
       </div>
+
+      <TaxonomyNav />
 
       <dl className="spec-grid mt-10 max-w-3xl">
         <div className="spec-cell">
@@ -101,7 +104,7 @@ export default function AboutPage() {
 
       <p className="mt-8">
         <Link href="/" className="mono text-[0.78rem] text-accent no-underline">
-          ← Browse the directory
+          Browse the directory
         </Link>
       </p>
     </div>

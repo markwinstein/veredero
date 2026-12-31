@@ -168,7 +168,7 @@ export function DirectoryExplorer({ makers, initialFilters }: Props) {
         </>
       ) : (
         <div className="hairline mt-5 bg-paper-raised px-5 py-10 text-center">
-          <p className="mono text-sm text-ink">No makers match these filters.</p>
+          <p className="mono text-sm text-ink">These filters returned an empty list.</p>
           <button
             type="button"
             className="btn-accent mt-4"

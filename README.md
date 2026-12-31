@@ -55,7 +55,7 @@ If `NEXT_PUBLIC_POSTHOG_KEY` is missing, the site still builds and runs; analyti
 
 ## Catalog
 
-The verified seed catalog lives at `src/data/makers.json`. The directory renders every maker in that file. Maker profiles are statically generated at `/makers/[id]`.
+The verified seed catalog lives at `src/data/makers.json`. The directory renders every maker in that file. Maker profiles are statically generated at `/makers/[id]`. Category landing pages live at `/categories/[slug]`, and riding-style landing pages live at `/riding/[slug]`. After each push to `main`, the IndexNow workflow submits the live sitemap URLs to `https://api.indexnow.org/indexnow`.
 
 ## Launch notes
 
@@ -68,8 +68,8 @@ The verified seed catalog lives at `src/data/makers.json`. The directory renders
 
 ## Scripts
 
-- `npm run dev` — local development
-- `npm run build` — production build
-- `npm start` — serve the production build
-- `npm run lint` — ESLint
-- `npm run typecheck` — TypeScript
+- `npm run dev`: local development
+- `npm run build`: production build
+- `npm start`: serve the production build
+- `npm run lint`: ESLint
+- `npm run typecheck`: TypeScript

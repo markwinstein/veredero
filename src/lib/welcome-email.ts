@@ -17,7 +17,7 @@ export function buildWelcomeText(unsubscribeUrl: string): string {
     "",
     `If you know an independent maker who belongs in the directory, reply to ${REPLY_EMAIL} and tell us who they are.`,
     "",
-    "— Veredero",
+    "Veredero",
     "",
     `${SITE_LABEL}: ${SITE_URL}`,
     `unsubscribe: ${unsubscribeUrl}`,

@@ -1,18 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { firstSearchParam } from "@/lib/newsletter-status";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Unsubscribed",
   description: "You have been removed from the Veredero weekly issue.",
-  robots: {
-    index: false,
-    follow: false,
-  },
-  alternates: {
-    canonical: "/unsubscribed",
-  },
-};
+  path: "/unsubscribed",
+  index: false,
+});
 
 type UnsubscribedPageProps = {
   searchParams: Promise<{ status?: string | string[] }>;

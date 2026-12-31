@@ -10,7 +10,7 @@ export function SponsorBar() {
           </span>
           <span className="hidden h-4 w-px bg-hairline sm:block" aria-hidden="true" />
           <p className="mono text-[0.75rem] text-ink">
-            Example Sponsor — handmade racks and baskets for touring and errands
+            Example Sponsor: handmade racks and baskets for touring and errands
             <span className="text-ink-muted"> · slot available</span>
           </p>
         </div>

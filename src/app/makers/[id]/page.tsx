@@ -2,17 +2,21 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { FeaturedGearList } from "@/components/FeaturedGearList";
+import { JsonLd } from "@/components/JsonLd";
 import { TrackedExternalLink } from "@/components/TrackedExternalLink";
+import { makerBreadcrumbJsonLd, makerJsonLd } from "@/lib/json-ld";
 import {
-  categorySlug,
+  categoryPath,
   getMaker,
   locationLabel,
   locationMapHref,
   makers,
   relatedMakers,
+  ridingPath,
   sourceActionLabel,
   websiteLabel,
 } from "@/lib/makers";
+import { pageMetadata } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -28,30 +32,14 @@ export async function generateMetadata({
   const { id } = await params;
   const maker = getMaker(id);
   if (!maker) {
-    return { title: "Maker not found" };
+    return { title: "Unknown maker" };
   }
 
-  return {
+  return pageMetadata({
     title: maker.name,
     description: maker.summary,
-    alternates: {
-      canonical: `/makers/${maker.id}`,
-    },
-    openGraph: {
-      title: `${maker.name} · Veredero`,
-      description: maker.summary,
-      url: `/makers/${maker.id}`,
-      images: [
-        {
-          url: "/opengraph-image.png",
-          width: 1200,
-          height: 630,
-          alt: "Veredero — Independent Bike & Gear Makers",
-          type: "image/png",
-        },
-      ],
-    },
-  };
+    path: `/makers/${maker.id}`,
+  });
 }
 
 export default async function MakerDetailPage({
@@ -63,7 +51,7 @@ export default async function MakerDetailPage({
   const maker = getMaker(id);
   if (!maker) notFound();
 
-  const related = relatedMakers(maker, 6);
+  const related = relatedMakers(maker, 4);
   const domain = websiteLabel(maker.website);
   const mapHref = locationMapHref(maker);
   const locationText = locationLabel(maker.location);
@@ -77,13 +65,14 @@ export default async function MakerDetailPage({
 
   return (
     <div className="site-shell py-8">
+      <JsonLd data={[makerJsonLd(maker), makerBreadcrumbJsonLd(maker)]} />
       <nav aria-label="Breadcrumb" className="mono text-[0.75rem] text-ink-muted">
         <Link href="/" className="text-accent no-underline">
-          ← Directory
+          Directory
         </Link>
         <span className="px-2">/</span>
         <Link
-          href={`/?category=${categorySlug(maker.category)}`}
+          href={categoryPath(maker.category)}
           className="text-ink no-underline hover:text-accent"
         >
           {maker.category}
@@ -94,7 +83,12 @@ export default async function MakerDetailPage({
 
       <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
         <aside className="hairline flex min-h-[280px] flex-col justify-between bg-paper-raised p-6">
-          <span className="tag w-fit text-accent">{maker.category}</span>
+          <Link
+            href={categoryPath(maker.category)}
+            className="tag w-fit text-accent no-underline"
+          >
+            {maker.category}
+          </Link>
           <div>
             <p className="mono text-[3.4rem] leading-none tracking-[0.12em] text-ink">
               {maker.name
@@ -151,15 +145,30 @@ export default async function MakerDetailPage({
                 CATEGORY
               </dt>
               <dd className="mono mt-1 text-[0.92rem] text-ink">
-                {maker.category}
+                <Link
+                  href={categoryPath(maker.category)}
+                  className="text-accent no-underline hover:underline"
+                >
+                  {maker.category}
+                </Link>
               </dd>
             </div>
             <div className="spec-cell">
               <dt className="mono text-[0.68rem] tracking-[0.14em] text-ink-muted">
                 RIDING STYLES
               </dt>
-              <dd className="mono mt-1 text-[0.92rem] text-ink">
-                {maker.riding_styles.join(", ")}
+              <dd className="mono mt-1 flex flex-wrap gap-x-2 gap-y-1 text-[0.92rem] text-ink">
+                {maker.riding_styles.map((style, index) => (
+                  <span key={style}>
+                    <Link
+                      href={ridingPath(style)}
+                      className="text-accent no-underline hover:underline"
+                    >
+                      {style}
+                    </Link>
+                    {index < maker.riding_styles.length - 1 ? "," : ""}
+                  </span>
+                ))}
               </dd>
             </div>
             <div className="spec-cell">
@@ -222,33 +231,39 @@ export default async function MakerDetailPage({
         </ul>
       </section>
 
-      <section className="mt-10">
-        <h2 className="mono text-[0.78rem] tracking-[0.16em] text-ink-muted">
-          RELATED MAKERS
-        </h2>
-        <ul className="mt-4 grid gap-3 md:grid-cols-2 lg:grid-cols-3">
-          {related.map((candidate) => (
-            <li key={candidate.id}>
-              <Link
-                href={`/makers/${candidate.id}`}
-                className="hairline flex items-center justify-between gap-3 bg-paper-raised px-4 py-4 no-underline hover:border-accent"
-              >
-                <span>
-                  <span className="mono block text-[0.92rem] text-ink">
-                    {candidate.name}
+      {related.length > 0 ? (
+        <section className="mt-10">
+          <h2 className="mono text-[0.78rem] tracking-[0.16em] text-ink-muted">
+            RELATED MAKERS
+          </h2>
+          <p className="mt-3 max-w-2xl text-[0.92rem] leading-relaxed text-ink-muted">
+            Other independent makers who share this category, riding style, or
+            region.
+          </p>
+          <ul className="mt-4 grid gap-3 md:grid-cols-2">
+            {related.map((candidate) => (
+              <li key={candidate.id}>
+                <Link
+                  href={`/makers/${candidate.id}`}
+                  className="hairline flex items-center justify-between gap-3 bg-paper-raised px-4 py-4 no-underline hover:border-accent"
+                >
+                  <span>
+                    <span className="mono block text-[0.92rem] text-ink">
+                      {candidate.name}
+                    </span>
+                    <span className="mono mt-1 block text-[0.68rem] text-ink-muted">
+                      {locationLabel(candidate.location)} · {candidate.category}
+                    </span>
                   </span>
-                  <span className="mono mt-1 block text-[0.68rem] text-ink-muted">
-                    {locationLabel(candidate.location)} · {candidate.category}
+                  <span className="mono text-accent" aria-hidden="true">
+                    →
                   </span>
-                </span>
-                <span className="mono text-accent" aria-hidden="true">
-                  →
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
 
       <p className="mono mt-10 text-[0.72rem] leading-relaxed text-ink-muted">
         Are you this maker? Request an update, claim this listing, or ask for

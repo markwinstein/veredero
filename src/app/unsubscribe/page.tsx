@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { UnsubscribeForm } from "@/components/UnsubscribeForm";
 import { firstSearchParam } from "@/lib/newsletter-status";
+import { pageMetadata } from "@/lib/seo";
 import {
   getUnsubscribeSecret,
   parseUnsubscribeCredentials,
@@ -10,17 +11,12 @@ import {
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Unsubscribe",
   description: "Leave the Veredero weekly issue.",
-  robots: {
-    index: false,
-    follow: false,
-  },
-  alternates: {
-    canonical: "/unsubscribe",
-  },
-};
+  path: "/unsubscribe",
+  index: false,
+});
 
 type UnsubscribePageProps = {
   searchParams: Promise<{

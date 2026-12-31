@@ -17,11 +17,11 @@ export function buildConfirmText(confirmUrl: string): string {
     "",
     `If you know an independent maker who belongs here, reply to ${REPLY_EMAIL} and tell us who they are.`,
     "",
-    "Please confirm your email below. If you did not sign up, ignore this email and you will not hear from us again.",
+    "Please confirm your email below. If this signup was unexpected, ignore this email and the list will stay unchanged.",
     "",
     `Confirm subscription: ${confirmUrl}`,
     "",
-    "— Veredero",
+    "Veredero",
     "",
     "INDEPENDENT BIKE & GEAR DIRECTORY",
     `${SITE_LABEL}: ${SITE_URL}`,
@@ -79,7 +79,7 @@ export function buildConfirmHtml(confirmUrl: string): string {
               </tr>
               <tr>
                 <td style="padding:16px 28px 8px 28px;border-top:1px solid rgba(28,27,24,0.16);font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:14px;line-height:1.6;color:#6D685F;">
-                  Please confirm your email below. If you did not sign up, ignore this email and you will not hear from us again.
+                  Please confirm your email below. If this signup was unexpected, ignore this email and the list will stay unchanged.
                 </td>
               </tr>
               <tr>

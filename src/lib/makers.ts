@@ -118,6 +118,22 @@ export function styleSlug(style: RidingStyle): string {
   return style.toLowerCase().replace(/\s+/g, "-");
 }
 
+export function categoryPath(category: Category): string {
+  return `/categories/${categorySlug(category)}`;
+}
+
+export function ridingPath(style: RidingStyle): string {
+  return `/riding/${styleSlug(style)}`;
+}
+
+export function makersInCategory(category: Category): Maker[] {
+  return makers.filter((maker) => maker.category === category);
+}
+
+export function makersInStyle(style: RidingStyle): Maker[] {
+  return makers.filter((maker) => maker.riding_styles.includes(style));
+}
+
 export function categoryFromSlug(slug: string | undefined): Category | "All" {
   if (!slug) return "All";
   return CATEGORIES.find((category) => categorySlug(category) === slug) ?? "All";
@@ -182,7 +198,37 @@ export function filterMakers(
   });
 }
 
-export function relatedMakers(maker: Maker, limit = 6): Maker[] {
+function locationTokens(location: string): string[] {
+  return location
+    .split(",")
+    .map((part) => part.trim().toLowerCase())
+    .filter(Boolean);
+}
+
+function regionScore(maker: Maker, candidate: Maker): number {
+  const makerTokens = locationTokens(maker.location);
+  const candidateTokens = locationTokens(candidate.location);
+  if (makerTokens.length === 0 || candidateTokens.length === 0) return 0;
+
+  const makerCountry = makerTokens[makerTokens.length - 1];
+  const candidateCountry = candidateTokens[candidateTokens.length - 1];
+  let score = 0;
+
+  if (makerCountry && makerCountry === candidateCountry) {
+    score += 1;
+  }
+
+  const sharedPlace = makerTokens.some(
+    (token) => token !== makerCountry && candidateTokens.includes(token),
+  );
+  if (sharedPlace) {
+    score += 2;
+  }
+
+  return score;
+}
+
+export function relatedMakers(maker: Maker, limit = 4): Maker[] {
   return makers
     .filter((candidate) => candidate.id !== maker.id)
     .map((candidate) => {
@@ -190,7 +236,10 @@ export function relatedMakers(maker: Maker, limit = 6): Maker[] {
         maker.riding_styles.includes(style),
       ).length;
       const sameCategory = candidate.category === maker.category ? 3 : 0;
-      return { candidate, score: sameCategory + sharedStyles };
+      return {
+        candidate,
+        score: sameCategory + sharedStyles + regionScore(maker, candidate),
+      };
     })
     .filter((entry) => entry.score > 0)
     .sort((a, b) => {
