@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "About the Directory",
   description:
-    "Veredero is an independent directory of small bicycle and gear makers for gravel, touring, and urban errand riding.",
+    "Veredero is an independent directory of bicycle and gear makers for gravel, touring, and urban errand riding.",
   path: "/about",
 });
 
@@ -19,7 +19,7 @@ export default function AboutPage() {
       </h1>
       <div className="mt-6 max-w-2xl space-y-4 text-[1rem] leading-relaxed text-ink-muted">
         <p>
-          Veredero collects small workshops and independent brands that make
+          Veredero collects independent workshops and brands that make
           bicycles, bags, components, apparel, and tools for gravel roads,
           loaded touring, and everyday urban errands.
         </p>

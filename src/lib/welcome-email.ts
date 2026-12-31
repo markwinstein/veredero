@@ -11,7 +11,7 @@ export function buildWelcomeText(unsubscribeUrl: string): string {
   return [
     "Welcome to Veredero.",
     "",
-    "You will receive one weekly issue every Tuesday morning. Each issue features five independent makers and standout gear picks for gravel, touring, and in-town errands.",
+    "You will receive one weekly issue every Tuesday morning. Each issue features five independent makers and standout gear picks for gravel, touring, and errands around town.",
     "",
     `Browse the directory: ${SITE_URL}`,
     "",
@@ -61,7 +61,7 @@ export function buildWelcomeHtml(unsubscribeUrl: string): string {
               <tr>
                 <td style="padding:8px 28px 0 28px;font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:16px;line-height:1.6;color:#1C1B18;">
                   <p style="margin:0 0 16px 0;">
-                    You are on the list for independent gear and bicycles made for gravel, touring, and in-town errands.
+                    You are on the list for independent gear and bicycles made for gravel, touring, and errands around town.
                   </p>
                   <p style="margin:0 0 16px 0;">
                     Every Tuesday morning you will receive one weekly issue featuring five independent makers and standout gear picks.

@@ -48,7 +48,7 @@ export const CATEGORY_LANDINGS: Record<Category, TaxonomyLanding> = {
       "Independent makers of bikepacking bags, panniers, baskets, and racks for gravel, touring, and urban errands.",
     h1: "Independent bike bags and racks",
     intro:
-      "This group covers soft goods and cargo hardware for carrying kit on gravel roads, long tours, and in-town errands. Browse makers of frame bags, panniers, baskets, and racks, then open a profile for location, featured pieces, and the maker's website.",
+      "This group covers soft goods and cargo hardware for carrying kit on gravel roads, long tours, and errands around town. Browse makers of frame bags, panniers, baskets, and racks, then open a profile for location, featured pieces, and the maker's website.",
   },
   "Apparel & Footwear": {
     slug: categorySlug("Apparel & Footwear"),

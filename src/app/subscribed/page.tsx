@@ -43,7 +43,7 @@ export default async function SubscribedPage({
             ? {
                 eyebrow: "Subscribed",
                 title: "Your subscription is confirmed.",
-                body: "You will receive one weekly issue every Tuesday morning, featuring independent makers of gear and bicycles for gravel, touring, and in-town errands.",
+                body: "You will receive one weekly issue every Tuesday morning, featuring independent makers of gear and bicycles for gravel, touring, and errands around town.",
               }
             : {
                 eyebrow: "Confirm subscription",
