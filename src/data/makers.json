@@ -7,16 +7,31 @@
     "riding_styles": [
       "Gravel"
     ],
-    "location": "Paris, France",
-    "summary": "Custom steel, stainless, and titanium road, gravel, and randonneur bicycles.",
+    "location": "Montreuil, Île-de-France, France",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=69%20Boulevard%20Paul%20Vaillant%20Couturier%2C%2093100%20Montreuil%2C%20France",
+    "summary": "Custom steel, stainless, and titanium road, gravel, and randonneur bicycles, with in-house forks, racks, and 3D-printed fittings.",
     "featured_items": [
-      "Titanium off-road bicycle",
-      "Titanium gravel adventure fork"
+      {
+        "slug": "avalanche-titane",
+        "name": "Avalanche Titane",
+        "url": "https://www.avalanche-cycles.com/velos-sur-mesure-titane-tarifs",
+        "summary": "Custom Grade 9 titanium road or gravel frame with 3D-printed seat cluster and dropouts, internal cable routing, and disc brakes."
+      },
+      {
+        "slug": "titane-gravel-truss",
+        "name": "Titanium Gravel with Truss Fork",
+        "url": "https://www.avalanche-cycles.com/avalanche-cycle-titane-truss",
+        "summary": "Travel-oriented titanium gravel bike with a handmade titanium truss fork, integrated front rack, and discreet lighting cable routing."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Bikes at Bespoked Dresden 2026",
-        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+        "title": "Avalanche Cycles Shop Visit: Vive L’Innovation à Paris",
+        "url": "https://theradavist.com/avalanche-cycles-shop-visit"
+      },
+      {
+        "title": "Meet the Maker: Avalanche Cycles",
+        "url": "https://www.cyclist.co.uk/in-depth/gravel-adventure-and-cyclocross/avalanche-cycles"
       }
     ]
   },
@@ -28,21 +43,31 @@
     "riding_styles": [
       "Urban Errands"
     ],
-    "location": "Colorado, USA",
-    "summary": "Custom-fit handmade bicycles, including titanium frames.",
+    "location": "Fort Collins, Colorado, USA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=204%20North%20Link%20Lane%20%235%2C%20Fort%20Collins%2C%20CO%2080524",
+    "summary": "Custom-fit handmade titanium and steel bicycles, including gravel, klunker, and mountain frames with in-house forks and bars.",
     "featured_items": [
-      "Short travel soft tail",
-      "Mixte commuter bike",
-      "Custom fork"
+      {
+        "slug": "speedster",
+        "name": "Speedster",
+        "url": "https://www.blacksheepbikes.com/product-page/speedster-project-medium",
+        "summary": "Titanium Speedster frame with Boost 148 spacing, sliding dropouts, two bottle mounts, and clearance for a 120 to 140 mm fork."
+      },
+      {
+        "slug": "modern-klunker-frame",
+        "name": "Modern Klunker Frame",
+        "url": "https://www.blacksheepbikes.com/product-page/modern-klunker-frame",
+        "summary": "Steel klunker frame in four sizes, with 12x148 mm sliding dropouts, a 30.9 mm seatpost, and a 44 mm head tube."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Bikes at Bespoked Dresden 2026",
-        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+        "title": "A Day with Black Sheep Bikes in Fort Collins, Colorado",
+        "url": "https://bikepacking.com/plog/inside-black-sheep-bikes/"
       },
       {
         "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
-        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs&t=1438s"
       }
     ]
   },
@@ -54,19 +79,31 @@
     "riding_styles": [
       "Gravel"
     ],
-    "location": "Dresden, Germany",
-    "summary": "Hand-welded custom steel gravel, all-road, bikepacking, and mountain bikes.",
+    "location": "Dresden, Saxony, Germany",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Am%20Lagerplatz%202%2C%2001099%20Dresden%2C%20Germany",
+    "summary": "Hand-welded steel gravel, all-road, bikepacking, and mountain bikes, built one by one for long mixed-surface riding.",
     "featured_items": [
-      "Purple Pie 32-inch prototype"
+      {
+        "slug": "ghost-train",
+        "name": "Ghost Train",
+        "url": "https://sour.bike/bikes/allroad-gravel/ghost-train/",
+        "summary": "Fast 32-inch steel gravel bike with clearance for 32 x 2.4-inch tires, sporty geometry, and UDH-compatible dropouts."
+      },
+      {
+        "slug": "purple-pie",
+        "name": "Purple Pie",
+        "url": "https://sour.bike/bikes/bikepacking/purple-pie/",
+        "summary": "Steel bikepacking bike with a Pinion gearbox, fender and rack mounts, and clearance for tires up to 55 mm."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Bikes at Bespoked Dresden 2026",
-        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
-      },
-      {
         "title": "Sour Bicycles Ghost Train Drop-Bar 32er",
         "url": "https://theradavist.com/sour-bicycles-ghost-train-drop-bar-32er"
+      },
+      {
+        "title": "Road bike manufacturers: Sour Bicycles does stylish welding work",
+        "url": "https://www.tour-magazin.de/en/people-and-types/road-bike-manufacturers-sour-bicycles-does-stylish-welding-work/"
       }
     ]
   },
@@ -79,15 +116,31 @@
       "Gravel",
       "Touring"
     ],
-    "location": "UK",
-    "summary": "Handmade steel, aluminium, and titanium road, gravel, and adventure bicycles.",
+    "location": "Coombes, West Sussex, United Kingdom",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Old%20Stables%2C%20Applesham%20Farm%2C%20Coombes%2C%20Lancing%2C%20BN15%200RP",
+    "summary": "Handmade steel, aluminium, and titanium road, gravel, and adventure bicycles for fast all-day riding on mixed terrain.",
     "featured_items": [
-      "Mason Macro"
+      {
+        "slug": "macro",
+        "name": "Macro",
+        "url": "https://masoncycles.cc/products/macro-frameset",
+        "summary": "Configurable aluminium adventure hardtail with 29 x 2.4-inch tire clearance, 28 eyelets, and rigid or suspension fork options."
+      },
+      {
+        "slug": "raw",
+        "name": "RAW",
+        "url": "https://masoncycles.cc/products/raw-frameset-fork",
+        "summary": "UK-made steel adventure hardtail with a 120 mm suspension fork, 29 x 2.6-inch tire clearance, and full bikepacking mounts."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Bikes at Bespoked Dresden 2026",
-        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+        "title": "The Mason Cycles Macro Has Landed",
+        "url": "https://theradavist.com/mason-cycles-macro"
+      },
+      {
+        "title": "Review: Mason Macro frameset",
+        "url": "https://www.cyclinguk.org/cycle-magazine/review-mason-macro-frameset"
       }
     ]
   },
@@ -100,19 +153,31 @@
       "Gravel",
       "Touring"
     ],
-    "location": "Melbourne, Australia",
-    "summary": "Custom steel, titanium, and carbon gravel, road, and bikepacking adventure bikes.",
+    "location": "Abbotsford, Victoria, Australia",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=1%20Grosvenor%20Street%2C%20Abbotsford%2C%20VIC%203067",
+    "summary": "Titanium and steel gravel, road, and bikepacking bikes built for long mixed-surface rides and remote adventure travel.",
     "featured_items": [
-      "GMX Plus V2 steel edition"
+      {
+        "slug": "gmx-plus-v2-titanium",
+        "name": "GMX+ V2 Titanium",
+        "url": "https://www.curvecycling.com/products/gmx-v2-titanium",
+        "summary": "Titanium fat-tire bikepacking bike optimized around 29 x 2.6-inch tires, with sliding dropouts and room for 3.0-inch rubber."
+      },
+      {
+        "slug": "gxr4",
+        "name": "GXR4",
+        "url": "https://www.curvecycling.com/products/gxr4-aka-kevin",
+        "summary": "Titanium gravel bike with rack, fender, and bottle mounts, UDH compatibility, and clearance for tires up to 50 mm."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Bikes at Bespoked Dresden 2026",
-        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
-      },
-      {
         "title": "Inside the Adventure Dojo: A Visit to Curve Cycling in Melbourne Australia",
         "url": "https://theradavist.com/shop-visit-to-curve-cycling"
+      },
+      {
+        "title": "The Curve GMX+ V2 Has Sliding Dropouts, More Mounts, and Fits a 3” Tire",
+        "url": "https://bikepacking.com/news/curve-gmx-plus-v2-intro/"
       }
     ]
   },
