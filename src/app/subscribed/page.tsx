@@ -1,18 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { firstSearchParam } from "@/lib/newsletter-status";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Subscribed",
   description: "Your Veredero weekly issue subscription is confirmed.",
-  robots: {
-    index: false,
-    follow: false,
-  },
-  alternates: {
-    canonical: "/subscribed",
-  },
-};
+  path: "/subscribed",
+  index: false,
+});
 
 type SubscribedPageProps = {
   searchParams: Promise<{ status?: string | string[] }>;

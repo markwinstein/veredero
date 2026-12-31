@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { locationLabel, makersByLetter } from "@/lib/makers";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Makers",
   description:
     "A–Z index of independent bicycle and gear makers listed in the Veredero directory.",
-  alternates: {
-    canonical: "/makers",
-  },
-};
+  path: "/makers",
+});
 
 export default function MakersIndexPage() {
   const groups = makersByLetter();

@@ -1,0 +1,38 @@
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Wait for the IndexNow key on production
+        run: |
+          KEY_FILE="$(find public -maxdepth 1 -type f -name '*.txt' | head -n 1)"
+          if [ -z "$KEY_FILE" ]; then
+            echo "IndexNow key file is missing from public/."
+            exit 1
+          fi
+          KEY="$(basename "$KEY_FILE" .txt)"
+          echo "Waiting for https://veredero.com/${KEY}.txt"
+          for attempt in $(seq 1 30); do
+            BODY="$(curl -fsS "https://veredero.com/${KEY}.txt" || true)"
+            if [ "$BODY" = "$KEY" ]; then
+              echo "Production is serving the IndexNow key."
+              exit 0
+            fi
+            echo "Attempt ${attempt}: key file is not live yet."
+            sleep 20
+          done
+          echo "Timed out waiting for the IndexNow key on veredero.com."
+          exit 1
+
+      - name: Submit sitemap URLs to IndexNow
+        run: node scripts/submit-indexnow.mjs
