@@ -392,6 +392,38 @@
       "processed_urls": [],
       "pending_makers": [],
       "last_checked": null
+    },
+    {
+      "name": "BikeRumor",
+      "url": "https://bikerumor.com/",
+      "status": "queued",
+      "processed_urls": [],
+      "pending_makers": [],
+      "last_checked": null
+    },
+    {
+      "name": "road.cc",
+      "url": "https://road.cc/",
+      "status": "queued",
+      "processed_urls": [],
+      "pending_makers": [],
+      "last_checked": null
+    },
+    {
+      "name": "Cycling UK",
+      "url": "https://www.cyclinguk.org/",
+      "status": "queued",
+      "processed_urls": [],
+      "pending_makers": [],
+      "last_checked": null
+    },
+    {
+      "name": "TOUR",
+      "url": "https://www.tour-magazin.de/",
+      "status": "queued",
+      "processed_urls": [],
+      "pending_makers": [],
+      "last_checked": null
     }
   ],
   "next_source": "BIKEPACKING.com on YouTube"

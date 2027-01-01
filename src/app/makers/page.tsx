@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { locationLabel, makersByLetter } from "@/lib/makers";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Makers",
   description:
     "A–Z index of independent bicycle and gear makers listed in the Veredero directory.",
-  alternates: {
-    canonical: "/makers",
-  },
-};
+  path: "/makers",
+});
 
 export default function MakersIndexPage() {
   const groups = makersByLetter();
@@ -21,7 +20,7 @@ export default function MakersIndexPage() {
         All makers, A–Z
       </h1>
       <p className="mt-3 max-w-2xl text-[0.98rem] leading-relaxed text-ink-muted">
-        Independent workshops and small brands making bicycles, bags,
+        Independent workshops and brands making bicycles, bags,
         components, apparel, and tools for gravel, touring, and urban errands.
       </p>
 

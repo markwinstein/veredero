@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { FeaturedGearList } from "@/components/FeaturedGearList";
+import { JsonLd } from "@/components/JsonLd";
 import { TrackedExternalLink } from "@/components/TrackedExternalLink";
+import { makerBreadcrumbJsonLd, makerJsonLd } from "@/lib/json-ld";
 import {
   categorySlug,
   getMaker,
@@ -13,6 +15,7 @@ import {
   sourceActionLabel,
   websiteLabel,
 } from "@/lib/makers";
+import { pageMetadata } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -31,27 +34,11 @@ export async function generateMetadata({
     return { title: "Maker not found" };
   }
 
-  return {
+  return pageMetadata({
     title: maker.name,
     description: maker.summary,
-    alternates: {
-      canonical: `/makers/${maker.id}`,
-    },
-    openGraph: {
-      title: `${maker.name} · Veredero`,
-      description: maker.summary,
-      url: `/makers/${maker.id}`,
-      images: [
-        {
-          url: "/opengraph-image.png",
-          width: 1200,
-          height: 630,
-          alt: "Veredero — Independent Bike & Gear Makers",
-          type: "image/png",
-        },
-      ],
-    },
-  };
+    path: `/makers/${maker.id}`,
+  });
 }
 
 export default async function MakerDetailPage({
@@ -76,7 +63,9 @@ export default async function MakerDetailPage({
   };
 
   return (
-    <div className="site-shell py-8">
+    <>
+      <JsonLd data={[makerJsonLd(maker), makerBreadcrumbJsonLd(maker)]} />
+      <div className="site-shell py-8">
       <nav aria-label="Breadcrumb" className="mono text-[0.75rem] text-ink-muted">
         <Link href="/" className="text-accent no-underline">
           ← Directory
@@ -262,5 +251,6 @@ export default async function MakerDetailPage({
         .
       </p>
     </div>
+    </>
   );
 }
