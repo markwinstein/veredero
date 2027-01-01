@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     description: SITE.description,
     images: [
       {
-        url: "/opengraph-image.png",
+        url: "/opengraph-image",
         width: 1200,
         height: 630,
         alt: OG_IMAGE_ALT,
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     description: SITE.description,
     images: [
       {
-        url: "/twitter-image.png",
+        url: "/twitter-image",
         width: 1200,
         height: 630,
         alt: OG_IMAGE_ALT,

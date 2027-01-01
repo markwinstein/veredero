@@ -139,6 +139,10 @@ body {
   color: var(--accent-ink);
 }
 
+.pill-check {
+  margin-left: 0.35rem;
+}
+
 .tag {
   display: inline-flex;
   align-items: center;
