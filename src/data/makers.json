@@ -5,7 +5,8 @@
     "website": "https://www.avalanche-cycles.com/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
-      "Gravel"
+      "Gravel",
+      "Bikepacking"
     ],
     "location": "Montreuil, Île-de-France, France",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=69%20Boulevard%20Paul%20Vaillant%20Couturier%2C%2093100%20Montreuil%2C%20France",
@@ -77,7 +78,8 @@
     "website": "https://sour.bike/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
-      "Gravel"
+      "Gravel",
+      "Bikepacking"
     ],
     "location": "Dresden, Saxony, Germany",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Am%20Lagerplatz%202%2C%2001099%20Dresden%2C%20Germany",
@@ -114,7 +116,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Coombes, West Sussex, United Kingdom",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Old%20Stables%2C%20Applesham%20Farm%2C%20Coombes%2C%20Lancing%2C%20BN15%200RP",
@@ -151,7 +154,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Abbotsford, Victoria, Australia",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=1%20Grosvenor%20Street%2C%20Abbotsford%2C%20VIC%203067",
@@ -227,6 +231,7 @@
     "riding_styles": [
       "Gravel",
       "Touring",
+      "Bikepacking",
       "Urban Errands"
     ],
     "location": "Eugene, Oregon, USA",
@@ -332,8 +337,9 @@
     "website": "https://www.liminalmachineworks.com/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
+      "Gravel",
       "Touring",
-      "Gravel"
+      "Bikepacking"
     ],
     "location": "Springfield, Oregon, USA",
     "summary": "Custom bicycle frames in titanium, stainless steel, or chromoly, plus components, repairs, and fabrication.",
@@ -385,7 +391,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Minneapolis, USA",
     "summary": "Steel and titanium gravel, road, cyclocross, bikepacking, and custom bicycles.",
@@ -588,7 +595,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "River Falls, WI",
     "summary": "Custom bicycles with in-house powder coating and finishing.",
@@ -846,6 +854,7 @@
     "riding_styles": [
       "Gravel",
       "Touring",
+      "Bikepacking",
       "Urban Errands"
     ],
     "location": "London",
@@ -871,8 +880,9 @@
     "website": "https://collinscycleworks.uk/",
     "category": "Bags & Racks",
     "riding_styles": [
+      "Gravel",
       "Touring",
-      "Gravel"
+      "Bikepacking"
     ],
     "location": "UK",
     "summary": "Bespoke handmade waterproof bicycle bags for touring and bikepacking.",
@@ -898,7 +908,8 @@
     "category": "Bags & Racks",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "St. Louis, MO, USA",
     "summary": "Functional bike bags, including custom bikepacking bags.",
@@ -944,7 +955,8 @@
     "category": "Bags & Racks",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "",
     "summary": "Bicycle cargo racks, fork cages, and handlebar cradles that fit many bikes, including full-suspension and thru-axle bikes.",
@@ -989,9 +1001,10 @@
     "website": "https://passandstowracks.com/",
     "category": "Bags & Racks",
     "riding_styles": [
+      "Gravel",
       "Touring",
-      "Urban Errands",
-      "Gravel"
+      "Bikepacking",
+      "Urban Errands"
     ],
     "location": "Oakland, CA, USA",
     "summary": "Handmade bicycle racks for cargo, touring, commuting, and bikepacking.",
@@ -1021,7 +1034,8 @@
     "category": "Bags & Racks",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "",
     "summary": "Bikepacking bags, including frame sacks, bar bags, and fork bags.",
@@ -1618,7 +1632,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "",
     "summary": "Road, gravel, adventure, and mountain bike frames, including apocalypse builds based on the Big Bro.",
@@ -1714,7 +1729,8 @@
     "category": "Bags & Racks",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "",
     "summary": "Bicycle bags and a milled seat-post rack with a small quick-release pannier setup.",
@@ -1757,7 +1773,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Freiburg, Germany",
     "summary": "Adventure bicycles, including the Series 6.4, winner of the Cycling World Gravel Bike Silver Award.",
@@ -1804,7 +1821,8 @@
     "category": "Components",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "",
     "summary": "Carbon forks with embedded mounts. Parts brand founded by Bombtrack in 2021.",
@@ -1958,6 +1976,7 @@
     "category": "Bags & Racks",
     "riding_styles": [
       "Gravel",
+      "Bikepacking",
       "Urban Errands"
     ],
     "location": "",
@@ -1978,8 +1997,9 @@
     "website": "https://www.gramm-tourpacking.com/",
     "category": "Bags & Racks",
     "riding_styles": [
+      "Gravel",
       "Touring",
-      "Gravel"
+      "Bikepacking"
     ],
     "location": "Berlin, Germany",
     "summary": "Bikepacking bags, including top-tube bags.",
@@ -2003,8 +2023,9 @@
     "website": "https://drustcycles.com/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
+      "Gravel",
       "Touring",
-      "Gravel"
+      "Bikepacking"
     ],
     "location": "Germany",
     "summary": "Travel ATBs with an S and S coupler and a fork that partly disassembles.",
@@ -2044,7 +2065,8 @@
     "website": "https://manufaktur83.bike/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
-      "Gravel"
+      "Gravel",
+      "Bikepacking"
     ],
     "location": "Germany",
     "summary": "Gravel bicycles and a patented front rack with two fork mounting points.",
@@ -2084,8 +2106,9 @@
     "website": "https://www.buendiabicycles.com/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
-      "Urban Errands",
-      "Gravel"
+      "Gravel",
+      "Bikepacking",
+      "Urban Errands"
     ],
     "location": "",
     "summary": "Custom steel frames and everyday basket bicycles set up for casual overnight bikepacking.",
@@ -2187,7 +2210,8 @@
     "website": "https://ultradynamico.com/",
     "category": "Components",
     "riding_styles": [
-      "Gravel"
+      "Gravel",
+      "Bikepacking"
     ],
     "location": "",
     "summary": "Bicycle tires used on gravel and bikepacking builds.",
@@ -2233,6 +2257,7 @@
     "category": "Bags & Racks",
     "riding_styles": [
       "Gravel",
+      "Bikepacking",
       "Urban Errands"
     ],
     "location": "",
@@ -2254,7 +2279,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Paris, France",
     "summary": "Custom steel and stainless frames, including custom touring gravel bicycles.",
@@ -2295,7 +2321,8 @@
     "category": "Components",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "",
     "summary": "Inverted suspension forks that can carry a rack independently of fork movement.",
@@ -2432,8 +2459,9 @@
     "website": "https://fern-fahrraeder.de/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
+      "Gravel",
       "Touring",
-      "Gravel"
+      "Bikepacking"
     ],
     "location": "Berlin, Germany",
     "summary": "Custom steel bicycles and bikepacking gear.",
@@ -2454,7 +2482,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "London, England, United Kingdom",
     "locationMapUrl": "https://www.google.com/maps/place/Quirk+Cycles/@51.5437042,-0.0231124,17z/data=!3m1!4b1!4m6!3m5!1s0x48761e7b43cf3e6b:0xef2cddf31ea5c605!8m2!3d51.5437042!4d-0.0231124!16s%2Fg%2F11y2nkpmzn",
@@ -2520,7 +2549,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Richmond, Virginia, USA",
     "summary": "Handmade off-road bicycles and stainless steel handlebar bag supports.",
@@ -2617,7 +2647,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Madrid, Community of Madrid, Spain",
     "summary": "Custom steel and titanium frames for road, gravel, and loaded bikepacking, built with TIG welding and selected 3D-printed parts.",
@@ -2654,6 +2685,7 @@
     "riding_styles": [
       "Gravel",
       "Touring",
+      "Bikepacking",
       "Urban Errands"
     ],
     "location": "Colbert, Washington, USA",
@@ -2687,7 +2719,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Geelong, Victoria, Australia",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=7%20Seabright%20Street%2C%20North%20Shore%2C%20Victoria%2C%20Australia",
@@ -2720,7 +2753,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "San Carlos, California, USA",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=551%20Taylor%20Way%20Unit%208%2C%20San%20Carlos%2C%20CA%2094070",
@@ -2791,7 +2825,8 @@
     "category": "Accessories & Tools",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Newcastle, New South Wales, Australia",
     "summary": "Dynamo-powered bicycle lights and device chargers for unsupported touring, bikepacking, and endurance riding.",
@@ -2904,6 +2939,7 @@
     "riding_styles": [
       "Gravel",
       "Touring",
+      "Bikepacking",
       "Urban Errands"
     ],
     "location": "Durango, Colorado, USA",
@@ -2979,7 +3015,8 @@
     "category": "Apparel & Footwear",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "London, England, United Kingdom",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=FT.MH1%2C%20Fuel%20Tank%2C%208-12%20Creekside%2C%20London%2C%20SE8%203DX%2C%20UK",
@@ -3116,6 +3153,7 @@
     "riding_styles": [
       "Gravel",
       "Touring",
+      "Bikepacking",
       "Urban Errands"
     ],
     "location": "London, England, United Kingdom",

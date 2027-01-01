@@ -1,4 +1,9 @@
-export const RIDING_STYLES = ["Gravel", "Touring", "Urban Errands"] as const;
+export const RIDING_STYLES = [
+  "Gravel",
+  "Touring",
+  "Bikepacking",
+  "Urban Errands",
+] as const;
 
 export const CATEGORIES = [
   "Bicycles & Framebuilders",
