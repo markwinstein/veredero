@@ -424,6 +424,22 @@
       "processed_urls": [],
       "pending_makers": [],
       "last_checked": null
+    },
+    {
+      "name": "Cycling Weekly",
+      "url": "https://www.cyclingweekly.com/",
+      "status": "queued",
+      "processed_urls": [],
+      "pending_makers": [],
+      "last_checked": null
+    },
+    {
+      "name": "Momentum Mag",
+      "url": "https://momentummag.com/",
+      "status": "queued",
+      "processed_urls": [],
+      "pending_makers": [],
+      "last_checked": null
     }
   ],
   "next_source": "BIKEPACKING.com on YouTube"
