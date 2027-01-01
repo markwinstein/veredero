@@ -3123,16 +3123,16 @@
     "summary": "Cycling shoes for road, gravel, and city riding, along with cycling sneakers and socks.",
     "featured_items": [
       {
-        "slug": "gran-tourer-iii",
-        "name": "Gran Tourer III",
-        "url": "https://quoc.cc/products/gran-tourer-iii-ash",
-        "summary": "Gravel cycling shoe with a roomy toe box, glass-fibre composite midsole, rubber outsole for walking, and a dial closure."
-      },
-      {
         "slug": "weekend",
         "name": "Weekend",
         "url": "https://quoc.cc/products/weekend-black-on-white",
         "summary": "City and bikepacking cycling sneaker with a watertight outsole, recessed SPD cleat compatibility with a removable cover for flat pedals, and a splash-proof synthetic upper."
+      },
+      {
+        "slug": "gran-tourer-iii",
+        "name": "Gran Tourer III",
+        "url": "https://quoc.cc/products/gran-tourer-iii-ash",
+        "summary": "Gravel cycling shoe with a roomy toe box, glass-fibre composite midsole, rubber outsole for walking, and a dial closure."
       }
     ],
     "source_videos": [
