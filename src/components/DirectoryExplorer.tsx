@@ -281,15 +281,28 @@ function StyleFilterRow({
             <button
               key={style}
               type="button"
-              className="pill"
+              className={isSelected ? "pill pill-checked" : "pill"}
               aria-pressed={isSelected}
               onClick={() => onChange(toggleRidingStyle(selected, style))}
             >
               {style}
               {isSelected ? (
-                <span className="pill-check" aria-hidden="true">
-                  ✓
-                </span>
+                <svg
+                  className="pill-check"
+                  width="13"
+                  height="13"
+                  viewBox="0 0 13 13"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M2.15 6.7 5.05 9.55 10.85 3.35"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
               ) : null}
             </button>
           );
