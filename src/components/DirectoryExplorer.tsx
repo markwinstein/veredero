@@ -298,7 +298,7 @@ function StyleFilterRow({
                   <path
                     d="M2.15 6.7 5.05 9.55 10.85 3.35"
                     stroke="currentColor"
-                    strokeWidth="2"
+                    strokeWidth="1.4"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                   />
