@@ -45,6 +45,6 @@ export type Maker = {
 
 export type DirectoryFilters = {
   query: string;
-  style: RidingStyle | "All";
+  styles: RidingStyle[];
   category: Category | "All";
 };

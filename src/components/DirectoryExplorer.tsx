@@ -26,11 +26,13 @@ type Props = {
 function writeFiltersToUrl(filters: DirectoryFilters) {
   const params = new URLSearchParams();
   if (filters.query) params.set("q", filters.query);
-  if (filters.style !== "All") params.set("style", styleSlug(filters.style));
+  if (filters.styles.length > 0) {
+    params.set("style", filters.styles.map(styleSlug).join(","));
+  }
   if (filters.category !== "All") {
     params.set("category", categorySlug(filters.category));
   }
-  const query = params.toString();
+  const query = params.toString().replace(/%2C/gi, ",");
   const next = query ? `/?${query}` : "/";
   window.history.replaceState(null, "", next);
 }
@@ -70,7 +72,7 @@ export function DirectoryExplorer({ makers, initialFilters }: Props) {
 
   const filtersActive =
     Boolean(filters.query) ||
-    filters.style !== "All" ||
+    filters.styles.length > 0 ||
     filters.category !== "All";
 
   function update(next: DirectoryFilters) {
@@ -80,7 +82,7 @@ export function DirectoryExplorer({ makers, initialFilters }: Props) {
   }
 
   function clearFilters() {
-    update({ query: "", style: "All", category: "All" });
+    update({ query: "", styles: [], category: "All" });
   }
 
   function goToPage(nextPage: number) {
@@ -115,13 +117,9 @@ export function DirectoryExplorer({ makers, initialFilters }: Props) {
       </div>
 
       <div className="mt-8 flex flex-col gap-4">
-        <FilterRow
-          label="Riding style"
-          options={["All", ...RIDING_STYLES]}
-          value={filters.style}
-          onChange={(style) =>
-            update({ ...filters, style: style as RidingStyle | "All" })
-          }
+        <StyleFilterRow
+          selected={filters.styles}
+          onChange={(styles) => update({ ...filters, styles })}
         />
         <FilterRow
           label="Category"
@@ -241,6 +239,76 @@ function DirectoryPagination({
         </button>
       </div>
     </nav>
+  );
+}
+
+function toggleRidingStyle(
+  selected: RidingStyle[],
+  style: RidingStyle,
+): RidingStyle[] {
+  const next = selected.includes(style)
+    ? selected.filter((item) => item !== style)
+    : [...selected, style];
+  return RIDING_STYLES.filter((item) => next.includes(item));
+}
+
+function StyleFilterRow({
+  selected,
+  onChange,
+}: {
+  selected: RidingStyle[];
+  onChange: (styles: RidingStyle[]) => void;
+}) {
+  const allSelected = selected.length === 0;
+
+  return (
+    <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
+      <p className="mono w-28 shrink-0 text-[0.68rem] tracking-[0.14em] text-ink-muted uppercase">
+        Riding style
+      </p>
+      <div className="flex flex-wrap gap-2">
+        <button
+          type="button"
+          className="pill"
+          aria-pressed={allSelected}
+          onClick={() => onChange([])}
+        >
+          All
+        </button>
+        {RIDING_STYLES.map((style) => {
+          const isSelected = selected.includes(style);
+          return (
+            <button
+              key={style}
+              type="button"
+              className={isSelected ? "pill pill-checked" : "pill"}
+              aria-pressed={isSelected}
+              onClick={() => onChange(toggleRidingStyle(selected, style))}
+            >
+              {style}
+              {isSelected ? (
+                <svg
+                  className="pill-check"
+                  width="13"
+                  height="13"
+                  viewBox="0 0 13 13"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M2.15 6.7 5.05 9.55 10.85 3.35"
+                    stroke="currentColor"
+                    strokeWidth="1.4"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              ) : null}
+            </button>
+          );
+        })}
+      </div>
+    </div>
   );
 }
 
