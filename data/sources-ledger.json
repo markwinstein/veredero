@@ -316,10 +316,28 @@
     {
       "name": "BIKEPACKING.com on YouTube",
       "url": "https://www.youtube.com/@bikepackingcom",
-      "status": "queued",
-      "processed_urls": [],
-      "pending_makers": [],
-      "last_checked": null
+      "status": "in_progress",
+      "processed_urls": [
+        "https://www.youtube.com/watch?v=rC4yTJSORyQ"
+      ],
+      "pending_makers": [
+        {
+          "name": "FarPointe Outdoor Gear",
+          "url": "https://www.farpointeog.com/",
+          "source_url": "https://www.youtube.com/watch?v=rC4yTJSORyQ"
+        },
+        {
+          "name": "Senchi Designs",
+          "url": "https://senchidesigns.com/",
+          "source_url": "https://www.youtube.com/watch?v=rC4yTJSORyQ"
+        },
+        {
+          "name": "Velocio",
+          "url": "https://www.velocio.cc/",
+          "source_url": "https://www.youtube.com/watch?v=rC4yTJSORyQ"
+        }
+      ],
+      "last_checked": "2027-01-01T08:55:24.922Z"
     },
     {
       "name": "CYCLINGABOUT",
@@ -405,7 +423,9 @@
       "name": "road.cc",
       "url": "https://road.cc/",
       "status": "queued",
-      "processed_urls": [],
+      "processed_urls": [
+        "https://road.cc/review_v2/quoc-gran-tourer-iii"
+      ],
       "pending_makers": [],
       "last_checked": null
     },
@@ -426,21 +446,31 @@
       "last_checked": null
     },
     {
-      "name": "Cycling Weekly",
-      "url": "https://www.cyclingweekly.com/",
+      "name": "Momentum Mag",
+      "url": "https://momentummag.com/",
+      "status": "queued",
+      "processed_urls": [
+        "https://momentummag.com/a-review-of-the-cleverhood-rover-rain-cape/"
+      ],
+      "pending_makers": [],
+      "last_checked": null
+    },
+    {
+      "name": "Canadian Cycling Magazine",
+      "url": "https://cyclingmagazine.ca/",
       "status": "queued",
       "processed_urls": [],
       "pending_makers": [],
       "last_checked": null
     },
     {
-      "name": "Momentum Mag",
-      "url": "https://momentummag.com/",
+      "name": "Cycling Weekly",
+      "url": "https://www.cyclingweekly.com/",
       "status": "queued",
       "processed_urls": [],
       "pending_makers": [],
       "last_checked": null
     }
   ],
-  "next_source": "BIKEPACKING.com on YouTube"
+  "next_source": "CYCLINGABOUT"
 }

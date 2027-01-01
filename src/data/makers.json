@@ -2971,5 +2971,179 @@
         "url": "https://www.gravelrepublic.cc/test-daysaver-essential8-coworking6tl/"
       }
     ]
+  },
+  {
+    "id": "albion-cycling",
+    "name": "Albion",
+    "website": "https://www.albioncycling.com/",
+    "category": "Apparel & Footwear",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "London, England, United Kingdom",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=FT.MH1%2C%20Fuel%20Tank%2C%208-12%20Creekside%2C%20London%2C%20SE8%203DX%2C%20UK",
+    "summary": "Cycling clothing and accessories for long rides, bikepacking trips, and ultra-distance races, including jerseys, shorts, rainwear, and insulating layers.",
+    "featured_items": [
+      {
+        "slug": "mens-zoa-shorts",
+        "name": "Men's Zoa Shorts",
+        "url": "https://www.albioncycling.com/en-us/products/mens-zoa-shorts",
+        "summary": "Lightweight, packable shorts with seven pockets, including a zippered pocket and a rear mesh pocket for a spare layer, and a dual-buckle adjustable waist."
+      },
+      {
+        "slug": "zoa-rain-trousers",
+        "name": "Zoa Rain Trousers",
+        "url": "https://www.albioncycling.com/en-us/products/zoa-rain-trousers-black",
+        "summary": "Packable waterproof trousers made from Pertex Shield three-layer fabric, with knee-length zippers for putting them on over shoes."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Of the British Isles Pt. 2: How Albion Cycling’s Apparel Performs On and Off the Bike",
+        "url": "https://theradavist.com/albion-cycling-apparel-review"
+      }
+    ]
+  },
+  {
+    "id": "7mesh",
+    "name": "7mesh",
+    "website": "https://7mesh.com/",
+    "category": "Apparel & Footwear",
+    "riding_styles": [
+      "Gravel",
+      "Touring"
+    ],
+    "location": "Squamish, British Columbia, Canada",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=102-39279%20Queens%20Way%2C%20Squamish%2C%20BC%20V8B%200T5%2C%20Canada",
+    "summary": "Technical clothing for cycling and other outdoor sports, including waterproof jackets, jerseys, riding shorts, and bib shorts.",
+    "featured_items": [
+      {
+        "slug": "mens-guardian-air-jacket",
+        "name": "Men's Guardian Air Jacket",
+        "url": "https://7mesh.com/products/mens-guardian-air-jacket",
+        "summary": "Waterproof GORE-TEX ePE jacket weighing 200 grams in men's medium, which packs into its own pocket and secures with straps."
+      },
+      {
+        "slug": "mens-atlas-short-sleeve-jersey",
+        "name": "Men's Atlas Short Sleeve Jersey",
+        "url": "https://7mesh.com/products/mens-atlas-short-sleeve-jersey",
+        "summary": "Close-fitting short-sleeve jersey for gravel and road cycling, with a high collar and a two-section zippered pocket system."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "7mesh Guardian Collection and the Guardian Air Jacket: GORE-TEX ePE in Action",
+        "url": "https://bikepacking.com/gear/7mesh-guardian-air-review/"
+      }
+    ]
+  },
+  {
+    "id": "ripton",
+    "name": "Ripton",
+    "website": "https://riptonco.com/",
+    "category": "Apparel & Footwear",
+    "riding_styles": [
+      "Gravel",
+      "Urban Errands"
+    ],
+    "location": "Boulder, Colorado, USA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=3048%20Valmont%20Road%2C%20Boulder%2C%20CO%2080301%2C%20USA",
+    "summary": "Stretch denim clothing for cycling and everyday wear, including jeans, denim shorts, overalls, and jackets.",
+    "featured_items": [
+      {
+        "slug": "mens-superlite-utility-jeans",
+        "name": "Men's Superlite Utility Jeans",
+        "url": "https://riptonco.com/products/mens-superlite%E2%84%A2-utility-jeans",
+        "summary": "Relaxed-fit jeans in 8.7 oz denim with carpenter pockets, double-knee construction, and a zippered side pocket."
+      },
+      {
+        "slug": "mens-classic-jorts",
+        "name": "Men's Classic Jorts",
+        "url": "https://riptonco.com/products/mens-classic-jorts",
+        "summary": "Slim-fit denim shorts with a 9.5-inch inseam and a gusseted crotch for cycling."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Review: Ripton will make your denim dreams come true",
+        "url": "https://cyclingmagazine.ca/mtb/review-ripton-will-make-your-denim-dreams-come-true/"
+      },
+      {
+        "title": "Bicycle Crumbs Reviews: Ripton & Co. Men’s Diesel Overalls",
+        "url": "https://theradavist.com/ripton-co-mens-diesel-overalls-review"
+      }
+    ]
+  },
+  {
+    "id": "cleverhood",
+    "name": "Cleverhood",
+    "website": "https://cleverhood.com/",
+    "category": "Apparel & Footwear",
+    "riding_styles": [
+      "Urban Errands",
+      "Touring"
+    ],
+    "location": "Providence, Rhode Island, USA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=50%20Sims%20Ave%2C%20Providence%2C%20RI%2C%20USA",
+    "summary": "Rainwear for everyday cycling and walking, including rain capes, anoraks, jackets, and waterproof gloves.",
+    "featured_items": [
+      {
+        "slug": "rover-2-rain-cape",
+        "name": "Rover 2.0 Rain Cape",
+        "url": "https://cleverhood.com/products/rover-rain-cape-2",
+        "summary": "Rain poncho that covers the rider and carried bags, with elastic thumb loops, a rear cinch, and reflective logos, packing into its own pocket."
+      },
+      {
+        "slug": "reflective-waterproof-gloves",
+        "name": "Reflective Waterproof Gloves",
+        "url": "https://cleverhood.com/products/reflective-waterproof-gloves",
+        "summary": "Waterproof, windproof gloves with a reflective outer shell and padded palms with silicone grip."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "A review of the Cleverhood Rover Rain Cape",
+        "url": "https://momentummag.com/a-review-of-the-cleverhood-rover-rain-cape/"
+      }
+    ]
+  },
+  {
+    "id": "quoc",
+    "name": "QUOC",
+    "website": "https://quoc.cc/",
+    "category": "Apparel & Footwear",
+    "riding_styles": [
+      "Gravel",
+      "Touring",
+      "Urban Errands"
+    ],
+    "location": "London, England, United Kingdom",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=64%20Southwark%20Bridge%20Road%2C%20London%20SE1%200AS%2C%20United%20Kingdom",
+    "summary": "Cycling shoes for road, gravel, and city riding, along with cycling sneakers and socks.",
+    "featured_items": [
+      {
+        "slug": "gran-tourer-iii",
+        "name": "Gran Tourer III",
+        "url": "https://quoc.cc/products/gran-tourer-iii-ash",
+        "summary": "Gravel cycling shoe with a roomy toe box, glass-fibre composite midsole, rubber outsole for walking, and a dial closure."
+      },
+      {
+        "slug": "gran-tourer-xc",
+        "name": "Gran Tourer XC",
+        "url": "https://quoc.cc/products/gran-tourer-xc-chalk",
+        "summary": "Off-road cycling shoe with two dial closures for adjusting the fit."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Quoc Gran Tourer Review: Rocks, Gravel, Dust, and Puddles",
+        "url": "https://bikepacking.com/gear/quoc-gran-tourer-review/"
+      },
+      {
+        "title": "Quoc Gran Tourer III",
+        "url": "https://road.cc/review_v2/quoc-gran-tourer-iii"
+      }
+    ]
   }
 ]
