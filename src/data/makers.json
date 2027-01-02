@@ -3183,5 +3183,171 @@
         "url": "https://road.cc/review_v2/quoc-gran-tourer-iii"
       }
     ]
+  },
+  {
+    "id": "widefoot",
+    "name": "Widefoot",
+    "website": "https://widefoot.com/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Touring",
+      "Bikepacking",
+      "Urban Errands"
+    ],
+    "location": "Fort Collins, Colorado, USA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=1712%20Willox%20Ct.%2C%20Fort%20Collins%2C%20CO%2080524%2C%20United%20States",
+    "summary": "Stainless steel bottle cages for large water bottles, aluminum cargo cages, and mounting hardware for attaching gear to bicycle frames and forks.",
+    "featured_items": [
+      {
+        "slug": "widefoot-cargomount",
+        "name": "CargoMount",
+        "url": "https://widefoot.com/product/cargomount-v2/",
+        "summary": "Low-profile 5052 aluminum cargo cage with a removable load support, for strapping bottles, small bags, and cylindrical objects to a frame or fork."
+      },
+      {
+        "slug": "widefoot-litercage",
+        "name": "LiterCage",
+        "url": "https://widefoot.com/product/litercage/",
+        "summary": "Stainless steel cage for 89 mm diameter bottles, including Nalgene bottles, with a slotted bracket for two-bolt or three-bolt mounts."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Widefoot CargoMount Review: Future-Proof with CargoNoodle",
+        "url": "https://bikepacking.com/gear/widefoot-cargomount-review/"
+      }
+    ]
+  },
+  {
+    "id": "click-stand",
+    "name": "Click-Stand",
+    "website": "https://www.click-stand.com/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Touring",
+      "Bikepacking",
+      "Urban Errands"
+    ],
+    "location": "Aberdeen, Washington, USA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=1500%20W.%206th%20St.%2C%20Aberdeen%2C%20WA%2098520%2C%20USA",
+    "summary": "Handmade folding aluminum bicycle props, custom cut to fit each bike, with rubber-coated cradles and brake bands.",
+    "featured_items": [
+      {
+        "slug": "click-stand-max",
+        "name": "Click-Stand Max",
+        "url": "https://store86608257.company.site/Click-Stand-Max-p546763674",
+        "summary": "Portable stand made from 11.2 mm aluminum tubing in four to six segments, intended for loaded touring bikes, tandems, and bikes with trailers."
+      },
+      {
+        "slug": "click-stand-mini",
+        "name": "Click-Stand Mini",
+        "url": "https://store86608257.company.site/Click-Stand-Mini-p546791018",
+        "summary": "Portable stand made from 9.5 mm aluminum tubing for lighter bikes, including those carrying handlebar bags or rack bags."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "No employees, no advertising and 21,000 Click-Stands sold",
+        "url": "https://cyclingmagazine.ca/gravel/no-employees-no-advertising-and-21000-click-stands-sold/"
+      }
+    ]
+  },
+  {
+    "id": "texlock",
+    "name": "texlock",
+    "website": "https://tex-lock.com/en/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Urban Errands"
+    ],
+    "location": "Leipzig, Saxony, Germany",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Ludwig-Hupfeld-Str.%2016%2C%2004178%20Leipzig%2C%20Germany",
+    "summary": "Flexible bicycle locks and security cables made from textile material over a hardened steel core.",
+    "featured_items": [
+      {
+        "slug": "texlock-orbit",
+        "name": "Orbit",
+        "url": "https://tex-lock.com/en/bike-locks/orbit/",
+        "summary": "ART2-certified textile and steel lock with an integrated locking body, available in lengths from 100 to 160 cm."
+      },
+      {
+        "slug": "texlock-eyelet-cable",
+        "name": "Eyelet Cable",
+        "url": "https://tex-lock.com/en/bike-locks/eyelet-cable/",
+        "summary": "Flexible textile extension cable that works with standard U-locks to secure several bicycles or bicycle components at once."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Texlock Orbit review: a high-quality alternative to the typical chain lock",
+        "url": "https://urbanbike.news/en/texlock-orbit-review-a-high-quality-alternative-to-the-typical-chain-lock/"
+      }
+    ]
+  },
+  {
+    "id": "forumslader",
+    "name": "Forumslader",
+    "website": "https://www.forumslader.de/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Touring",
+      "Bikepacking",
+      "Urban Errands"
+    ],
+    "location": "Cottbus, Brandenburg, Germany",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Defregger%20Str.%206a%2C%2003042%20Cottbus%2C%20Germany",
+    "summary": "Hub dynamo charging systems with buffer batteries and USB output for powering phones and other devices while riding.",
+    "featured_items": [
+      {
+        "slug": "forumslader-pro",
+        "name": "Forumslader Pro",
+        "url": "https://www.forumslader.de/forumslader-pro",
+        "summary": "Dynamo charger in a 3D-printed PETG case for carrying in a handlebar or frame bag, with replaceable buffer cells and Bluetooth connection to a phone."
+      },
+      {
+        "slug": "forumslader-aheadlader-v6",
+        "name": "Aheadlader V6",
+        "url": "https://www.forumslader.de/aheadlader-v6",
+        "summary": "Dynamo charger and buffer battery designed to fit inside a 1 1/8 inch fork steerer tube, with the USB port in a ring at the top of the headset."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Testbericht: Forumslader V6",
+        "url": "https://fahrradbeleuchtung-info.de/testbericht-forumslader-v6"
+      }
+    ]
+  },
+  {
+    "id": "steerstopper",
+    "name": "SteerStopper",
+    "website": "https://steerstopper.com/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Touring",
+      "Bikepacking"
+    ],
+    "location": "Granite Falls, Washington, USA",
+    "summary": "Front wheel stabilizers that stop the handlebars from turning while a bicycle is parked, loaded, or moved.",
+    "featured_items": [
+      {
+        "slug": "steerstopper-black-aluminum",
+        "name": "SteerStopper Black Aluminum",
+        "url": "https://steerstopper.com/purchase-online/steerstopper-1-18-receiver-1",
+        "summary": "Aluminum steering stabilizer for touring bikes with front panniers or handlebar bags, made for several steerer tube diameters; the receiver is sold separately."
+      },
+      {
+        "slug": "steerstopper-bp",
+        "name": "SteerStopper BP",
+        "url": "https://steerstopper.com/purchase-online/steerstopper-1-12-receiver",
+        "summary": "Model for bikepacking, weighing 54 g and made from acetal homopolymer for 1 1/8 inch steerer tubes; the receiver is sold separately."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "The SteerStopper: An Innovative Bicycle Stabilizer to Help You Safely Park Your Bike",
+        "url": "https://bicycletouringpro.com/steerstopper/"
+      }
+    ]
   }
 ]

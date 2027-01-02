@@ -342,10 +342,31 @@
     {
       "name": "CYCLINGABOUT",
       "url": "https://www.cyclingabout.com/",
-      "status": "queued",
-      "processed_urls": [],
-      "pending_makers": [],
-      "last_checked": null
+      "status": "in_progress",
+      "processed_urls": [
+        "https://www.cyclingabout.com/cargo-cages-anything-cages-oversized-bottle-cages/",
+        "https://www.cyclingabout.com/best-kickstands-for-bicycle-touring/",
+        "https://www.cyclingabout.com/bike-touring-gear-list-around-the-world/",
+        "https://www.cyclingabout.com/list-of-hub-dynamo-power-supplies-for-usb-devices/"
+      ],
+      "pending_makers": [
+        {
+          "name": "Purple Dog Custom",
+          "url": "https://custompurple.com/",
+          "source_url": "https://www.cyclingabout.com/best-dynamo-lights-bicycle-touring-bikepacking/"
+        },
+        {
+          "name": "Woody's Fenders",
+          "url": "https://www.woodysfenders.com/",
+          "source_url": "https://www.cyclingabout.com/list-of-fenders-mudguards-for-bicycle-touring/"
+        },
+        {
+          "name": "Cycle2Charge",
+          "url": "https://www.cycle2charge.de/index.php/de/",
+          "source_url": "https://www.cyclingabout.com/list-of-hub-dynamo-power-supplies-for-usb-devices/"
+        }
+      ],
+      "last_checked": "2027-01-02T08:48:00.000Z"
     },
     {
       "name": "CYCLINGABOUT on YouTube",
@@ -470,7 +491,23 @@
       "processed_urls": [],
       "pending_makers": [],
       "last_checked": null
+    },
+    {
+      "name": "Bicycle Touring Pro",
+      "url": "https://bicycletouringpro.com/",
+      "status": "queued",
+      "processed_urls": [],
+      "pending_makers": [],
+      "last_checked": null
+    },
+    {
+      "name": "Fahrradbeleuchtung-Info",
+      "url": "https://fahrradbeleuchtung-info.de/",
+      "status": "queued",
+      "processed_urls": [],
+      "pending_makers": [],
+      "last_checked": null
     }
   ],
-  "next_source": "CYCLINGABOUT"
+  "next_source": "CYCLINGABOUT on YouTube"
 }
