@@ -90,6 +90,8 @@ const SOURCE_PUBLICATION_NAMES: Record<string, string> = {
   "cyclingabout.com": "CYCLINGABOUT",
   "made.bike": "MADE Bike Show",
   "bespoked.cc": "BESPOKED",
+  "brooksengland.com": "Brooks England",
+  "cyclingmagazine.ca": "Canadian Cycling Magazine",
 };
 
 export function sourceActionLabel(url: string): string {

@@ -370,17 +370,29 @@
     "website": "https://www.fiddleheadcycles.com/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
-      "Urban Errands"
+      "Urban Errands",
+      "Touring"
     ],
-    "location": "Portland, Oregon",
-    "summary": "Custom bicycles, including cargo bikes.",
+    "location": "Portland, Oregon, USA",
+    "summary": "Custom bicycles, including cargo bikes, commuters, and touring bikes designed for each rider.",
     "featured_items": [
-      "Cargo bike"
+      {
+        "slug": "davids-cargo-bike",
+        "name": "David's Cargo Bike",
+        "url": "https://www.fiddleheadcycles.com/portfolio/david-cargo",
+        "summary": "Custom low-standover cargo bike with a suspension fork, a front platform that swivels up for parking, a Pinion gearbox, and a rear rack for a child seat."
+      },
+      {
+        "slug": "sarahs-commuter",
+        "name": "Sarah's Commuter",
+        "url": "https://www.fiddleheadcycles.com/portfolio/sarah-commuter",
+        "summary": "Drop-bar commuter built to the rider's measurements, with full-coverage fenders, disc brakes, a front platform rack, and dynamo lighting."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
-        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+        "title": "Bikes and Builders of MADE 2026 (Part 6): Schon, Fiddlehead Cycles, Fine Bikes, and More",
+        "url": "https://bikepacking.com/bikes/bikes-and-builders-of-made-2026-part-6/"
       }
     ]
   },
@@ -394,21 +406,31 @@
       "Touring",
       "Bikepacking"
     ],
-    "location": "Minneapolis, USA",
-    "summary": "Steel and titanium gravel, road, cyclocross, bikepacking, and custom bicycles.",
+    "location": "Minneapolis, Minnesota, USA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=4200%20E%2054%20St%2C%20Minneapolis%2C%20MN%2055417%2C%20USA",
+    "summary": "Steel and titanium bicycles for gravel riding, road cycling, cyclocross, and bikepacking, available as stock models or custom builds.",
     "featured_items": [
-      "Titanium rando bike",
-      "Spell Jammer",
-      "Pleaser"
+      {
+        "slug": "spelljammer",
+        "name": "Spelljammer",
+        "url": "https://www.wildebikes.com/products/spelljammer",
+        "summary": "Fillet-brazed rim-brake randonneuring bike for long distances on varied surfaces, with three-pack cargo mounts and a threadless headset."
+      },
+      {
+        "slug": "rambler-sl",
+        "name": "Rambler SL",
+        "url": "https://www.wildebikes.com/products/rambler-sl",
+        "summary": "Drop-bar steel gravel bike with disc brakes, through axles, numerous accessory mounts, and a carbon fork."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
-        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+        "title": "Wilde Supertramp Review: Superfluous Specificity",
+        "url": "https://bikepacking.com/bikes/wilde-supertramp-review/"
       },
       {
-        "title": "The INSANE Bikes of MADE 2025!",
-        "url": "https://www.youtube.com/watch?v=R1uobeAJ0hA"
+        "title": "A Love Letter to Cycling: Introducing Wilde Bicycle Company",
+        "url": "https://theradavist.com/wilde-bicycle-company"
       }
     ]
   },
@@ -418,17 +440,30 @@
     "website": "https://www.lafraisecycles.com/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
+      "Gravel",
       "Touring"
     ],
-    "location": "Roubaix, France",
-    "summary": "Handcrafted custom bicycles, including lugged frames.",
+    "location": "Roubaix, Hauts-de-France, France",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=117%20Rue%20Montgolfier%2C%2059100%20Roubaix%2C%20France",
+    "summary": "Made-to-measure steel bicycles for commuting, long tours, and racing, built one at a time.",
     "featured_items": [
-      "Lugged bicycle"
+      {
+        "slug": "randonneur-650b",
+        "name": "Randonneur 650b",
+        "url": "https://www.lafraisecycles.com/randonneur-650b",
+        "summary": "Long-distance bicycle inspired by traditional French constructeurs, fitted with 42 mm tires, a Nitto rack, and an Ostrich front bag."
+      },
+      {
+        "slug": "lugged-pionnier",
+        "name": "Lugged Pionnier",
+        "url": "https://www.lafraisecycles.com/pionnierlugged",
+        "summary": "One-off lugged steel randonneur that combines large tires with a road drivetrain and low-trail geometry."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Bikes at Bespoked Dresden 2026",
-        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+        "title": "When Labor Turns to Love: Build Your Own Bike With LaFraise Cycles",
+        "url": "https://theradavist.com/lafraise-cycles-frame-building"
       }
     ]
   },
@@ -438,17 +473,36 @@
     "website": "https://cyclesmanivelle.com/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
+      "Gravel",
+      "Touring",
+      "Bikepacking",
       "Urban Errands"
     ],
-    "location": "Strasbourg, France",
-    "summary": "Custom bikes, bike bags, baskets, and racks.",
+    "location": "Strasbourg, Grand Est, France",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=4%20rue%20de%20la%20Coop%C3%A9rative%2C%2067000%20Strasbourg%2C%20France",
+    "summary": "Handmade custom bicycles for long-distance riding and commuting, along with bike bags, baskets, and racks.",
     "featured_items": [
-      "Commuter bike"
+      {
+        "slug": "manivelle-n65-quentin",
+        "name": "Manivelle N°65 Quentin",
+        "url": "https://cyclesmanivelle.com/en/manivelle-n65-quentin/",
+        "summary": "Custom Columbus steel bicycle for daily commuting and a European tour, with an Effigear gearbox, belt drive, and dynamo lighting."
+      },
+      {
+        "slug": "manivelle-front-rack",
+        "name": "Manivelle Front Rack",
+        "url": "https://cyclesmanivelle.com/en/boutique/racks-baskets/manivelle-front-rack/",
+        "summary": "Flat zinc-plated steel front rack with an adjustable mounting system, weighing 940 g and rated for loads up to 10 kg."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Bikes at Bespoked Dresden 2026",
-        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+        "title": "Cycles Manivelle, the engineers blending creativity with craft",
+        "url": "https://www.brooksengland.com/en-row/blogs/journal/cycles-manivelle-the-engineers-blending-creativity-with-craft"
+      },
+      {
+        "title": "Wizard Works Alakazam + Manivelle Basket Review",
+        "url": "https://bikepacking.com/gear/manivelle-basket-review-wizard-works-alakazam/"
       }
     ]
   },
@@ -461,15 +515,26 @@
       "Gravel",
       "Touring"
     ],
-    "location": "Squamish, British Columbia",
-    "summary": "Custom bicycles from a welding shop.",
+    "location": "Squamish, British Columbia, Canada",
+    "summary": "Custom steel bicycle frames, forks, and racks, plus steel frame repairs and framebuilding classes.",
     "featured_items": [
-      "Lynx"
+      {
+        "slug": "custom-steel-bicycle-frames",
+        "name": "Custom Steel Bicycle Frames",
+        "url": "https://www.schonstudio.com/services",
+        "summary": "Custom steel frames for gravel, touring, randonneuring, bikepacking, and cargo riding, with options such as lugs, internal routing, and S&S couplers."
+      },
+      {
+        "slug": "framebuilding-class",
+        "name": "Framebuilding Class",
+        "url": "https://www.schonstudio.com/framebuilding-class",
+        "summary": "Two-week course covering the design and construction of a steel fillet-brazed bicycle frame, with each student completing a frame."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
-        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+        "title": "Make your own damn bike: Inside the Schon Studio frame building workshop",
+        "url": "https://cyclingmagazine.ca/mtb/make-your-own-damn-bike-inside-the-schon-studio-frame-building-workshop/"
       }
     ]
   },

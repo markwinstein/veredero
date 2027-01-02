@@ -507,6 +507,14 @@
       "processed_urls": [],
       "pending_makers": [],
       "last_checked": null
+    },
+    {
+      "name": "France Bikepacking",
+      "url": "https://francebikepacking.com/",
+      "status": "queued",
+      "processed_urls": [],
+      "pending_makers": [],
+      "last_checked": null
     }
   ],
   "next_source": "CYCLINGABOUT on YouTube"
