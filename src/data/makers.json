@@ -370,17 +370,29 @@
     "website": "https://www.fiddleheadcycles.com/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
-      "Urban Errands"
+      "Urban Errands",
+      "Touring"
     ],
-    "location": "Portland, Oregon",
-    "summary": "Custom bicycles, including cargo bikes.",
+    "location": "Portland, Oregon, USA",
+    "summary": "Custom bicycles, including cargo bikes, commuters, and touring bikes designed for each rider.",
     "featured_items": [
-      "Cargo bike"
+      {
+        "slug": "davids-cargo-bike",
+        "name": "David's Cargo Bike",
+        "url": "https://www.fiddleheadcycles.com/portfolio/david-cargo",
+        "summary": "Custom low-standover cargo bike with a suspension fork, a front platform that swivels up for parking, a Pinion gearbox, and a rear rack for a child seat."
+      },
+      {
+        "slug": "sarahs-commuter",
+        "name": "Sarah's Commuter",
+        "url": "https://www.fiddleheadcycles.com/portfolio/sarah-commuter",
+        "summary": "Drop-bar commuter built to the rider's measurements, with full-coverage fenders, disc brakes, a front platform rack, and dynamo lighting."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
-        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+        "title": "Bikes and Builders of MADE 2026 (Part 6): Schon, Fiddlehead Cycles, Fine Bikes, and More",
+        "url": "https://bikepacking.com/bikes/bikes-and-builders-of-made-2026-part-6/"
       }
     ]
   },
@@ -394,21 +406,31 @@
       "Touring",
       "Bikepacking"
     ],
-    "location": "Minneapolis, USA",
-    "summary": "Steel and titanium gravel, road, cyclocross, bikepacking, and custom bicycles.",
+    "location": "Minneapolis, Minnesota, USA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=4200%20E%2054%20St%2C%20Minneapolis%2C%20MN%2055417%2C%20USA",
+    "summary": "Steel and titanium bicycles for gravel riding, road cycling, cyclocross, and bikepacking, available as stock models or custom builds.",
     "featured_items": [
-      "Titanium rando bike",
-      "Spell Jammer",
-      "Pleaser"
+      {
+        "slug": "spelljammer",
+        "name": "Spelljammer",
+        "url": "https://www.wildebikes.com/products/spelljammer",
+        "summary": "Fillet-brazed rim-brake randonneuring bike for long distances on varied surfaces, with three-pack cargo mounts and a threadless headset."
+      },
+      {
+        "slug": "rambler-sl",
+        "name": "Rambler SL",
+        "url": "https://www.wildebikes.com/products/rambler-sl",
+        "summary": "Drop-bar steel gravel bike with disc brakes, through axles, numerous accessory mounts, and a carbon fork."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
-        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+        "title": "Wilde Supertramp Review: Superfluous Specificity",
+        "url": "https://bikepacking.com/bikes/wilde-supertramp-review/"
       },
       {
-        "title": "The INSANE Bikes of MADE 2025!",
-        "url": "https://www.youtube.com/watch?v=R1uobeAJ0hA"
+        "title": "A Love Letter to Cycling: Introducing Wilde Bicycle Company",
+        "url": "https://theradavist.com/wilde-bicycle-company"
       }
     ]
   },
@@ -418,17 +440,30 @@
     "website": "https://www.lafraisecycles.com/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
+      "Gravel",
       "Touring"
     ],
-    "location": "Roubaix, France",
-    "summary": "Handcrafted custom bicycles, including lugged frames.",
+    "location": "Roubaix, Hauts-de-France, France",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=117%20Rue%20Montgolfier%2C%2059100%20Roubaix%2C%20France",
+    "summary": "Made-to-measure steel bicycles for commuting, long tours, and racing, built one at a time.",
     "featured_items": [
-      "Lugged bicycle"
+      {
+        "slug": "randonneur-650b",
+        "name": "Randonneur 650b",
+        "url": "https://www.lafraisecycles.com/randonneur-650b",
+        "summary": "Long-distance bicycle inspired by traditional French constructeurs, fitted with 42 mm tires, a Nitto rack, and an Ostrich front bag."
+      },
+      {
+        "slug": "lugged-pionnier",
+        "name": "Lugged Pionnier",
+        "url": "https://www.lafraisecycles.com/pionnierlugged",
+        "summary": "One-off lugged steel randonneur that combines large tires with a road drivetrain and low-trail geometry."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Bikes at Bespoked Dresden 2026",
-        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+        "title": "When Labor Turns to Love: Build Your Own Bike With LaFraise Cycles",
+        "url": "https://theradavist.com/lafraise-cycles-frame-building"
       }
     ]
   },
@@ -438,17 +473,36 @@
     "website": "https://cyclesmanivelle.com/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
+      "Gravel",
+      "Touring",
+      "Bikepacking",
       "Urban Errands"
     ],
-    "location": "Strasbourg, France",
-    "summary": "Custom bikes, bike bags, baskets, and racks.",
+    "location": "Strasbourg, Grand Est, France",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=4%20rue%20de%20la%20Coop%C3%A9rative%2C%2067000%20Strasbourg%2C%20France",
+    "summary": "Handmade custom bicycles for long-distance riding and commuting, along with bike bags, baskets, and racks.",
     "featured_items": [
-      "Commuter bike"
+      {
+        "slug": "manivelle-n65-quentin",
+        "name": "Manivelle N°65 Quentin",
+        "url": "https://cyclesmanivelle.com/en/manivelle-n65-quentin/",
+        "summary": "Custom Columbus steel bicycle for daily commuting and a European tour, with an Effigear gearbox, belt drive, and dynamo lighting."
+      },
+      {
+        "slug": "manivelle-front-rack",
+        "name": "Manivelle Front Rack",
+        "url": "https://cyclesmanivelle.com/en/boutique/racks-baskets/manivelle-front-rack/",
+        "summary": "Flat zinc-plated steel front rack with an adjustable mounting system, weighing 940 g and rated for loads up to 10 kg."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Bikes at Bespoked Dresden 2026",
-        "url": "https://www.youtube.com/watch?v=rU8KjevK_HQ"
+        "title": "Cycles Manivelle, the engineers blending creativity with craft",
+        "url": "https://www.brooksengland.com/en-row/blogs/journal/cycles-manivelle-the-engineers-blending-creativity-with-craft"
+      },
+      {
+        "title": "Wizard Works Alakazam + Manivelle Basket Review",
+        "url": "https://bikepacking.com/gear/manivelle-basket-review-wizard-works-alakazam/"
       }
     ]
   },
@@ -461,15 +515,26 @@
       "Gravel",
       "Touring"
     ],
-    "location": "Squamish, British Columbia",
-    "summary": "Custom bicycles from a welding shop.",
+    "location": "Squamish, British Columbia, Canada",
+    "summary": "Custom steel bicycle frames, forks, and racks, plus steel frame repairs and framebuilding classes.",
     "featured_items": [
-      "Lynx"
+      {
+        "slug": "custom-steel-bicycle-frames",
+        "name": "Custom Steel Bicycle Frames",
+        "url": "https://www.schonstudio.com/services",
+        "summary": "Custom steel frames for gravel, touring, randonneuring, bikepacking, and cargo riding, with options such as lugs, internal routing, and S&S couplers."
+      },
+      {
+        "slug": "framebuilding-class",
+        "name": "Framebuilding Class",
+        "url": "https://www.schonstudio.com/framebuilding-class",
+        "summary": "Two-week course covering the design and construction of a steel fillet-brazed bicycle frame, with each student completing a frame."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
-        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+        "title": "Make your own damn bike: Inside the Schon Studio frame building workshop",
+        "url": "https://cyclingmagazine.ca/mtb/make-your-own-damn-bike-inside-the-schon-studio-frame-building-workshop/"
       }
     ]
   },
@@ -3181,6 +3246,172 @@
       {
         "title": "Quoc Gran Tourer III",
         "url": "https://road.cc/review_v2/quoc-gran-tourer-iii"
+      }
+    ]
+  },
+  {
+    "id": "widefoot",
+    "name": "Widefoot",
+    "website": "https://widefoot.com/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Touring",
+      "Bikepacking",
+      "Urban Errands"
+    ],
+    "location": "Fort Collins, Colorado, USA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=1712%20Willox%20Ct.%2C%20Fort%20Collins%2C%20CO%2080524%2C%20United%20States",
+    "summary": "Stainless steel bottle cages for large water bottles, aluminum cargo cages, and mounting hardware for attaching gear to bicycle frames and forks.",
+    "featured_items": [
+      {
+        "slug": "widefoot-cargomount",
+        "name": "CargoMount",
+        "url": "https://widefoot.com/product/cargomount-v2/",
+        "summary": "Low-profile 5052 aluminum cargo cage with a removable load support, for strapping bottles, small bags, and cylindrical objects to a frame or fork."
+      },
+      {
+        "slug": "widefoot-litercage",
+        "name": "LiterCage",
+        "url": "https://widefoot.com/product/litercage/",
+        "summary": "Stainless steel cage for 89 mm diameter bottles, including Nalgene bottles, with a slotted bracket for two-bolt or three-bolt mounts."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Widefoot CargoMount Review: Future-Proof with CargoNoodle",
+        "url": "https://bikepacking.com/gear/widefoot-cargomount-review/"
+      }
+    ]
+  },
+  {
+    "id": "click-stand",
+    "name": "Click-Stand",
+    "website": "https://www.click-stand.com/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Touring",
+      "Bikepacking",
+      "Urban Errands"
+    ],
+    "location": "Aberdeen, Washington, USA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=1500%20W.%206th%20St.%2C%20Aberdeen%2C%20WA%2098520%2C%20USA",
+    "summary": "Handmade folding aluminum bicycle props, custom cut to fit each bike, with rubber-coated cradles and brake bands.",
+    "featured_items": [
+      {
+        "slug": "click-stand-max",
+        "name": "Click-Stand Max",
+        "url": "https://store86608257.company.site/Click-Stand-Max-p546763674",
+        "summary": "Portable stand made from 11.2 mm aluminum tubing in four to six segments, intended for loaded touring bikes, tandems, and bikes with trailers."
+      },
+      {
+        "slug": "click-stand-mini",
+        "name": "Click-Stand Mini",
+        "url": "https://store86608257.company.site/Click-Stand-Mini-p546791018",
+        "summary": "Portable stand made from 9.5 mm aluminum tubing for lighter bikes, including those carrying handlebar bags or rack bags."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "No employees, no advertising and 21,000 Click-Stands sold",
+        "url": "https://cyclingmagazine.ca/gravel/no-employees-no-advertising-and-21000-click-stands-sold/"
+      }
+    ]
+  },
+  {
+    "id": "texlock",
+    "name": "texlock",
+    "website": "https://tex-lock.com/en/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Urban Errands"
+    ],
+    "location": "Leipzig, Saxony, Germany",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Ludwig-Hupfeld-Str.%2016%2C%2004178%20Leipzig%2C%20Germany",
+    "summary": "Flexible bicycle locks and security cables made from textile material over a hardened steel core.",
+    "featured_items": [
+      {
+        "slug": "texlock-orbit",
+        "name": "Orbit",
+        "url": "https://tex-lock.com/en/bike-locks/orbit/",
+        "summary": "ART2-certified textile and steel lock with an integrated locking body, available in lengths from 100 to 160 cm."
+      },
+      {
+        "slug": "texlock-eyelet-cable",
+        "name": "Eyelet Cable",
+        "url": "https://tex-lock.com/en/bike-locks/eyelet-cable/",
+        "summary": "Flexible textile extension cable that works with standard U-locks to secure several bicycles or bicycle components at once."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Texlock Orbit review: a high-quality alternative to the typical chain lock",
+        "url": "https://urbanbike.news/en/texlock-orbit-review-a-high-quality-alternative-to-the-typical-chain-lock/"
+      }
+    ]
+  },
+  {
+    "id": "forumslader",
+    "name": "Forumslader",
+    "website": "https://www.forumslader.de/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Touring",
+      "Bikepacking",
+      "Urban Errands"
+    ],
+    "location": "Cottbus, Brandenburg, Germany",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Defregger%20Str.%206a%2C%2003042%20Cottbus%2C%20Germany",
+    "summary": "Hub dynamo charging systems with buffer batteries and USB output for powering phones and other devices while riding.",
+    "featured_items": [
+      {
+        "slug": "forumslader-pro",
+        "name": "Forumslader Pro",
+        "url": "https://www.forumslader.de/forumslader-pro",
+        "summary": "Dynamo charger in a 3D-printed PETG case for carrying in a handlebar or frame bag, with replaceable buffer cells and Bluetooth connection to a phone."
+      },
+      {
+        "slug": "forumslader-aheadlader-v6",
+        "name": "Aheadlader V6",
+        "url": "https://www.forumslader.de/aheadlader-v6",
+        "summary": "Dynamo charger and buffer battery designed to fit inside a 1 1/8 inch fork steerer tube, with the USB port in a ring at the top of the headset."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "Testbericht: Forumslader V6",
+        "url": "https://fahrradbeleuchtung-info.de/testbericht-forumslader-v6"
+      }
+    ]
+  },
+  {
+    "id": "steerstopper",
+    "name": "SteerStopper",
+    "website": "https://steerstopper.com/",
+    "category": "Accessories & Tools",
+    "riding_styles": [
+      "Touring",
+      "Bikepacking"
+    ],
+    "location": "Granite Falls, Washington, USA",
+    "summary": "Front wheel stabilizers that stop the handlebars from turning while a bicycle is parked, loaded, or moved.",
+    "featured_items": [
+      {
+        "slug": "steerstopper-black-aluminum",
+        "name": "SteerStopper Black Aluminum",
+        "url": "https://steerstopper.com/purchase-online/steerstopper-1-18-receiver-1",
+        "summary": "Aluminum steering stabilizer for touring bikes with front panniers or handlebar bags, made for several steerer tube diameters; the receiver is sold separately."
+      },
+      {
+        "slug": "steerstopper-bp",
+        "name": "SteerStopper BP",
+        "url": "https://steerstopper.com/purchase-online/steerstopper-1-12-receiver",
+        "summary": "Model for bikepacking, weighing 54 g and made from acetal homopolymer for 1 1/8 inch steerer tubes; the receiver is sold separately."
+      }
+    ],
+    "source_videos": [
+      {
+        "title": "The SteerStopper: An Innovative Bicycle Stabilizer to Help You Safely Park Your Bike",
+        "url": "https://bicycletouringpro.com/steerstopper/"
       }
     ]
   }
