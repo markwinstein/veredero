@@ -128,20 +128,33 @@ export function styleFromSlug(slug: string | undefined): RidingStyle | "All" {
   return RIDING_STYLES.find((style) => styleSlug(style) === slug) ?? "All";
 }
 
+export function stylesFromParam(
+  value: string | string[] | undefined,
+): RidingStyle[] {
+  const raw = Array.isArray(value) ? value.join(",") : (value ?? "");
+  const selected = new Set<RidingStyle>();
+
+  for (const part of raw.split(",")) {
+    const style = styleFromSlug(part.trim());
+    if (style !== "All") selected.add(style);
+  }
+
+  return RIDING_STYLES.filter((style) => selected.has(style));
+}
+
 export function parseDirectoryFilters(input: {
   q?: string | string[];
   style?: string | string[];
   category?: string | string[];
 }): DirectoryFilters {
   const query = Array.isArray(input.q) ? input.q[0] ?? "" : (input.q ?? "");
-  const styleValue = Array.isArray(input.style) ? input.style[0] : input.style;
   const categoryValue = Array.isArray(input.category)
     ? input.category[0]
     : input.category;
 
   return {
     query: query.trim(),
-    style: styleFromSlug(styleValue),
+    styles: stylesFromParam(input.style),
     category: categoryFromSlug(categoryValue),
   };
 }
@@ -172,7 +185,10 @@ export function filterMakers(
   filters: DirectoryFilters,
 ): Maker[] {
   return catalog.filter((maker) => {
-    if (filters.style !== "All" && !maker.riding_styles.includes(filters.style)) {
+    if (
+      filters.styles.length > 0 &&
+      !filters.styles.some((style) => maker.riding_styles.includes(style))
+    ) {
       return false;
     }
     if (filters.category !== "All" && maker.category !== filters.category) {

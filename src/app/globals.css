@@ -139,6 +139,19 @@ body {
   color: var(--accent-ink);
 }
 
+.pill-checked {
+  padding-right: calc(0.65rem - 3.5px);
+}
+
+.pill-check {
+  display: block;
+  width: 13px;
+  height: 13px;
+  margin-left: 0.32rem;
+  margin-block: -1px;
+  flex-shrink: 0;
+}
+
 .tag {
   display: inline-flex;
   align-items: center;

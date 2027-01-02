@@ -5,7 +5,8 @@
     "website": "https://www.avalanche-cycles.com/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
-      "Gravel"
+      "Gravel",
+      "Bikepacking"
     ],
     "location": "Montreuil, Île-de-France, France",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=69%20Boulevard%20Paul%20Vaillant%20Couturier%2C%2093100%20Montreuil%2C%20France",
@@ -77,7 +78,8 @@
     "website": "https://sour.bike/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
-      "Gravel"
+      "Gravel",
+      "Bikepacking"
     ],
     "location": "Dresden, Saxony, Germany",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Am%20Lagerplatz%202%2C%2001099%20Dresden%2C%20Germany",
@@ -114,7 +116,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Coombes, West Sussex, United Kingdom",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Old%20Stables%2C%20Applesham%20Farm%2C%20Coombes%2C%20Lancing%2C%20BN15%200RP",
@@ -151,7 +154,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Abbotsford, Victoria, Australia",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=1%20Grosvenor%20Street%2C%20Abbotsford%2C%20VIC%203067",
@@ -191,21 +195,31 @@
       "Touring",
       "Urban Errands"
     ],
-    "location": "",
-    "summary": "Frames, components, and accessories for touring, commuting, and randonneuring.",
+    "location": "Glen Burnie, Maryland, USA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=6730%20Dover%20Rd%2C%20Suite%20113%2C%20Glen%20Burnie%2C%20MD%2021060",
+    "summary": "Steel framesets, components, and accessories for touring, commuting, randonneuring, and mixed-surface riding.",
     "featured_items": [
-      "Moonbug",
-      "Neutrino",
-      "Trino"
+      {
+        "slug": "neutrino-gen-2",
+        "name": "Neutrino Gen 2",
+        "url": "https://velo-orange.com/products/neutrino-gen-2",
+        "summary": "Chromoly 20-inch mini-velo frameset with 12 mm thru-axles, sliding rear dropouts, and clearance for 2.3-inch tires with fenders."
+      },
+      {
+        "slug": "polyvalent-diamond",
+        "name": "Polyvalent Diamond",
+        "url": "https://velo-orange.com/products/polyvalent-diamond",
+        "summary": "Chromoly all-rounder frameset for 650b or 26-inch wheels, with rack and fender mounts and clearance for 650b x 48 mm tires with fenders."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
-        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+        "title": "Velo Orange Neutrino Review: Small Bike, Big Fun",
+        "url": "https://bikepacking.com/bikes/velo-orange-neutrino-review/"
       },
       {
-        "title": "These Bikes Are Unbelievable! (Bespoked 2025)",
-        "url": "https://www.youtube.com/watch?v=pXLViDCvloI"
+        "title": "Velo Orange's Neutrino Review: A Minivelo with Big Capabilities",
+        "url": "https://theradavist.com/velo-oranges-neutrino-a-minivelo-with-big-capabilities"
       }
     ]
   },
@@ -215,18 +229,36 @@
     "website": "https://bikefriday.com/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
+      "Gravel",
       "Touring",
+      "Bikepacking",
       "Urban Errands"
     ],
-    "location": "Oregon, USA",
-    "summary": "Hand-built folding travel bicycles for touring and everyday riding.",
+    "location": "Eugene, Oregon, USA",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=3364%20W.%2011th%20Avenue%2C%20Eugene%2C%20OR%2097402",
+    "summary": "Made-to-measure folding travel bicycles for touring, gravel, and everyday riding, built to pack into an airline-checkable suitcase.",
     "featured_items": [
-      "Pocket Rocket Further"
+      {
+        "slug": "pocket-rocket-further",
+        "name": "Pocket Rocket Further",
+        "url": "https://bikefriday.com/product/bike-friday-pocket-rocket-further/",
+        "summary": "Folding gravel bike with clearance for tires up to 1.6 inches, hydraulic disc brakes, thru-axles, and a UDH hanger."
+      },
+      {
+        "slug": "all-packa",
+        "name": "All-Packa",
+        "url": "https://bikefriday.com/product/all-packa-bikepacking-bike/",
+        "summary": "Folding bikepacking bike with tire clearance up to 2.8 inches and braze-ons for frame bags, racks, and cages."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
-        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+        "title": "Bike Friday All-Packa Review: Small Wheels, Big Pedaling",
+        "url": "https://bikepacking.com/bikes/bike-friday-all-packa-review/"
+      },
+      {
+        "title": "Bike Friday Launches the Pocket Rocket Further, Its First Folding Gravel-Specific Bike",
+        "url": "https://bikerumor.com/bike-friday-launches-the-pocket-rocket-further-its-first-folding-gravel-specific-bike/"
       }
     ]
   },
@@ -240,24 +272,30 @@
       "Touring"
     ],
     "location": "El Retiro, Antioquia, Colombia",
-    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Scarab+Cycles+El+Retiro+Colombia",
-    "summary": "Rider-specific steel bicycles built one at a time.",
+    "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=Km%2023%20V%C3%ADa%20Medell%C3%ADn%E2%80%93Llanogrande%2C%20Don%20Diego%2C%20El%20Retiro%2C%20Antioquia%2C%20Colombia",
+    "summary": "Rider-specific steel road, gravel, and all-road bicycles, designed, built, and painted in-house.",
     "featured_items": [
       {
         "slug": "paramo",
-        "name": "The Páramo",
+        "name": "Páramo",
         "url": "https://www.scarabcycles.com/pages/paramo",
-        "summary": "Rider-specific steel gravel frameset designed for rough, unpaved roads, with variants up to the Páramo Ultra clearing 700×55 tires."
+        "summary": "Steel gravel frameset with Columbus Spirit and Life tubing, UDH dropouts, and variants clearing up to 700x55 tires."
+      },
+      {
+        "slug": "apuna",
+        "name": "Apüna",
+        "url": "https://www.scarabcycles.com/pages/apuna",
+        "summary": "Steel all-road frameset with ovalized Columbus tubing, UDH dropouts, and clearance for 700x38 or 700x40 tires depending on variant."
       }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
-        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+        "title": "Scarab Páramo Review: A Bike, a Culture, a Question",
+        "url": "https://theradavist.com/scarab-paramo-review"
       },
       {
-        "title": "The INSANE Bikes of MADE 2024",
-        "url": "https://www.youtube.com/watch?v=urVZfOGiqLo"
+        "title": "A little piece of Colombia in your garage: a custom Scarab Paramo gravel bike reviewed",
+        "url": "https://www.cyclingweekly.com/reviews/gravel-bikes/a-little-piece-of-colombia-in-your-garage-a-custom-scarab-paramo-gravel-bike-reviewed"
       }
     ]
   },
@@ -267,17 +305,29 @@
     "website": "https://www.woodpeckercycleco.com/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
+      "Gravel",
       "Urban Errands"
     ],
-    "location": "Washington State, USA",
-    "summary": "Custom steel bicycle frames, including minivelos.",
+    "location": "Lacey, Washington, USA",
+    "summary": "Custom TIG-welded steel bicycle frames, including gravel bikes, hardtails, and minivelos.",
     "featured_items": [
-      "Minivelo"
+      {
+        "slug": "dirty-bird",
+        "name": "Dirty Bird",
+        "url": "https://www.woodpeckercycleco.com/projects-6",
+        "summary": "TIG-welded steel gravel frame with 700x47 tire clearance, a 44 mm head tube, and internal dropper routing."
+      },
+      {
+        "slug": "billy-boy-hardtail",
+        "name": "Billy Boy Hardtail",
+        "url": "https://www.woodpeckercycleco.com/projects-6",
+        "summary": "TIG-welded steel hardtail with 29 x 2.4 to 2.6-inch tire clearance, a 44 mm head tube, and two bottle mounts."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
-        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+        "title": "Stick Shift Pinion Mini Velo Proves Woodpecker's Bikes Are as Fun as the Name",
+        "url": "https://bikerumor.com/stick-shift-pinion-mini-velo-proves-woodpeckers-bikes-are-as-fun-as-the-name/"
       }
     ]
   },
@@ -287,18 +337,30 @@
     "website": "https://www.liminalmachineworks.com/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
+      "Gravel",
       "Touring",
-      "Gravel"
+      "Bikepacking"
     ],
-    "location": "Springfield, OR",
-    "summary": "Custom bicycle frames and components in titanium, stainless steel, or chromoly.",
+    "location": "Springfield, Oregon, USA",
+    "summary": "Custom bicycle frames in titanium, stainless steel, or chromoly, plus components, repairs, and fabrication.",
     "featured_items": [
-      "Trash Panda"
+      {
+        "slug": "toms-ultra-everything-titanium-gravel-bike",
+        "name": "Tom's Ultra-Everything Titanium Gravel Bike",
+        "url": "https://www.liminalmachineworks.com/portfolio/toms-ultra-everything-titanium-gravel-bike",
+        "summary": "Custom titanium gravel frame with clearance for 29 x 2.1-inch tires or 50 mm tires with full fenders, flat-mount disc brakes, and modular UDH dropouts."
+      },
+      {
+        "slug": "jacks-steel-touring-bike",
+        "name": "Jack's Steel Touring Bike",
+        "url": "https://www.liminalmachineworks.com/portfolio/f8arsndq0azh7uqoyxar4pohva357r",
+        "summary": "Custom Columbus steel touring frame with clearance for 50 mm 700c or 57 mm 650b tires, room for a dropper, and a UDH dropout."
+      }
     ],
     "source_videos": [
       {
-        "title": "The INSANE Custom Bikes at the Portland MADE Show 2026",
-        "url": "https://www.youtube.com/watch?v=mgB4zKszaKs"
+        "title": "Reader's Rig: Tom's Custom Liminal Machine Works",
+        "url": "https://bikepacking.com/news/readers-rig-toms-liminal-machine-works/"
       }
     ]
   },
@@ -329,7 +391,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Minneapolis, USA",
     "summary": "Steel and titanium gravel, road, cyclocross, bikepacking, and custom bicycles.",
@@ -532,7 +595,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "River Falls, WI",
     "summary": "Custom bicycles with in-house powder coating and finishing.",
@@ -790,6 +854,7 @@
     "riding_styles": [
       "Gravel",
       "Touring",
+      "Bikepacking",
       "Urban Errands"
     ],
     "location": "London",
@@ -815,8 +880,9 @@
     "website": "https://collinscycleworks.uk/",
     "category": "Bags & Racks",
     "riding_styles": [
+      "Gravel",
       "Touring",
-      "Gravel"
+      "Bikepacking"
     ],
     "location": "UK",
     "summary": "Bespoke handmade waterproof bicycle bags for touring and bikepacking.",
@@ -842,7 +908,8 @@
     "category": "Bags & Racks",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "St. Louis, MO, USA",
     "summary": "Functional bike bags, including custom bikepacking bags.",
@@ -888,7 +955,8 @@
     "category": "Bags & Racks",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "",
     "summary": "Bicycle cargo racks, fork cages, and handlebar cradles that fit many bikes, including full-suspension and thru-axle bikes.",
@@ -933,9 +1001,10 @@
     "website": "https://passandstowracks.com/",
     "category": "Bags & Racks",
     "riding_styles": [
+      "Gravel",
       "Touring",
-      "Urban Errands",
-      "Gravel"
+      "Bikepacking",
+      "Urban Errands"
     ],
     "location": "Oakland, CA, USA",
     "summary": "Handmade bicycle racks for cargo, touring, commuting, and bikepacking.",
@@ -965,7 +1034,8 @@
     "category": "Bags & Racks",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "",
     "summary": "Bikepacking bags, including frame sacks, bar bags, and fork bags.",
@@ -1562,7 +1632,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "",
     "summary": "Road, gravel, adventure, and mountain bike frames, including apocalypse builds based on the Big Bro.",
@@ -1658,7 +1729,8 @@
     "category": "Bags & Racks",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "",
     "summary": "Bicycle bags and a milled seat-post rack with a small quick-release pannier setup.",
@@ -1701,7 +1773,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Freiburg, Germany",
     "summary": "Adventure bicycles, including the Series 6.4, winner of the Cycling World Gravel Bike Silver Award.",
@@ -1748,7 +1821,8 @@
     "category": "Components",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "",
     "summary": "Carbon forks with embedded mounts. Parts brand founded by Bombtrack in 2021.",
@@ -1902,6 +1976,7 @@
     "category": "Bags & Racks",
     "riding_styles": [
       "Gravel",
+      "Bikepacking",
       "Urban Errands"
     ],
     "location": "",
@@ -1922,8 +1997,9 @@
     "website": "https://www.gramm-tourpacking.com/",
     "category": "Bags & Racks",
     "riding_styles": [
+      "Gravel",
       "Touring",
-      "Gravel"
+      "Bikepacking"
     ],
     "location": "Berlin, Germany",
     "summary": "Bikepacking bags, including top-tube bags.",
@@ -1947,8 +2023,9 @@
     "website": "https://drustcycles.com/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
+      "Gravel",
       "Touring",
-      "Gravel"
+      "Bikepacking"
     ],
     "location": "Germany",
     "summary": "Travel ATBs with an S and S coupler and a fork that partly disassembles.",
@@ -1988,7 +2065,8 @@
     "website": "https://manufaktur83.bike/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
-      "Gravel"
+      "Gravel",
+      "Bikepacking"
     ],
     "location": "Germany",
     "summary": "Gravel bicycles and a patented front rack with two fork mounting points.",
@@ -2028,8 +2106,9 @@
     "website": "https://www.buendiabicycles.com/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
-      "Urban Errands",
-      "Gravel"
+      "Gravel",
+      "Bikepacking",
+      "Urban Errands"
     ],
     "location": "",
     "summary": "Custom steel frames and everyday basket bicycles set up for casual overnight bikepacking.",
@@ -2131,7 +2210,8 @@
     "website": "https://ultradynamico.com/",
     "category": "Components",
     "riding_styles": [
-      "Gravel"
+      "Gravel",
+      "Bikepacking"
     ],
     "location": "",
     "summary": "Bicycle tires used on gravel and bikepacking builds.",
@@ -2177,6 +2257,7 @@
     "category": "Bags & Racks",
     "riding_styles": [
       "Gravel",
+      "Bikepacking",
       "Urban Errands"
     ],
     "location": "",
@@ -2198,7 +2279,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Paris, France",
     "summary": "Custom steel and stainless frames, including custom touring gravel bicycles.",
@@ -2239,7 +2321,8 @@
     "category": "Components",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "",
     "summary": "Inverted suspension forks that can carry a rack independently of fork movement.",
@@ -2376,8 +2459,9 @@
     "website": "https://fern-fahrraeder.de/",
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
+      "Gravel",
       "Touring",
-      "Gravel"
+      "Bikepacking"
     ],
     "location": "Berlin, Germany",
     "summary": "Custom steel bicycles and bikepacking gear.",
@@ -2398,7 +2482,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "London, England, United Kingdom",
     "locationMapUrl": "https://www.google.com/maps/place/Quirk+Cycles/@51.5437042,-0.0231124,17z/data=!3m1!4b1!4m6!3m5!1s0x48761e7b43cf3e6b:0xef2cddf31ea5c605!8m2!3d51.5437042!4d-0.0231124!16s%2Fg%2F11y2nkpmzn",
@@ -2464,7 +2549,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Richmond, Virginia, USA",
     "summary": "Handmade off-road bicycles and stainless steel handlebar bag supports.",
@@ -2561,7 +2647,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Madrid, Community of Madrid, Spain",
     "summary": "Custom steel and titanium frames for road, gravel, and loaded bikepacking, built with TIG welding and selected 3D-printed parts.",
@@ -2598,6 +2685,7 @@
     "riding_styles": [
       "Gravel",
       "Touring",
+      "Bikepacking",
       "Urban Errands"
     ],
     "location": "Colbert, Washington, USA",
@@ -2631,7 +2719,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Geelong, Victoria, Australia",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=7%20Seabright%20Street%2C%20North%20Shore%2C%20Victoria%2C%20Australia",
@@ -2664,7 +2753,8 @@
     "category": "Bicycles & Framebuilders",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "San Carlos, California, USA",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=551%20Taylor%20Way%20Unit%208%2C%20San%20Carlos%2C%20CA%2094070",
@@ -2735,7 +2825,8 @@
     "category": "Accessories & Tools",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "Newcastle, New South Wales, Australia",
     "summary": "Dynamo-powered bicycle lights and device chargers for unsupported touring, bikepacking, and endurance riding.",
@@ -2848,6 +2939,7 @@
     "riding_styles": [
       "Gravel",
       "Touring",
+      "Bikepacking",
       "Urban Errands"
     ],
     "location": "Durango, Colorado, USA",
@@ -2923,7 +3015,8 @@
     "category": "Apparel & Footwear",
     "riding_styles": [
       "Gravel",
-      "Touring"
+      "Touring",
+      "Bikepacking"
     ],
     "location": "London, England, United Kingdom",
     "locationMapUrl": "https://www.google.com/maps/search/?api=1&query=FT.MH1%2C%20Fuel%20Tank%2C%208-12%20Creekside%2C%20London%2C%20SE8%203DX%2C%20UK",
@@ -3060,6 +3153,7 @@
     "riding_styles": [
       "Gravel",
       "Touring",
+      "Bikepacking",
       "Urban Errands"
     ],
     "location": "London, England, United Kingdom",
@@ -3067,16 +3161,16 @@
     "summary": "Cycling shoes for road, gravel, and city riding, along with cycling sneakers and socks.",
     "featured_items": [
       {
+        "slug": "weekend",
+        "name": "Weekend",
+        "url": "https://quoc.cc/products/weekend-black-on-white",
+        "summary": "City and bikepacking cycling sneaker with a watertight outsole, recessed SPD cleat compatibility with a removable cover for flat pedals, and a splash-proof synthetic upper."
+      },
+      {
         "slug": "gran-tourer-iii",
         "name": "Gran Tourer III",
         "url": "https://quoc.cc/products/gran-tourer-iii-ash",
         "summary": "Gravel cycling shoe with a roomy toe box, glass-fibre composite midsole, rubber outsole for walking, and a dial closure."
-      },
-      {
-        "slug": "gran-tourer-xc",
-        "name": "Gran Tourer XC",
-        "url": "https://quoc.cc/products/gran-tourer-xc-chalk",
-        "summary": "Off-road cycling shoe with two dial closures for adjusting the fit."
       }
     ],
     "source_videos": [

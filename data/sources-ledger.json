@@ -462,6 +462,14 @@
       "processed_urls": [],
       "pending_makers": [],
       "last_checked": null
+    },
+    {
+      "name": "Cycling Weekly",
+      "url": "https://www.cyclingweekly.com/",
+      "status": "queued",
+      "processed_urls": [],
+      "pending_makers": [],
+      "last_checked": null
     }
   ],
   "next_source": "CYCLINGABOUT"

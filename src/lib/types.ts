@@ -1,4 +1,9 @@
-export const RIDING_STYLES = ["Gravel", "Touring", "Urban Errands"] as const;
+export const RIDING_STYLES = [
+  "Gravel",
+  "Touring",
+  "Bikepacking",
+  "Urban Errands",
+] as const;
 
 export const CATEGORIES = [
   "Bicycles & Framebuilders",
@@ -40,6 +45,6 @@ export type Maker = {
 
 export type DirectoryFilters = {
   query: string;
-  style: RidingStyle | "All";
+  styles: RidingStyle[];
   category: Category | "All";
 };

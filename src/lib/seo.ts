@@ -5,7 +5,7 @@ export const SITE_TITLE = "Veredero - Independent Bike & Gear Directory";
 export const OG_IMAGE_ALT = "Veredero - Independent Bike & Gear Makers";
 
 const OG_IMAGE = {
-  url: "/opengraph-image.png",
+  url: "/opengraph-image",
   width: 1200,
   height: 630,
   alt: OG_IMAGE_ALT,
@@ -13,7 +13,7 @@ const OG_IMAGE = {
 };
 
 const TWITTER_IMAGE = {
-  url: "/twitter-image.png",
+  url: "/twitter-image",
   width: 1200,
   height: 630,
   alt: OG_IMAGE_ALT,
